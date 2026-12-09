@@ -15,8 +15,11 @@ if __name__ == '__main__':
         path = args.directory / rec['asset_name']
         if not path.exists():
             continue
+        checksum = hashlib.sha256()
         with path.open('rb') as stream:
-            digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                checksum.update(chunk)
+        digest = checksum.hexdigest()
         assert path.stat().st_size == rec['bytes'] and digest == rec['sha256'], f'Checksum mismatch: {path.name}'
         print(f'OK {path.name}')
         checked += 1

@@ -1,6 +1,8 @@
 # Trained checkpoints
 
-**Zenodo archive:** [10.5281/zenodo.25025579](https://doi.org/10.5281/zenodo.25025579) contains all 36 original checkpoints as individual downloads, with SHA-256 hashes, provenance and CC BY 4.0 license. This initial archive excludes E1/E2; later checkpoints can be added through a new Zenodo version.
+**Zenodo archive:** [10.5281/zenodo.25026270](https://doi.org/10.5281/zenodo.25026270) contains all 36 original checkpoints as individual downloads, with SHA-256 hashes, provenance and CC BY 4.0 license. This archive excludes E1/E2; later checkpoints can be added through a new Zenodo version.
+
+Stable link to the latest checkpoint version: [all versions](https://doi.org/10.5281/zenodo.25025578). Each published version also has its own DOI.
 
 Checkpoint binaries are published as assets of the [v0.2.2 checkpoint snapshot](https://github.com/patel-uday/midcube2x2/releases/tag/v0.2.2), rather than in Git history. `checkpoints_manifest.json` lists sizes, SHA-256 checksums, original relative locations, and direct download links.
 

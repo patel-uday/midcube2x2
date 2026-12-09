@@ -10,7 +10,7 @@ The repository is organized around the author's experiment tracker. Each entry l
 
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
-**Status:** public research snapshot accompanying the [v4.4 working draft](paper/midcube2x2_paper_v4.4.pdf). This is not a peer-reviewed publication or an arXiv acceptance. The second width-1024 seed (E1) and width-512 curriculum replay (E2) are follow-up experiments; no outcomes from them are included here. The named draft's availability paragraph links to this repository and its model release. The current 36-checkpoint snapshot is archived on [Zenodo](https://doi.org/10.5281/zenodo.25025579); E1/E2 are not included in that archive.
+**Status:** public research snapshot accompanying the [v4.4 working draft](paper/midcube2x2_paper_v4.4.pdf). This is not a peer-reviewed publication or an arXiv acceptance. The second width-1024 seed (E1) and width-512 curriculum replay (E2) are follow-up experiments; no outcomes from them are included here. The named draft's availability paragraph links to this repository and its model release. The current 36-checkpoint snapshot is archived on [Zenodo](https://doi.org/10.5281/zenodo.25026270); E1/E2 are not included in that archive.
 
 ## Main observation
 
@@ -75,6 +75,6 @@ Read [code/KNOWN_ISSUES.md](code/KNOWN_ISSUES.md) before interpreting results. I
 
 Author-owned code/software documentation is [MIT-licensed](LICENSE). Original results and checkpoints are [CC BY 4.0](LICENSE-RESULTS-CHECKPOINTS.md). The paper's licensing status is unchanged, and third-party LaTeX styles retain their notices; see [LICENSING.md](LICENSING.md) for scope.
 
-Citation metadata is in [CITATION.cff](CITATION.cff). There is no arXiv identifier yet. The [checkpoint archive DOI](https://doi.org/10.5281/zenodo.25025579) identifies the model artifacts, not the paper or the complete source repository. See [artifact hosting and archival guidance](docs/ARTIFACT_HOSTING.md) for the GitHub/Zenodo/Hugging Face plan and [release verification](docs/RELEASE_VERIFICATION.md) for the model download checks.
+Citation metadata is in [CITATION.cff](CITATION.cff). There is no arXiv identifier yet. The [checkpoint archive DOI](https://doi.org/10.5281/zenodo.25026270) identifies the model artifacts, not the paper or the complete source repository. See [artifact hosting and archival guidance](docs/ARTIFACT_HOSTING.md) for the GitHub/Zenodo/Hugging Face plan and [release verification](docs/RELEASE_VERIFICATION.md) for the model download checks.
 
 The author's AI-assistance disclosure is in the working draft. Public-release checks are documented in [docs/PUBLIC_RELEASE.md](docs/PUBLIC_RELEASE.md); they are not an independent human peer review.

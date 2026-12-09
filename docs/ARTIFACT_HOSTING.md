@@ -4,7 +4,7 @@
 
 - **GitHub:** source, notebook history, experiment catalog, results and analysis outputs.
 - **GitHub v0.2.2 release:** 36 original `.pt` checkpoint assets using the current filenames, with direct URLs and SHA-256 hashes in `checkpoints_manifest.json`.
-- **Zenodo:** [36-checkpoint archive](https://doi.org/10.5281/zenodo.25025579), version 1.0.0, published 9 December 2026 under CC BY 4.0. E1/E2 are not included. This DOI does not identify the paper or a complete source-code archive.
+- **Zenodo:** [36-checkpoint archive](https://doi.org/10.5281/zenodo.25026270), version 1.1.0, published 9 December 2026 under CC BY 4.0. E1/E2 are not included. This DOI does not identify the paper or a complete source-code archive.
 - **Hugging Face:** no mirror has been created by this repository update.
 
 Source/documentation release numbers can differ from the model-asset release number. A model URL explicitly pointing to v0.1.0 remains correct when the latest source release is newer. The v0.1.0 assets remain available for compatibility. The current v0.2.2 manifest/catalog use nine cleaned filenames with byte-identical checkpoint content.

@@ -1,6 +1,8 @@
 # Geodesic Midpoints Without Search
 
-Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube**, by Uday Kiranbhai Patel, Arizona State University.
+Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube**, by Uday Kiranbhai Patel, an undergraduate student at Arizona State University.
+
+**Independent research:** The author conducted this work independently and paid for the compute. ASU is listed as the author's student affiliation; it did not fund or sponsor this project, and this repository does not represent an official ASU publication or endorsement.
 
 **Find the work:** [Start here](START_HERE.md) · [Completed experiments and activities](experiments/COMPLETED.md) · [All tracker entries](experiments/README.md) · [Code-version guide](code/README.md) · [Notebook history](notebooks/README.md)
 

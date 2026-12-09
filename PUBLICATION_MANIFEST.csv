@@ -566,7 +566,7 @@ paper/source_v4.4/math_commands.tex,paper/source_v4.4.zip::src44/math_commands.t
 paper/source_v4.4/refs.bib,paper/source_v4.4.zip::src44/refs.bib,6d2b0e30bd2113d0266ec98b84106a6d4c839cf016a382a5d835bb59b859d775,10082,
 paper/source_v4.4/tmlr.bst,paper/source_v4.4.zip::src44/tmlr.bst,306fd454cf40771bee01293eeb98d2c1cd5f4e11ed0cd7296b335f354fc45206,26969,
 paper/source_v4.4/tmlr.sty,paper/source_v4.4.zip::src44/tmlr.sty,816214ff5919aa457b6b443bee52b15d9561421417b7f8a50cc84651519f0002,6560,
-README.md,public release preparation,cd318aa72cf5f132a38e3c8a84f3d0a45774734dcc489d3fd9287aa626e23f28,7400,
+README.md,public release preparation,c51828efe7b7bebf7cbeeed27baacbb86bb797ae8ab1b905264dec540acfd449,7701,
 REPRODUCE.md,public release preparation,71eddbf9080b4cf1c97c3ef3d60344b6c4f6073e792eae8f513e1c572c118547,5906,
 requirements-dev.txt,release preparation,2f391cb690e7d7cacf0ed436335c6bf64f7dcd3e616b8f7219c4369732a50d47,37,
 requirements.txt,release preparation,05147362bca12962b63de379dee440e8614e4a4626a1da4cbb624c8d39759162,57,

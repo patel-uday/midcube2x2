@@ -61,6 +61,8 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 
 Large checkpoints are **release assets**, not files in the Git clone. See [CHECKPOINTS.md](CHECKPOINTS.md). The public checkpoint manifest includes the completed paper models and available early experiment models. Private operational metadata, credentials, raw session logs, duplicated caches, and assistant conversations are excluded. Generic historical source wrappers and setup documents are retained with private paths and example webhook URLs generalized.
 
+The current v0.2.2 checkpoint snapshot uses nine descriptive names for early experiment models. The model bytes and hashes are unchanged. Historical v0.1.0 GitHub downloads and Zenodo version 1.0.0 remain available, so existing links still work. The checkpoint verifier accepts either the current names or their original names.
+
 The initial snapshot inspected only the four loose notebook files and missed archive-contained revisions, including run 3. The corrective archive audit recovered all eight distinct notebook source versions found in the specified release folder. See [archive provenance](docs/NOTEBOOK_ARCHIVE_PROVENANCE.json) and [artifact availability notes](experiments/ARTIFACT_GAPS.md); this is a bounded inventory of the supplied files, not a claim that every historical cloud workspace still exists.
 
 ## Naming and interpretation

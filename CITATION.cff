@@ -6,7 +6,7 @@ authors:
   - family-names: Patel
     given-names: Uday Kiranbhai
 repository-code: "https://github.com/patel-uday/midcube2x2"
-version: "0.2.1"
+version: "0.2.2"
 date-released: "2026-12-09"
 license: MIT
 url: "https://github.com/patel-uday/midcube2x2"

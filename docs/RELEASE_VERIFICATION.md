@@ -13,3 +13,7 @@ Links: [all releases](https://github.com/patel-uday/midcube2x2/releases), [model
 Some page summaries omit release details. Use the actual release/API and a checksum rather than inferring a broken download from the absence of sidebar text.
 
 The author-approved CC BY 4.0 notice applies to the original model assets; the license notice may appear alongside the 36 model files without changing the model count. The original hashes are preserved.
+
+## Current filenames (v0.2.2)
+
+The current v0.2.2 release contains the same 36 model artifacts, with nine author-supplied descriptive filenames. All 36 server SHA-256 digests and sizes were checked against the originals. The current manifest and experiment catalog link to v0.2.2. Historical v0.1.0 downloads remain unchanged and available.

@@ -1,0 +1,219 @@
+{
+ "ckpt": "xwide_best.pt",
+ "width": 1024,
+ "passes": 8,
+ "mode": "A",
+ "rows": [
+  {
+   "D": 2,
+   "n": 800,
+   "distinct_displacements": 3,
+   "valid": 1.0,
+   "boot95": [
+    1.0,
+    1.0
+   ],
+   "wilson95": [
+    0.9952209490028882,
+    1.0000000000000002
+   ],
+   "legal": 1.0,
+   "on_path": 1.0,
+   "probe_right": 1.0,
+   "valid_given_probe_right": 1.0,
+   "valid_given_probe_wrong": null,
+   "n_probe_right": 800,
+   "n_probe_wrong": 0
+  },
+  {
+   "D": 3,
+   "n": 800,
+   "distinct_displacements": 37,
+   "valid": 1.0,
+   "boot95": [
+    1.0,
+    1.0
+   ],
+   "wilson95": [
+    0.9952209490028882,
+    1.0000000000000002
+   ],
+   "legal": 1.0,
+   "on_path": 1.0,
+   "probe_right": 1.0,
+   "valid_given_probe_right": 1.0,
+   "valid_given_probe_wrong": null,
+   "n_probe_right": 800,
+   "n_probe_wrong": 0
+  },
+  {
+   "D": 4,
+   "n": 800,
+   "distinct_displacements": 166,
+   "valid": 1.0,
+   "boot95": [
+    1.0,
+    1.0
+   ],
+   "wilson95": [
+    0.9952209490028882,
+    1.0000000000000002
+   ],
+   "legal": 1.0,
+   "on_path": 1.0,
+   "probe_right": 1.0,
+   "valid_given_probe_right": 1.0,
+   "valid_given_probe_wrong": null,
+   "n_probe_right": 800,
+   "n_probe_wrong": 0
+  },
+  {
+   "D": 5,
+   "n": 800,
+   "distinct_displacements": 560,
+   "valid": 0.9925,
+   "boot95": [
+    0.9851116625310173,
+    0.9987405937613865
+   ],
+   "wilson95": [
+    0.9837343065669496,
+    0.9965583282008954
+   ],
+   "legal": 0.9925,
+   "on_path": 0.9925,
+   "probe_right": 0.9975,
+   "valid_given_probe_right": 0.9949874686716792,
+   "valid_given_probe_wrong": 0.0,
+   "n_probe_right": 798,
+   "n_probe_wrong": 2
+  },
+  {
+   "D": 6,
+   "n": 800,
+   "distinct_displacements": 738,
+   "valid": 0.9975,
+   "boot95": [
+    0.993718395436301,
+    1.0
+   ],
+   "wilson95": [
+    0.990930688006045,
+    0.9993141562518288
+   ],
+   "legal": 0.9975,
+   "on_path": 0.9975,
+   "probe_right": 1.0,
+   "valid_given_probe_right": 0.9975,
+   "valid_given_probe_wrong": null,
+   "n_probe_right": 800,
+   "n_probe_wrong": 0
+  },
+  {
+   "D": 7,
+   "n": 800,
+   "distinct_displacements": 787,
+   "valid": 0.985,
+   "boot95": [
+    0.9761606022584692,
+    0.9925280199252802
+   ],
+   "wilson95": [
+    0.9739653455091067,
+    0.9913989750236948
+   ],
+   "legal": 0.985,
+   "on_path": 0.985,
+   "probe_right": 0.99875,
+   "valid_given_probe_right": 0.9849812265331664,
+   "valid_given_probe_wrong": 1.0,
+   "n_probe_right": 799,
+   "n_probe_wrong": 1
+  },
+  {
+   "D": 8,
+   "n": 800,
+   "distinct_displacements": 797,
+   "valid": 0.835,
+   "boot95": [
+    0.8095223269880805,
+    0.8600043695380774
+   ],
+   "wilson95": [
+    0.8076891580415831,
+    0.8591088777903518
+   ],
+   "legal": 0.8375,
+   "on_path": 0.835,
+   "probe_right": 0.99125,
+   "valid_given_probe_right": 0.8423707440100883,
+   "valid_given_probe_wrong": 0.0,
+   "n_probe_right": 793,
+   "n_probe_wrong": 7
+  },
+  {
+   "D": 9,
+   "n": 800,
+   "distinct_displacements": 799,
+   "valid": 0.01875,
+   "boot95": [
+    0.01,
+    0.02875
+   ],
+   "wilson95": [
+    0.011395038944009433,
+    0.030704797640710744
+   ],
+   "legal": 0.025,
+   "on_path": 0.01875,
+   "probe_right": 0.99875,
+   "valid_given_probe_right": 0.01877346683354193,
+   "valid_given_probe_wrong": 0.0,
+   "n_probe_right": 799,
+   "n_probe_wrong": 1
+  },
+  {
+   "D": 10,
+   "n": 800,
+   "distinct_displacements": 794,
+   "valid": 0.0,
+   "boot95": [
+    0.0,
+    0.0
+   ],
+   "wilson95": [
+    0.0,
+    0.004779050997111869
+   ],
+   "legal": 0.00125,
+   "on_path": 0.0,
+   "probe_right": 0.99875,
+   "valid_given_probe_right": 0.0,
+   "valid_given_probe_wrong": 0.0,
+   "n_probe_right": 799,
+   "n_probe_wrong": 1
+  },
+  {
+   "D": 11,
+   "n": 800,
+   "distinct_displacements": 245,
+   "valid": 0.05875,
+   "boot95": [
+    0.03246732979879047,
+    0.0926163653170524
+   ],
+   "wilson95": [
+    0.044466047330352386,
+    0.07725146517459884
+   ],
+   "legal": 0.06625,
+   "on_path": 0.05875,
+   "probe_right": 1.0,
+   "valid_given_probe_right": 0.05875,
+   "valid_given_probe_wrong": null,
+   "n_probe_right": 800,
+   "n_probe_wrong": 0
+  }
+ ],
+ "minutes": 24.885823027292886
+}

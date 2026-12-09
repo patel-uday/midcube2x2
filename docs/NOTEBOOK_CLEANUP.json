@@ -1,0 +1,41 @@
+[
+  {
+    "notebook": "cube2_midpoint_colab.ipynb",
+    "original_sha256": "402918494d7d61b18e1a2214864d993a354ab0e526316437ea4a987c97ff9327",
+    "changes": [
+      "Corrected stale explanatory text/comment in original cell 0",
+      "Corrected stale explanatory text/comment in original cell 13",
+      "Removed legacy publication utility cell 27",
+      "Removed legacy publication utility cell 28"
+    ],
+    "research_code_policy": "No training logic changed; one stale seed comment corrected; obsolete publication utility removed from run 1."
+  },
+  {
+    "notebook": "midcube2x2_explain_colab(2ndversion).ipynb",
+    "original_sha256": "cc3797a4aa7ab0f94e4a87725038fe2208af856d2e7f469c6ed466e49b649567",
+    "changes": [
+      "Corrected stale explanatory text/comment in original cell 0",
+      "Corrected stale explanatory text/comment in original cell 11"
+    ],
+    "research_code_policy": "No training logic changed; one stale seed comment corrected; obsolete publication utility removed from run 1."
+  },
+  {
+    "notebook": "midcube2x2_explain_colab.ipynb",
+    "original_sha256": "138785edec8cf27f5894495ca92b8b29af40b85c376b3ac0fa615e6ae349c635",
+    "changes": [
+      "Corrected stale explanatory text/comment in original cell 0",
+      "Corrected stale explanatory text/comment in original cell 11"
+    ],
+    "research_code_policy": "No training logic changed; one stale seed comment corrected; obsolete publication utility removed from run 1."
+  },
+  {
+    "notebook": "midcube2x2_run2_colab.ipynb",
+    "original_sha256": "806f07034dc72972f4b700e0651303d8cf1ca903b2393af9e0b6bd9bb5366cb9",
+    "changes": [
+      "Corrected stale explanatory text/comment in original cell 1",
+      "Corrected stale explanatory text/comment in original cell 23",
+      "Corrected stale explanatory text/comment in original cell 27"
+    ],
+    "research_code_policy": "No training logic changed; one stale seed comment corrected; obsolete publication utility removed from run 1."
+  }
+]

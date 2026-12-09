@@ -1,0 +1,497 @@
+{
+ "checkpoint": "frontier8_wide_anypath_seed0_best.pt",
+ "step": 54000,
+ "passes": 8,
+ "width": 512,
+ "by_D": {
+  "10": {
+   "n": 800,
+   "n_mid_mean": 10.4775,
+   "n_mid_median": 10.0,
+   "passes": [
+    {
+     "legal": 0.00125,
+     "valid": 0.0,
+     "on_geodesic": 0.00125,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 1.0,
+     "a_hist_on_geo": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "1,9": 1
+     }
+    },
+    {
+     "legal": 0.0025,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "1,10": 1,
+      "2,9": 1
+     }
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    }
+   ],
+   "final": {
+    "valid_by_nmid": {
+     "1": [
+      0.0,
+      3
+     ],
+     "2": [
+      0.0,
+      8
+     ],
+     "3-5": [
+      0.0,
+      84
+     ],
+     "6+": [
+      0.0,
+      705
+     ]
+    }
+   }
+  },
+  "11": {
+   "n": 800,
+   "n_mid_mean": 95.8675,
+   "n_mid_median": 94.0,
+   "passes": [
+    {
+     "legal": 0.0025,
+     "valid": 0.0,
+     "on_geodesic": 0.0025,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 1.0,
+     "a_hist_on_geo": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "1,10": 2
+     }
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.0,
+     "valid": 0.0,
+     "on_geodesic": 0.0,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": null,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [],
+     "ab_top": {}
+    },
+    {
+     "legal": 0.00375,
+     "valid": 0.00375,
+     "on_geodesic": 0.00375,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 5.0,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "5,6": 3
+     }
+    },
+    {
+     "legal": 0.00375,
+     "valid": 0.00375,
+     "on_geodesic": 0.00375,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 5.0,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "5,6": 3
+     }
+    },
+    {
+     "legal": 0.00375,
+     "valid": 0.00375,
+     "on_geodesic": 0.00375,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 5.0,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "5,6": 3
+     }
+    },
+    {
+     "legal": 0.005,
+     "valid": 0.005,
+     "on_geodesic": 0.005,
+     "copyA": 0.0,
+     "copyB": 0.0,
+     "mean_a_on_geo": 5.25,
+     "a_hist_on_geo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "excess_hist_legal": [
+      4,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ab_top": {
+      "5,6": 3,
+      "6,5": 1
+     }
+    }
+   ],
+   "final": {
+    "valid_by_nmid": {
+     "1": [
+      null,
+      0
+     ],
+     "2": [
+      null,
+      0
+     ],
+     "3-5": [
+      null,
+      0
+     ],
+     "6+": [
+      0.005,
+      800
+     ]
+    }
+   }
+  }
+ },
+ "minutes": 2.0287922183672586
+}

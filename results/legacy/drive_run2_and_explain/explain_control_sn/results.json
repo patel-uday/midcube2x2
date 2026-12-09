@@ -1,0 +1,397 @@
+{
+ "experiment": "control_sn",
+ "n": 10,
+ "states": 3628800,
+ "max_d": 45,
+ "n_params": 4759864,
+ "evals": [
+  {
+   "step": 2000,
+   "valid": 0.215,
+   "dist_acc": 0.1988,
+   "max_d": 9
+  },
+  {
+   "step": 4000,
+   "valid": 0.4192,
+   "dist_acc": 0.3566,
+   "max_d": 16
+  },
+  {
+   "step": 6000,
+   "valid": 0.626,
+   "dist_acc": 0.5122,
+   "max_d": 23
+  },
+  {
+   "step": 8000,
+   "valid": 0.7866,
+   "dist_acc": 0.6592,
+   "max_d": 30
+  },
+  {
+   "step": 10000,
+   "valid": 0.9452,
+   "dist_acc": 0.7564,
+   "max_d": 37
+  },
+  {
+   "step": 12000,
+   "valid": 0.9976,
+   "dist_acc": 0.9706,
+   "max_d": 45
+  },
+  {
+   "step": 14000,
+   "valid": 0.9998,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 16000,
+   "valid": 0.9996,
+   "dist_acc": 0.9996,
+   "max_d": 45
+  },
+  {
+   "step": 18000,
+   "valid": 0.9984,
+   "dist_acc": 0.9996,
+   "max_d": 45
+  },
+  {
+   "step": 20000,
+   "valid": 0.999,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 22000,
+   "valid": 1.0,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 24000,
+   "valid": 0.9998,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 26000,
+   "valid": 1.0,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 28000,
+   "valid": 1.0,
+   "dist_acc": 1.0,
+   "max_d": 45
+  },
+  {
+   "step": 30000,
+   "valid": 1.0,
+   "dist_acc": 1.0,
+   "max_d": 45
+  }
+ ],
+ "test_iid/natural": {
+  "valid": 1.0,
+  "legal": 1.0,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 1,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 69,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 473,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 1266,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 1690,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 1109,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 358,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 34,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "test_iid/uniform": {
+  "valid": 1.0,
+  "legal": 1.0,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 567,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 542,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 583,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 553,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 548,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 547,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 579,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 539,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "41-45": {
+    "n": 542,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "test_heldout_G/natural": {
+  "valid": 1.0,
+  "legal": 1.0,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 5,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 76,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 474,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 1255,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 1665,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 1128,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 337,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 60,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "test_heldout_G/uniform": {
+  "valid": 0.996,
+  "legal": 0.9984,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 421,
+    "valid": 0.9857482185273159,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 750,
+    "valid": 0.9813333333333333,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 555,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 533,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 509,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 522,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 487,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 497,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "41-45": {
+    "n": 726,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "test_heldout_states/natural": {
+  "valid": 1.0,
+  "legal": 1.0,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 2,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 62,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 466,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 1282,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 1693,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 1108,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 354,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 33,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "test_heldout_states/uniform": {
+  "valid": 1.0,
+  "legal": 1.0,
+  "dist_exact": 1.0,
+  "by_distance": {
+   "0-5": {
+    "n": 574,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "6-10": {
+    "n": 544,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "11-15": {
+    "n": 545,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "16-20": {
+    "n": 581,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "21-25": {
+    "n": 611,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "26-30": {
+    "n": 519,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "31-35": {
+    "n": 517,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "36-40": {
+    "n": 530,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   },
+   "41-45": {
+    "n": 579,
+    "valid": 1.0,
+    "dist_exact": 1.0
+   }
+  }
+ },
+ "minutes": 81.54964298804602
+}

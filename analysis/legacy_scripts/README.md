@@ -1,0 +1,3 @@
+# Additional historical scientific analyses
+
+These are the original decomposability, structural-feature, coverage, midpoint-multiplicity and correlation programs with private workstation paths replaced by generic `./analysis-workspace` paths. Configure their paths before execution. They require the corresponding generated structural arrays/checkpoints and original module version; some write fixed output filenames. They are provided for provenance, not advertised as portable entry points. Main paper result JSONs are in the adjacent analysis folders. No training or mathematical formula was changed by path replacement.

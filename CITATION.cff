@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the associated working paper."
+type: software
+title: "midcube2x2: Geodesic Midpoints Without Search"
+authors:
+  - family-names: Patel
+    given-names: Uday Kiranbhai
+repository-code: "https://github.com/patel-uday/midcube2x2"
+version: "0.1.0"

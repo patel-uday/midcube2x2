@@ -1,0 +1,425 @@
+{
+ "history": [
+  {
+   "step": 2000,
+   "max_d": 3,
+   "val/natural": {
+    "valid_midpoint": 0.00025,
+    "legal": 0.299
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.26875,
+    "legal": 0.50325
+   }
+  },
+  {
+   "step": 4000,
+   "max_d": 4,
+   "val/natural": {
+    "valid_midpoint": 0.00025,
+    "legal": 0.0075
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.34225,
+    "legal": 0.349
+   }
+  },
+  {
+   "step": 6000,
+   "max_d": 5,
+   "val/natural": {
+    "valid_midpoint": 0.001,
+    "legal": 0.02175
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.38775,
+    "legal": 0.4
+   }
+  },
+  {
+   "step": 8000,
+   "max_d": 5,
+   "val/natural": {
+    "valid_midpoint": 0.00375,
+    "legal": 0.0985
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.44875,
+    "legal": 0.50075
+   }
+  },
+  {
+   "step": 10000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.00325,
+    "legal": 0.01175
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.43875,
+    "legal": 0.4435
+   }
+  },
+  {
+   "step": 12000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.006,
+    "legal": 0.01275
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.46575,
+    "legal": 0.47125
+   }
+  },
+  {
+   "step": 14000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.00925,
+    "legal": 0.017
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.491,
+    "legal": 0.496
+   }
+  },
+  {
+   "step": 16000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.012,
+    "legal": 0.02125
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.5065,
+    "legal": 0.514
+   }
+  },
+  {
+   "step": 18000,
+   "max_d": 7,
+   "val/natural": {
+    "valid_midpoint": 0.007,
+    "legal": 0.01125
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.486,
+    "legal": 0.48825
+   }
+  },
+  {
+   "step": 20000,
+   "max_d": 7,
+   "val/natural": {
+    "valid_midpoint": 0.01,
+    "legal": 0.015
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4985,
+    "legal": 0.5005
+   }
+  },
+  {
+   "step": 22000,
+   "max_d": 7,
+   "val/natural": {
+    "valid_midpoint": 0.011,
+    "legal": 0.01475
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.498,
+    "legal": 0.49975
+   }
+  },
+  {
+   "step": 24000,
+   "max_d": 7,
+   "val/natural": {
+    "valid_midpoint": 0.011,
+    "legal": 0.0155
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.50525,
+    "legal": 0.5065
+   }
+  },
+  {
+   "step": 26000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.0105,
+    "legal": 0.013
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.492,
+    "legal": 0.4935
+   }
+  },
+  {
+   "step": 28000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.01,
+    "legal": 0.013
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.49375,
+    "legal": 0.49475
+   }
+  },
+  {
+   "step": 30000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.0095,
+    "legal": 0.01075
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.49975,
+    "legal": 0.501
+   }
+  },
+  {
+   "step": 32000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.01125,
+    "legal": 0.01325
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.504,
+    "legal": 0.50475
+   }
+  },
+  {
+   "step": 34000,
+   "max_d": 9,
+   "val/natural": {
+    "valid_midpoint": 0.011,
+    "legal": 0.01225
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.5005,
+    "legal": 0.50175
+   }
+  },
+  {
+   "step": 36000,
+   "max_d": 9,
+   "val/natural": {
+    "valid_midpoint": 0.01025,
+    "legal": 0.011
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.50275,
+    "legal": 0.504
+   }
+  },
+  {
+   "step": 38000,
+   "max_d": 9,
+   "val/natural": {
+    "valid_midpoint": 0.01175,
+    "legal": 0.01375
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.507,
+    "legal": 0.50725
+   }
+  },
+  {
+   "step": 40000,
+   "max_d": 9,
+   "val/natural": {
+    "valid_midpoint": 0.01125,
+    "legal": 0.01375
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51025,
+    "legal": 0.51075
+   }
+  },
+  {
+   "step": 42000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.0105,
+    "legal": 0.012
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51,
+    "legal": 0.5105
+   }
+  },
+  {
+   "step": 44000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.0135
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51025,
+    "legal": 0.51075
+   }
+  },
+  {
+   "step": 46000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.01275,
+    "legal": 0.014
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51475,
+    "legal": 0.515
+   }
+  },
+  {
+   "step": 48000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.013,
+    "legal": 0.01475
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.5175,
+    "legal": 0.518
+   }
+  },
+  {
+   "step": 50000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.0135
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51875,
+    "legal": 0.5195
+   }
+  },
+  {
+   "step": 52000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.0135
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.5195,
+    "legal": 0.52025
+   }
+  },
+  {
+   "step": 54000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.0135
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.51875,
+    "legal": 0.5195
+   }
+  },
+  {
+   "step": 56000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.01325
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.519,
+    "legal": 0.5195
+   }
+  },
+  {
+   "step": 58000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01275,
+    "legal": 0.0135
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.52,
+    "legal": 0.52075
+   }
+  },
+  {
+   "step": 60000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.013,
+    "legal": 0.01425
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.52,
+    "legal": 0.52075
+   }
+  }
+ ],
+ "curriculum": {
+  "cur_max": 11,
+  "last_unlock": 48000,
+  "best": 0.52,
+  "unlocks": [
+   {
+    "step": 1500,
+    "from_d": 2,
+    "valid": 0.974609375,
+    "reason": "learned"
+   },
+   {
+    "step": 2500,
+    "from_d": 3,
+    "valid": 0.984375,
+    "reason": "learned"
+   },
+   {
+    "step": 5000,
+    "from_d": 4,
+    "valid": 0.96875,
+    "reason": "learned"
+   },
+   {
+    "step": 8000,
+    "from_d": 5,
+    "valid": 0.9609375,
+    "reason": "learned"
+   },
+   {
+    "step": 16000,
+    "from_d": 6,
+    "valid": 0.654296875,
+    "reason": "patience"
+   },
+   {
+    "step": 24000,
+    "from_d": 7,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 32000,
+    "from_d": 8,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 40000,
+    "from_d": 9,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 48000,
+    "from_d": 10,
+    "valid": 0.0,
+    "reason": "patience"
+   }
+  ]
+ }
+}

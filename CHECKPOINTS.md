@@ -1,0 +1,15 @@
+# Trained checkpoints
+
+Checkpoint binaries are published as assets of the [v0.1.0 research snapshot](https://github.com/patel-uday/midcube2x2/releases/tag/v0.1.0), rather than in Git history. `checkpoints_manifest.json` lists sizes, SHA-256 checksums, original relative locations, and direct download links.
+
+The ordinary paper runs use `<run>_best.pt`. The 1024 and waypoint final checkpoints are also included for their documented best/final comparisons. Early notebook/control/memorisation checkpoints use flattened legacy filenames to avoid collisions. The intermediate width-512 handoff checkpoint is omitted because it is not a final reported model.
+
+Download only the files you need. For example:
+
+```bash
+gh release download v0.1.0 --repo patel-uday/midcube2x2 --pattern frontier8_xwide_anypath_seed0_best.pt --dir checkpoints
+```
+
+Use `python scripts/verify_checkpoints.py checkpoints` to check downloaded assets. These are PyTorch research checkpoints, including training metadata and usually optimizer state; load only trusted checkpoint files. Metadata was inspected without executing pickle payloads during release preparation. Existing checkpoint bytes have not been rewritten.
+
+E1 (second width-1024 seed) and E2 (fixed-schedule width-512 intervention) results are not included in this initial snapshot. Their configurations are provided; do not interpret absence as failure or as a completed experiment.

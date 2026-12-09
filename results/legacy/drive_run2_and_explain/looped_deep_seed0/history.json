@@ -1,0 +1,245 @@
+{
+ "history": [
+  {
+   "step": 2000,
+   "max_d": 3,
+   "val/natural": {
+    "valid_midpoint": 0.00025,
+    "legal": 0.31475
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.27025,
+    "legal": 0.52675
+   }
+  },
+  {
+   "step": 4000,
+   "max_d": 4,
+   "val/natural": {
+    "valid_midpoint": 0.0005,
+    "legal": 0.0085
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.35125,
+    "legal": 0.36025
+   }
+  },
+  {
+   "step": 6000,
+   "max_d": 5,
+   "val/natural": {
+    "valid_midpoint": 0.0025,
+    "legal": 0.023
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4,
+    "legal": 0.413
+   }
+  },
+  {
+   "step": 8000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.0025,
+    "legal": 0.009
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4225,
+    "legal": 0.4275
+   }
+  },
+  {
+   "step": 10000,
+   "max_d": 6,
+   "val/natural": {
+    "valid_midpoint": 0.00575,
+    "legal": 0.00825
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.45725,
+    "legal": 0.45875
+   }
+  },
+  {
+   "step": 12000,
+   "max_d": 7,
+   "val/natural": {
+    "valid_midpoint": 0.00625,
+    "legal": 0.0085
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.45975,
+    "legal": 0.4605
+   }
+  },
+  {
+   "step": 14000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.00725,
+    "legal": 0.009
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4665,
+    "legal": 0.46675
+   }
+  },
+  {
+   "step": 16000,
+   "max_d": 8,
+   "val/natural": {
+    "valid_midpoint": 0.008,
+    "legal": 0.01025
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4815,
+    "legal": 0.48225
+   }
+  },
+  {
+   "step": 18000,
+   "max_d": 9,
+   "val/natural": {
+    "valid_midpoint": 0.00775,
+    "legal": 0.00925
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.48825,
+    "legal": 0.48875
+   }
+  },
+  {
+   "step": 20000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.0105,
+    "legal": 0.01175
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.4895,
+    "legal": 0.48975
+   }
+  },
+  {
+   "step": 22000,
+   "max_d": 10,
+   "val/natural": {
+    "valid_midpoint": 0.01075,
+    "legal": 0.012
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.49675,
+    "legal": 0.4975
+   }
+  },
+  {
+   "step": 24000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01175,
+    "legal": 0.0125
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.501,
+    "legal": 0.50125
+   }
+  },
+  {
+   "step": 26000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01275,
+    "legal": 0.01325
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.50525,
+    "legal": 0.50575
+   }
+  },
+  {
+   "step": 28000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.012,
+    "legal": 0.01375
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.50625,
+    "legal": 0.50675
+   }
+  },
+  {
+   "step": 30000,
+   "max_d": 11,
+   "val/natural": {
+    "valid_midpoint": 0.01225,
+    "legal": 0.01375
+   },
+   "val/uniform": {
+    "valid_midpoint": 0.50525,
+    "legal": 0.50575
+   }
+  }
+ ],
+ "curriculum": {
+  "cur_max": 11,
+  "last_unlock": 22500,
+  "best": 0.50625,
+  "unlocks": [
+   {
+    "step": 1500,
+    "from_d": 2,
+    "valid": 0.986328125,
+    "reason": "learned"
+   },
+   {
+    "step": 2000,
+    "from_d": 3,
+    "valid": 0.97265625,
+    "reason": "learned"
+   },
+   {
+    "step": 4500,
+    "from_d": 4,
+    "valid": 0.951171875,
+    "reason": "learned"
+   },
+   {
+    "step": 7500,
+    "from_d": 5,
+    "valid": 0.8515625,
+    "reason": "patience"
+   },
+   {
+    "step": 10500,
+    "from_d": 6,
+    "valid": 0.30859375,
+    "reason": "patience"
+   },
+   {
+    "step": 13500,
+    "from_d": 7,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 16500,
+    "from_d": 8,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 19500,
+    "from_d": 9,
+    "valid": 0.0,
+    "reason": "patience"
+   },
+   {
+    "step": 22500,
+    "from_d": 10,
+    "valid": 0.0,
+    "reason": "patience"
+   }
+  ]
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "frontier8_anypath_seed0_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 795,
+   "true_midpoint": 795,
+   "waypoint3": 795,
+   "top_ab": [
+    [
+     "3,3",
+     795
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 359,
+   "true_midpoint": 355,
+   "waypoint3": 355,
+   "top_ab": [
+    [
+     "3,4",
+     355
+    ],
+    [
+     "3,7",
+     2
+    ],
+    [
+     "3,8",
+     2
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "9": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "10": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "11": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  }
+ },
+ "frontier8_anypath_seed1_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 736,
+   "true_midpoint": 736,
+   "waypoint3": 736,
+   "top_ab": [
+    [
+     "3,3",
+     736
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 177,
+   "true_midpoint": 172,
+   "waypoint3": 172,
+   "top_ab": [
+    [
+     "3,4",
+     172
+    ],
+    [
+     "3,9",
+     2
+    ],
+    [
+     "5,9",
+     1
+    ],
+    [
+     "10,8",
+     1
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 3,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "3,9",
+     2
+    ],
+    [
+     "3,8",
+     1
+    ]
+   ]
+  },
+  "9": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "2,9",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "2,9",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  }
+ },
+ "frontier8_wide_anypath_seed0_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 798,
+   "true_midpoint": 798,
+   "waypoint3": 798,
+   "top_ab": [
+    [
+     "3,3",
+     798
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 749,
+   "true_midpoint": 749,
+   "waypoint3": 749,
+   "top_ab": [
+    [
+     "3,4",
+     749
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "9": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "3,9",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "11": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 1,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "5,6",
+     1
+    ]
+   ]
+  }
+ },
+ "frontier8_wide_anypath_seed1_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 775,
+   "true_midpoint": 775,
+   "waypoint3": 775,
+   "top_ab": [
+    [
+     "3,3",
+     775
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 189,
+   "true_midpoint": 188,
+   "waypoint3": 188,
+   "top_ab": [
+    [
+     "3,4",
+     188
+    ],
+    [
+     "3,9",
+     1
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "3,10",
+     1
+    ]
+   ]
+  },
+  "9": {
+   "n": 800,
+   "legal": 2,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "3,9",
+     1
+    ],
+    [
+     "3,10",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "n": 800,
+   "legal": 1,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "10,3",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  }
+ }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "public_path": "notebooks/archived_revisions/from_v2/midcube2x2_explain_colab.ipynb",
+    "source_location": "code/midcube2x2.zip::cube2mid/midcube2x2_explain_colab.ipynb",
+    "original_file_sha256": "8e3323d6df6da69df198d1ba88d8251e7d721acbf5f87582fa6786af5a8d9088",
+    "original_cell_source_sha256": "f6b46159cfd167276a611f4366eed9968fbe1eb7176a0e1ac565c3f288da0530",
+    "cells_in_original": 13,
+    "original_outputs": 0,
+    "status": "Recovered archive version; metadata/outputs cleared, historical context added, stale seed/export instructions corrected"
+  },
+  {
+    "public_path": "notebooks/archived_revisions/from_v2/cube2_midpoint_colab.ipynb",
+    "source_location": "code/midcube2x2.zip::cube2mid/cube2_midpoint_colab.ipynb",
+    "original_file_sha256": "fe0c5b9d47eedfb841e5cd704025b3e939cc768cd8b1738e61ea34a80682dae6",
+    "original_cell_source_sha256": "088e8bcc77196d365e4225329bd2212484abd472a7c8723b458514f61c4bc121",
+    "cells_in_original": 30,
+    "original_outputs": 0,
+    "status": "Recovered archive version; metadata/outputs cleared, historical context added, stale seed/export instructions corrected"
+  },
+  {
+    "public_path": "notebooks/archived_revisions/from_v2/midcube2x2_run2_colab.ipynb",
+    "source_location": "code/midcube2x2.zip::cube2mid/midcube2x2_run2_colab.ipynb",
+    "original_file_sha256": "a5ef8db5f48d4a7444aa9eb0b73c50e89640fcbbb54832ef3601bb3859e7274e",
+    "original_cell_source_sha256": "0c6a08f6686f46a09ebbd57a9997d52c65e12a32513092e5c8ce1e15f5c560c7",
+    "cells_in_original": 29,
+    "original_outputs": 0,
+    "status": "Recovered archive version; metadata/outputs cleared, historical context added, stale seed/export instructions corrected"
+  },
+  {
+    "public_path": "notebooks/midcube2x2_run3_colab.ipynb",
+    "source_location": "code/midcube2x2.zip::cube2mid/midcube2x2_run3_colab.ipynb",
+    "original_file_sha256": "9be95c78b19f2a08a7875d014af512ee080e322bdc9baa585576958b7aa54ce6",
+    "original_cell_source_sha256": "f6f5fb3676c094a1f55d1fd6afc159a99f60e285e4614cfb1d09eb47b3fe8482",
+    "cells_in_original": 32,
+    "original_outputs": 0,
+    "status": "Recovered archive version; metadata/outputs cleared, historical context added, stale seed/export instructions corrected"
+  },
+  {
+    "public_path": "notebooks/cube2_midpoint_colab.ipynb",
+    "source_location": "notebooks/cube2_midpoint_colab.ipynb",
+    "original_file_sha256": "402918494d7d61b18e1a2214864d993a354ab0e526316437ea4a987c97ff9327",
+    "original_cell_source_sha256": "3e75b3defa54fb10b834ad51a80458bb0eac72e8cece62144a8029f2af0b699a",
+    "cells_in_original": 30,
+    "original_outputs": 0,
+    "status": "Already published loose-file version; retains earlier documented cleanup"
+  },
+  {
+    "public_path": "notebooks/midcube2x2_explain_colab(2ndversion).ipynb",
+    "source_location": "notebooks/midcube2x2_explain_colab(2ndversion).ipynb",
+    "original_file_sha256": "cc3797a4aa7ab0f94e4a87725038fe2208af856d2e7f469c6ed466e49b649567",
+    "original_cell_source_sha256": "d223a3e1590de1eca7e3cdaddc7b0d588e96468229d7d41fc71bfc5c87ffebd1",
+    "cells_in_original": 13,
+    "original_outputs": 0,
+    "status": "Already published loose-file version; retains earlier documented cleanup"
+  },
+  {
+    "public_path": "notebooks/midcube2x2_explain_colab.ipynb",
+    "source_location": "notebooks/midcube2x2_explain_colab.ipynb",
+    "original_file_sha256": "138785edec8cf27f5894495ca92b8b29af40b85c376b3ac0fa615e6ae349c635",
+    "original_cell_source_sha256": "48d6c35b29bc9bad42b81cf16e9f760476a237051f63c4e4fb2a2b5b798a9d49",
+    "cells_in_original": 13,
+    "original_outputs": 0,
+    "status": "Already published loose-file version; retains earlier documented cleanup"
+  },
+  {
+    "public_path": "notebooks/midcube2x2_run2_colab.ipynb",
+    "source_location": "notebooks/midcube2x2_run2_colab.ipynb",
+    "original_file_sha256": "806f07034dc72972f4b700e0651303d8cf1ca903b2393af9e0b6bd9bb5366cb9",
+    "original_cell_source_sha256": "40ee7fb325ffc6d18d52f1d66e444526ff02938379b9294a1b5b36f5737690bd",
+    "cells_in_original": 29,
+    "original_outputs": 0,
+    "status": "Already published loose-file version; retains earlier documented cleanup"
+  }
+]

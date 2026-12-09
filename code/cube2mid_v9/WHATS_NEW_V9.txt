@@ -1,0 +1,21 @@
+midcube2x2 code v9 (Nov 26, 2026)
+
+Same as v8, plus ONE new preset in run_experiment.py:
+
+  frontier8_anypath_blank    Width 256, 8 passes, any-path loss, floor labels, gated curriculum,
+                             60,000 steps -- identical to frontier8_anypath EXCEPT that the 24 output
+                             slots start empty (the unused token QRY) instead of as a copy of A.
+                             Question (tracker #66): is the "answers sit at most 3 moves from A" limit
+                             caused by the output starting as a copy of A?
+                             Step supervision still targets states along a shortest path from A.
+
+Code changes, none of which alter earlier presets (default out_init="A" = every earlier run):
+  midpoint_model.py  OUT_INIT switch + set_out_init(); encode_inputs() uses it;
+                     TrainConfig.out_init (default "A"), applied at the start of training
+  run_experiment.py  the new preset; testing uses the out_init stored in best.pt
+
+CPU smoke test passed (QUICK run). Earlier code folders are unchanged; do not stop running jobs.
+
+Start on Modal (from the server, in tmux):
+  cd ~/midcube2x2/modal
+  CODE_DIR=~/midcube2x2/cube2mid_v9 GPU=L4 ./modal_watchdog.sh frontier8_anypath_blank

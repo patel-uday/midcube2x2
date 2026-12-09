@@ -2,6 +2,10 @@
 
 Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube**, by Uday Kiranbhai Patel, Arizona State University.
 
+**Find the work:** [Start here](START_HERE.md) · [Completed experiments and activities](experiments/COMPLETED.md) · [All tracker entries](experiments/README.md) · [Code-version guide](code/README.md) · [Notebook history](notebooks/README.md)
+
+The repository is organized around the author's experiment tracker. Each entry links its question to the retained code/notebook, results, analyses, and model downloads. **Only E1 and E2 remain as experimental follow-ups for this paper.** Other unchecked ideas are historical or not pursued, not a future-work checklist.
+
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
 **Status:** public research snapshot accompanying the [v4.4 working draft](paper/midcube2x2_paper_v4.4.pdf). This is not a peer-reviewed publication or an arXiv acceptance. The second width-1024 seed (E1) and width-512 curriculum replay (E2) are follow-up experiments; no outcomes from them are included here. The PDF is the author's supplied draft, including its then-pending release-link placeholder. The actual repository URL is https://github.com/patel-uday/midcube2x2 . No Zenodo DOI is claimed.
@@ -24,6 +28,8 @@ python scripts/verify_results.py
 
 That check reads archived JSON files and verifies the principal counts without installing ML libraries, loading models, using a GPU, or starting training.
 
+To check the experiment catalog, its completion flags and its file links, also run `python scripts/verify_catalog.py`. Source tracker IDs use the prefix `T` in the catalog (for example T067); this distinguishes them from the follow-up names E1 and E2.
+
 For execution, install the requirements in a Python 3.10+ environment. The release was locally checked with Python 3.12; the earlier checkpoint audit used PyTorch 2.5.1+cu121. The requirements are not a reconstruction of every historical cloud environment.
 
 ```bash
@@ -38,8 +44,10 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 |---|---|
 | `code/cube2mid_v11/` | Main completed-paper training and evaluation presets |
 | `code/cube2mid_v12/` | v11 plus the fixed-unlock-schedule intervention for E2 |
-| `code/cube2mid_v2/` … `v10/` | Earlier research modules for provenance |
-| `notebooks/` | Four historical Colab notebooks, with outputs and identifying runtime metadata removed |
+| `code/README.md` | Version-by-version history and expanded source from the code archives |
+| `code/cube2mid_v2/` … `v10/` | Earlier research modules, notebook builders and historical support files |
+| `notebooks/` | Five top-level historical notebooks, plus three additional archived source revisions; outputs and nonessential runtime metadata removed |
+| `experiments/` | All 85 tracker entries, separated by completion/activity type, with linked evidence and models |
 | `results/` | Archived results, curriculum histories, and compact per-pair arrays |
 | `results/legacy/` | Early notebook and explanation-experiment results |
 | `analysis/` | Scientific analysis scripts and archived JSON/NPZ outputs |
@@ -49,7 +57,9 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 | `checkpoints_manifest.json` | Download links, sizes, and SHA-256 checksums for checkpoint release assets |
 | `docs/` | Notebook cleanup notes, public-release scope, and follow-up protocol |
 
-Large checkpoints are **release assets**, not files in the Git clone. See [CHECKPOINTS.md](CHECKPOINTS.md). The public checkpoint manifest includes the completed paper models and available early experiment models. Private operational wrappers, credentials, raw session logs, duplicated caches, and assistant conversations are excluded.
+Large checkpoints are **release assets**, not files in the Git clone. See [CHECKPOINTS.md](CHECKPOINTS.md). The public checkpoint manifest includes the completed paper models and available early experiment models. Private operational metadata, credentials, raw session logs, duplicated caches, and assistant conversations are excluded. Generic historical source wrappers and setup documents are retained with private paths and example webhook URLs generalized.
+
+The initial snapshot inspected only the four loose notebook files and missed archive-contained revisions, including run 3. The corrective archive audit recovered all eight distinct notebook source versions found in the specified release folder. See [archive provenance](docs/NOTEBOOK_ARCHIVE_PROVENANCE.json) and [artifact availability notes](experiments/ARTIFACT_GAPS.md); this is a bounded inventory of the supplied files, not a claim that every historical cloud workspace still exists.
 
 ## Naming and interpretation
 

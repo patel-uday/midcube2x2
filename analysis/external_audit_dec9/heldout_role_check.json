@@ -1,0 +1,7 @@
+{
+  "training_pairs": 10240,
+  "training_targets_in_heldout_input_state_bucket_8": 895,
+  "training_targets_in_bucket_9": 882,
+  "training_A_in_bucket8": 0,
+  "training_input_displacement_in_bucket9": 0
+}

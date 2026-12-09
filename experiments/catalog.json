@@ -1,0 +1,2744 @@
+{
+  "source_file_name": "midcube2x2 Experiment Tracker - Experiments.csv",
+  "source_sha256": "6b8352edb34e46ee7fe8cb5cb218afcb6c5def45b37881eb82a904dda2c14287",
+  "completion_rule": "Done column TRUE/DONE only. Unchecked entries are not automatically future work; only tracker IDs 76 and 81 remain follow-ups for this paper.",
+  "entries": [
+    {
+      "id": "T001",
+      "tracker_id": 1,
+      "source_csv_row": 2,
+      "source_order": 0,
+      "title": "Run 1: direct Transformer baseline",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Can a direct Transformer learn exact midpoints?",
+      "historical_setting": "cube2_midpoint_colab, QUICK = False",
+      "historical_notes": "Exact to D3; D4 92%, D5 66%, D6 7%, D7+ 0% (4.75M params)",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run1_cube2mid",
+      "artifact_paths": [
+        "results/legacy/drive_run1_cube2mid/results.json",
+        "notebooks/cube2_midpoint_colab.ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run1_cube2mid__checkpoints__best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run1_cube2mid__checkpoints__best.pt",
+          "sha256": "f74f60e1d70ffede94baf729d2ad414a6cbfbac4ab5734767defedd146e64c95"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T002",
+      "tracker_id": 2,
+      "source_csv_row": 3,
+      "source_order": 1,
+      "title": "Run 2: looped + step supervision + gated curriculum",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Does more computation and step supervision move the boundary?",
+      "historical_setting": "run2: RUN = looped_deep, SEED = 0",
+      "historical_notes": "Exact to D5; D6 62%; D7+ 0% (1.6M params)",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run2_and_explain/looped_deep_seed0",
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/looped_deep_seed0/results.json",
+        "results/legacy/drive_run2_and_explain/looped_deep_seed0/history.json",
+        "notebooks/midcube2x2_run2_colab.ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run2_and_explain__looped_deep_seed0__checkpoints__best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__looped_deep_seed0__checkpoints__best.pt",
+          "sha256": "3d25523a1c1d53e64237870894dabe2fe1687243ef5083a265599f1d95483843"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T003",
+      "tracker_id": 3,
+      "source_csv_row": 4,
+      "source_order": 2,
+      "title": "Sticker-error analysis (60 pairs/distance)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Are far-distance answers near misses?",
+      "historical_setting": "explain: sticker_errors",
+      "historical_notes": "No. D7+ answers 11-19 of 24 stickers wrong, no better than copying A; D6 errors mostly 1-3 stickers",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_sticker_errors/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T004",
+      "tracker_id": 4,
+      "source_csv_row": 5,
+      "source_order": 3,
+      "title": "Distance-only prediction",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Is the midpoint wall a distance wall?",
+      "historical_setting": "explain: distance_only",
+      "historical_notes": "Memorises short distances, guesses 9 beyond ~5; steps beat answers",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run2_and_explain/explain_distance_only",
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_distance_only/results.json",
+        "notebooks/midcube2x2_explain_colab(2ndversion).ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run2_and_explain__explain_distance_only__distance_only.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_distance_only__distance_only.pt",
+          "sha256": "f9f1c7ba9f58063f3d74e007c7b7ef9888bf6c15b6ae47f4f3a1b6128a63c2ce"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T005",
+      "tracker_id": 5,
+      "source_csv_row": 6,
+      "source_order": 4,
+      "title": "Permutation control puzzle (n = 10)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Other-puzzle controls",
+      "question": "Is the limit in the cube or the architecture?",
+      "historical_setting": "explain: control_sn",
+      "historical_notes": "No wall: 100% to distance 45; 99.6% on unseen displacements",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run2_and_explain/explain_control_sn",
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_control_sn/results.json",
+        "notebooks/midcube2x2_explain_colab(2ndversion).ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run2_and_explain__explain_control_sn__control_sn.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_control_sn__control_sn.pt",
+          "sha256": "fc51df7476ee2904644d9dce2f13d0b504858e2a863eadb33e0f5d3951d6b9bb"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T006",
+      "tracker_id": 6,
+      "source_csv_row": 7,
+      "source_order": 5,
+      "title": "Distance-7 memorisation (K = 1k / 10k / 100k / all)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Capacity or learnability at distance 7?",
+      "historical_setting": "explain: memorize_d7",
+      "historical_notes": "Fit/unseen: 100%/0.1%, 88%/0.4%, 16%/8%, 12%/9%; still rising at 4k steps",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run2_and_explain/explain_memorize_d7",
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_memorize_d7/results.json",
+        "notebooks/midcube2x2_explain_colab(2ndversion).ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt",
+          "sha256": "7ba9c5fe15cc71362d279b5a11aae3a7e4508318ea00abbd13c6cf92e9f30a7b"
+        },
+        {
+          "name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt",
+          "sha256": "5c2a58bc94d89d092d2b0f6d91cab64d3908bd5739fae73fd89cfc4d59dae19d"
+        },
+        {
+          "name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt",
+          "sha256": "972b30d030db0e398261c9315e17a340e5c84e2c6c7088e526567dd607389382"
+        },
+        {
+          "name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt",
+          "sha256": "6a098698bc22692f8773e6bd2277a1bcb82811856bbfba7f1b8b1fa410fc0ac5"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T007",
+      "tracker_id": 7,
+      "source_csv_row": 8,
+      "source_order": 6,
+      "title": "Long focused distance-7 run (20k steps)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Does D7 generalisation keep rising; are D<=6 kept?",
+      "historical_setting": "explain: long_d7",
+      "historical_notes": "D7: 0% -> 50% seen / 43% unseen after 20k steps; D5-6 dropped 4-11 points; levelling off. Wall is a frontier; triggers #17",
+      "code_version_reported_by_tracker": "notebook",
+      "preset": null,
+      "run_id": "legacy/drive_run2_and_explain/explain_long_d7",
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_long_d7/results.json",
+        "notebooks/archived_revisions/from_v2/midcube2x2_explain_colab.ipynb"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "drive_run2_and_explain__explain_long_d7__long_d7.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_long_d7__long_d7.pt",
+          "sha256": "80789cfd00ff11d329936fcba6baf2be41bef0869c73c3df72e77a92a6e3b1c5"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T008",
+      "tracker_id": 8,
+      "source_csv_row": 9,
+      "source_order": 7,
+      "title": "Legal-output projection",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does forcing legal cubes repair near misses; how many extra moves are wrong answers?",
+      "historical_setting": "explain: legal_projection",
+      "historical_notes": "D6: 62% -> 90% (iid), 51% -> 86% (unseen); D7+ legal but random (d(A,C)+d(C,B) ~17.2 vs 17.5 for a random cube)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_legal_projection/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T009",
+      "tracker_id": 9,
+      "source_csv_row": 10,
+      "source_order": 8,
+      "title": "Probing hidden states",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Where does distance information disappear inside the model?",
+      "historical_setting": "explain: probe",
+      "historical_notes": "Each pass extends recognisable distance by ~1; after pass 4-5, D7 recognised 80% (unseen) though midpoint output at D7 is 0%; D8-10 blur (25-40%)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "results/legacy/drive_run2_and_explain/explain_probe/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T010",
+      "tracker_id": 10,
+      "source_csv_row": 11,
+      "source_order": 9,
+      "title": "Sticker-error analysis, larger sample",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Paper-grade histogram",
+      "historical_setting": "analyze_checkpoint.py on run 3a's checkpoint (CPU)",
+      "historical_notes": "Done Nov 16 (500/distance). Within 1 sticker: D6 98%, D7 48% (run 2: 0%), D8+ 0%. D7 errors are bimodal: exact or 10-18 stickers off",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/analysis_frontier8/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T011",
+      "tracker_id": 11,
+      "source_csv_row": 12,
+      "source_order": 10,
+      "title": "Speed test of run 3 configurations",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Real step time and credit cost of each run 3 setting before committing",
+      "historical_setting": "run3: SPEED_TEST = True (built in)",
+      "historical_notes": "Measured in run 3a: 0.99 s/step on a T4 for frontier8, about 1.1 credits/h",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "notebooks/midcube2x2_run3_colab.ipynb"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Notebook timing code is available; the historical measured throughput is tracker-reported. Original runtime/session logs are excluded from the public tree."
+      ]
+    },
+    {
+      "id": "T012",
+      "tracker_id": 12,
+      "source_csv_row": 13,
+      "source_order": 11,
+      "title": "Run 3a: 8 passes + patient curriculum (~1.6M)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Do more passes push the frontier past 7 with generalisation?",
+      "historical_setting": "frontier8 via server watchdog",
+      "historical_notes": "Done Nov 15. Unseen displacements: D5 97%, D6 90%, D7 34%, D8+ 0%; exhaustive D7 42%; no distance traded away. D8 got only ~12 views per displacement",
+      "code_version_reported_by_tracker": "v2",
+      "preset": "frontier8",
+      "run_id": "frontier8_seed0",
+      "artifact_paths": [
+        "results/frontier8_seed0/results.json",
+        "results/frontier8_seed0/history.json",
+        "code/cube2mid_v2/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_seed0_best.pt",
+          "sha256": "50a4d2dc055365dd13f5d8d81521ae1d6a8480790fbae29221ad1152525e9f60"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 614,
+          "n": 1835,
+          "accuracy": 0.3346049046321526,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T013",
+      "tracker_id": 13,
+      "source_csv_row": 14,
+      "source_order": 12,
+      "title": "Probe of run 3a, pass by pass",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does distance recognition reach 8 with 8 passes?",
+      "historical_setting": "analyze_checkpoint.py on run 3a's checkpoint (CPU)",
+      "historical_notes": "Done Nov 16. No: passes 6-8 add little. Readable after pass 8: D7 93% (run 2 80%), D8 47% (run 2 38%), D9-10 21-47%. long_d8 should track the D8 probe too",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/analysis_frontier8/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T014",
+      "tracker_id": 14,
+      "source_csv_row": 15,
+      "source_order": 13,
+      "title": "long_d8: focused distance-8 run from run 3a",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Is distance 8 limited by training time or by capacity?",
+      "historical_setting": "./watchdog.sh long_d8 (preset in run_experiment.py, built and tested Nov 16)",
+      "historical_notes": "Done Nov 16. Answer: the model. D8 only ~1% (unseen 0.5%, exhaustive 7,437/870,072); D8 probe flat (35%); D7 fell 33.5% -> 14.1% unseen, D6 90% -> 82%",
+      "code_version_reported_by_tracker": "v2",
+      "preset": "long_d8",
+      "run_id": "long_d8_seed0",
+      "artifact_paths": [
+        "results/long_d8_seed0/results.json",
+        "code/cube2mid_v2/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "long_d8_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/long_d8_seed0_best.pt",
+          "sha256": "4dab21208591f905b6f1280c92c7938ab6fe98e755c9aafa8bc2106163a7a732"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 259,
+          "n": 1835,
+          "accuracy": 0.14114441416893733,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 10,
+          "n": 1821,
+          "accuracy": 0.0054914881933003845,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T015",
+      "tracker_id": 15,
+      "source_csv_row": 16,
+      "source_order": 14,
+      "title": "Run 3b: 8 passes, 2x wider (width 512, 6.34M), any-path loss",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Does width keep moving the wall (to 9), or does it stop at 8?",
+      "historical_setting": "./watchdog.sh frontier8_wide_anypath (code cube2mid_v5; watchdog reattached Nov 21 14:57)",
+      "historical_notes": "Done Nov 23, 10:57 am. THE WALL STAYS AT 8. Unseen: D1-6 99.5-100%, D7 93.3%, D8 0% (0/1,821), D9-10 0%, D11 0.1%; seen D7 96.1%, D8 0%; exhaustive D7 95.9% (218,282/227,536), D8 2 of 870,072. W = 8, F = 7. Recorded predictions: cap (8) HIT; per doubling (9) and linear (12) MISSED. Not borderline, so no second seed needed. Width 256 -> 512 only sharpened the edge (D7 23-46% -> 93%). Wall by width: 4-5 / 6 / 7 / 8 / 8. Gate passed D2-6 by step 9,500, D7 stopped on patience at 84.8%, D8 0% for the rest of training (34,500 steps). Runtime lost once (Nov 22 11:37 am), resumed from step 30,000; end-of-run memory warning was the exhaustive slice retrying smaller batches, all results complete. Open: is 8 the pass count? (see log Iteration 17 and row 31)",
+      "code_version_reported_by_tracker": "v5",
+      "preset": "frontier8_wide_anypath",
+      "run_id": "frontier8_wide_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_wide_anypath_seed0/results.json",
+        "results/frontier8_wide_anypath_seed0/history.json",
+        "code/cube2mid_v5/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_wide_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_wide_anypath_seed0_best.pt",
+          "sha256": "dd0fa0e34348333cbc2b616bada769f22e3950c5f37a8d09c2f169fe699f83ae"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 1712,
+          "n": 1835,
+          "accuracy": 0.9329700272479564,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T016",
+      "tracker_id": 16,
+      "source_csv_row": 17,
+      "source_order": 15,
+      "title": "Run 3c: 5 passes + patient curriculum (ablation)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Is it the extra passes or the patient curriculum?",
+      "historical_setting": "frontier5 via server watchdog (code cube2mid_v2)",
+      "historical_notes": "Done Nov 18, 5:22 am. Unseen: D4 99%, D5 92%, D6 62%, D7 0.4%, D8+ 0%; exhaustive D7 0.8%. Pre-set rule: D6 62% sits between 60 and 71 and D5 92% is above 90, so no clear verdict at D6/D5. D7 (not in the rule) is far below both 8-pass seeds (0.4% vs 7-34%). Reading: patience gave D6 51 -> 62% (vs run 2); the extra passes give D7 and most of D6. D8 0% with 5 or 8 passes: passes are not the wall",
+      "code_version_reported_by_tracker": "v2",
+      "preset": "frontier5",
+      "run_id": "frontier5_seed0",
+      "artifact_paths": [
+        "results/frontier5_seed0/results.json",
+        "results/frontier5_seed0/history.json",
+        "code/cube2mid_v2/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier5_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier5_seed0_best.pt",
+          "sha256": "219960f2209a7e4bcce156044b740eee34fe05281f2bbcd533c9ff87917beedf"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 7,
+          "n": 1835,
+          "accuracy": 0.0038147138964577656,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T017",
+      "tracker_id": 17,
+      "source_csv_row": 18,
+      "source_order": 16,
+      "title": "Repeat seed of run 3a (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Baselines and early training",
+      "question": "Is the main result stable? Also gives the seed-to-seed spread for the ablation's decision rule",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8 (code cube2mid_v2)",
+      "historical_notes": "Done Nov 17, 7:05 pm. The wall replicates; the edge does not. Unseen displacements seed 1 vs seed 0: D4 97 vs 99.5%, D5 94 vs 97%, D6 71 vs 90%, D7 7 vs 34%, D8+ 0 vs 0%. Exhaustive D7 11% vs 42%. Same gate schedule; seed 1 learned each distance more slowly (D6 66% vs 88% when patience ran out). One-jump mechanism replicates, about half a pass later. Seed spread at D6-7 is 19-26 points",
+      "code_version_reported_by_tracker": "v2",
+      "preset": "frontier8",
+      "run_id": "frontier8_seed1",
+      "artifact_paths": [
+        "results/frontier8_seed1/results.json",
+        "results/frontier8_seed1/history.json",
+        "code/cube2mid_v2/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_seed1_best.pt",
+          "sha256": "71e8a727112e281794474600fdf9a5d9584ae764c888015d2ebb576c634d4841"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 133,
+          "n": 1835,
+          "accuracy": 0.07247956403269755,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T018",
+      "tracker_id": 18,
+      "source_csv_row": 19,
+      "source_order": 17,
+      "title": "Small model, 8 passes (~0.4M), any-path loss",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Size trend at the low end: does a smaller model lose the edge or move the wall?",
+      "historical_setting": "./watchdog.sh frontier8_small_anypath (code cube2mid_v4)",
+      "historical_notes": "Done Nov 20, 10:58 pm. THE WALL MOVES TO 6. 404,754 parameters. Unseen: D1-4 99-100%, D5 95.1%, D6 0.1%, D7+ 0%; held-out states D5 98.6%, D6 0.1%; exhaustive D5 98.1%, D6 0.2%, D7+ 0. Snapping to legal cubes: D6 4-7%. D1-5 learned on the usual schedule (gates at steps 5k-19k); D6 stuck at 0.4% for the whole 8,000-step patience. Compare 1.6M any-path: D6 90-99%, D7 23-46%. Width moves the wall; passes (3c) and labels (any-path) do not. Second seed: row 41 (wall at 6 replicates)",
+      "code_version_reported_by_tracker": "v4",
+      "preset": "frontier8_small_anypath",
+      "run_id": "frontier8_small_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_small_anypath_seed0/results.json",
+        "results/frontier8_small_anypath_seed0/history.json",
+        "code/cube2mid_v4/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_small_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_small_anypath_seed0_best.pt",
+          "sha256": "5225fb99e2e96fc70266a709e25f9834253d6d631f6f349535fc371451538db7"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T019",
+      "tracker_id": 19,
+      "source_csv_row": 20,
+      "source_order": 18,
+      "title": "Fair distance-only run",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Removes the curriculum and step-count confound in steps-vs-answers",
+      "historical_setting": "to be added by Claude",
+      "historical_notes": "NOT NEEDED (decided Nov 22): the per-pass probes already separate reading distance from producing the midpoint",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T020",
+      "tracker_id": 20,
+      "source_csv_row": 21,
+      "source_order": 19,
+      "title": "Per-pass output analysis of run 3a and long_d8",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Where along the path does the answer break: is each pass's intermediate state right?",
+      "historical_setting": "analyze_passes.py (CPU, from best.pt)",
+      "historical_notes": "Done Nov 17. No partial paths: outputs are illegal until one pass, then the exact midpoint appears in one jump. Usual pass ~D-2 (D6 pass 4, D7 pass 5); legal = correct at every pass. D8 never appears in 3a despite enough passes. Retires 'model walks the path'",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/passes_frontier8/results.json",
+        "analysis/passes_long_d8/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T021",
+      "tracker_id": 21,
+      "source_csv_row": 22,
+      "source_order": 20,
+      "title": "Pancake puzzle control (n = 10, prefix reversals)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Other-puzzle controls",
+      "question": "Does the frontier appear on a second hard-distance group of the same size (3,628,800 states, diameter 11)?",
+      "historical_setting": "./watchdog.sh control_pancake (code cube2mid_v5)",
+      "historical_notes": "Done Nov 21, 1:46 am. YES, A FRONTIER, BUT GRADUAL. Same direct model (4.75M) and training as the adjacent-swap control (which was perfect to D45). Unseen displacements: D1 100%, D2 76% (few distinct held-out displacements), D3-5 95-98%, D6 85%, D7 57%, D8 27%, D9 10%, D10-11 1%. Seen distribution: D1-5 100%, D6 91%, D7 62%, D8 27%, D9 10%, D10-11 2%. Held-out states agree. Distance head exact 99% at D7, 95% D8, 90% D9, 85-87% D10-11: reads distance much better than it produces midpoints (unlike the cube's looped models). Cube with the same architecture (run 1): D6 7%, D7 0%. Validation still rising slowly at the end (63.0 -> 63.7%)",
+      "code_version_reported_by_tracker": "v5",
+      "preset": "control_pancake",
+      "run_id": "control_pancake_seed0",
+      "artifact_paths": [
+        "results/control_pancake_seed0/results.json",
+        "results/control_pancake_seed0/history.json",
+        "code/cube2mid_v5/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "control_pancake_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/control_pancake_seed0_best.pt",
+          "sha256": "694445868eb7268dea6b5b5d58219046bda2ca422ba76dff96144a69eb765159"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T022",
+      "tracker_id": 22,
+      "source_csv_row": 23,
+      "source_order": 21,
+      "title": "Step-supervision ablation: run 3a without step supervision",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Is step supervision what makes the model compute instead of memorise?",
+      "historical_setting": "frontier8_nosteps via server watchdog (code cube2mid_v4)",
+      "historical_notes": "Done Nov 19, 6:52 pm. Small effect, not essential. Unseen: D4 98%, D5 95%, D6 68%, D7 2.3%, D8+ 0%; exhaustive D7 4.1% (3a seeds with step supervision: D5 94-97%, D6 71-90%, D7 7-34%, exhaustive D7 11-42%). Pre-set rule: D5 kept (>=94%), D6 within the seed range (68 vs 71%, intervals overlap), no memorisation (iid-unseen gap 12 pts at D6 vs 10 for seed 1); only D7 is clearly below the weaker seed (2.3% vs 7.2%, intervals apart). Verdict: step supervision helps a little at D7, it is not what makes the model generalise. D8 0%: the wall does not depend on it",
+      "code_version_reported_by_tracker": "v4",
+      "preset": "frontier8_nosteps",
+      "run_id": "frontier8_nosteps_seed0",
+      "artifact_paths": [
+        "results/frontier8_nosteps_seed0/results.json",
+        "results/frontier8_nosteps_seed0/history.json",
+        "code/cube2mid_v4/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_nosteps_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_nosteps_seed0_best.pt",
+          "sha256": "a695c57f47310a8b39a56cf674474e271fa4bad9177004a4713dc71ba5074081"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 43,
+          "n": 1835,
+          "accuracy": 0.023433242506811988,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T023",
+      "tracker_id": 23,
+      "source_csv_row": 24,
+      "source_order": 22,
+      "title": "Related work to verify and cite",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "kSubS (NeurIPS 2021), Tiny Recursive Model / HRM, Deep Improvement Supervision, Recursive Stem Model, deep-thinking networks, CayleyPy",
+      "historical_setting": "Claude",
+      "historical_notes": "Done Nov 23 (paper Stage 1): 19 references re-verified today on arXiv/PMLR/ACL/Nature/NeurIPS/ICLR sites (title, all authors, year, venue, ID/DOI); table + positioning statement in the log section 'Paper writing, Stage 1'. Flagged and not cited: Fink 2026 (not found), Asadulaev 2025 and Hakimi 2026 (not re-checked)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/refs.bib"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Original literature/review working notes are not published; current manuscript is linked as a later work product, not as the original review record."
+      ]
+    },
+    {
+      "id": "T024",
+      "tracker_id": 24,
+      "source_csv_row": 25,
+      "source_order": 23,
+      "title": "Continue long_d7 for 20k more steps",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Tests the fitted exposure law (predicts ~67% fit)",
+      "historical_setting": "to be added by Claude",
+      "historical_notes": "NOT NEEDED (decided Nov 22): tests a side question about training exposure, not the wall",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T025",
+      "tracker_id": 25,
+      "source_csv_row": 26,
+      "source_order": 24,
+      "title": "Plain MLP baseline",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Is the frontier architecture-independent?",
+      "historical_setting": "to be added by Claude",
+      "historical_notes": "NOT NEEDED (decided Nov 22): would almost surely be weaker and changes no claim",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T026",
+      "tracker_id": 26,
+      "source_csv_row": 27,
+      "source_order": 25,
+      "title": "Symmetry-canonicalised model",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Can built-in symmetry push the frontier?",
+      "historical_setting": "to be added by Claude",
+      "historical_notes": "NOT NEEDED for this paper (decided Nov 22): changes the question; future work",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T027",
+      "tracker_id": 27,
+      "source_csv_row": 28,
+      "source_order": 26,
+      "title": "Distance-table structure analysis + failure correlation",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Why: what makes some pairs fail?",
+      "historical_setting": "Claude, on CPU (structure.py, correlate.py, midcount.py)",
+      "historical_notes": "Done Nov 17. Graph nearly a tree to D8 (2+ shortest paths: 16% of D7, 26% of D8; tree-like ends at 9-10). Failures track label ambiguity: seed 0 D6 99.6% with one shortest path vs 76% with several; D7 56% vs 11%; D7 pairs with 2+ midpoints 8.5%. Correct answers on ambiguous pairs are the canonical tie-break midpoint 79-96% of the time. Unique-midpoint pairs still fall with depth (D8 0%)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/legacy_scripts/structure.py",
+        "analysis/legacy_scripts/correlate.py",
+        "analysis/legacy_scripts/midcount.py",
+        "analysis/analysis_frontier8_anypath/correlate_anypath.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Structure/correlation code and a related correlation artifact are linked. Some generated structural arrays and the original complete workspace were not retained in the public release."
+      ]
+    },
+    {
+      "id": "T028",
+      "tracker_id": 28,
+      "source_csv_row": 29,
+      "source_order": 27,
+      "title": "Verify theory citations",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Demaine et al. 2018; fixed-depth Transformer limits; Allen-Zhu & Li 2024 capacity",
+      "historical_setting": "Claude",
+      "historical_notes": "Done Nov 23: Sanford-Hsu-Telgarsky (ICML 2024), Merrill-Sabharwal (TACL 2023, doi 10.1162/tacl_a_00562), Liu et al. (ICLR 2023), Giannou et al. (ICML 2023) verified; see log Stage 1",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/refs.bib"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Original literature/review working notes are not published; current manuscript is linked as a later work product, not as the original review record."
+      ]
+    },
+    {
+      "id": "T029",
+      "tracker_id": 29,
+      "source_csv_row": 30,
+      "source_order": 28,
+      "title": "Read arXiv 2607.26241",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Has someone already shown a similar limit for group distances?",
+      "historical_setting": "Claude (built-in browser)",
+      "historical_notes": "Done Nov 16. Fink 2026: GNN predicts geodesic lengths in infinite groups (BS(1,2), Artin), crypto application. Related, not overlapping: no midpoint states, no exact verification, no Transformers. Cite",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/refs.bib"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Original literature/review working notes are not published; current manuscript is linked as a later work product, not as the original review record."
+      ]
+    },
+    {
+      "id": "T030",
+      "tracker_id": 30,
+      "source_csv_row": 31,
+      "source_order": 29,
+      "title": "Draft the paper",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "superseded administrative entry",
+      "category": "Writing, review and release history",
+      "question": "Write-up from all results files",
+      "historical_setting": "Claude, then Uday revises",
+      "historical_notes": "Superseded by row 47 (#45, the draft started Nov 21 as a Doc)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T031",
+      "tracker_id": 31,
+      "source_csv_row": 32,
+      "source_order": 30,
+      "title": "Run 3d: 12 passes, any-path, width 256 (~1.6M)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Is the cap at 8 the cube's structure or the 8-pass budget?",
+      "historical_setting": "./watchdog.sh frontier12_anypath (code cube2mid_v7, preset added and CPU smoke-tested Nov 23)",
+      "historical_notes": "DONE Nov 24, 6:53 pm (about 29 h on T4 incl. one runtime loss + resume at step 48k; [personal quota/balance omitted].25 after). RESULT: W STAYS 8 -> pass count is not what holds the wall at 8. Unseen D5 99.4%, D6 99.7%, D7 55.9%, D8 0/1,821, D9-11 0 (iid D7 68.9%). Exhaustive D7 65.7%, D8 0/870,072. W 8, F 7 (8-pass seeds: W 8/8, F 6/6; D7 46.4/22.7%), D7 gain is inside the 8-pass seed spread. CPU checks: per-pass probe reads D7 90% by pass 6, 95% from pass 7; D8 45-64% from pass 5 to 12 with no upward trend (8-pass: 47-55%), so passes 9-12 add no reading. Answers sit 3 moves from A (D6 798/798, D7 454/455 legal). Per pair D7 P(valid|probe right) 59% vs 0% wrong. Size-matched interventions (passes 4, 6): distance 29%, random 34%, high-variance 23%; answer never moves to injected midpoint (0%). Paper v3.3 updated (abstract, ledger, Table 3 row, passes paragraph, answer-depth, interventions, limitations, conclusion).",
+      "code_version_reported_by_tracker": "v7",
+      "preset": "frontier12_anypath",
+      "run_id": "frontier12_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier12_anypath_seed0/results.json",
+        "results/frontier12_anypath_seed0/history.json",
+        "code/cube2mid_v7/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier12_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier12_anypath_seed0_best.pt",
+          "sha256": "fb341e016509790a1bcf8c94b044945a129cd8b25d2a795c4f9380bfe4899ade"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 1026,
+          "n": 1835,
+          "accuracy": 0.5591280653950954,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T032",
+      "tracker_id": 32,
+      "source_csv_row": 33,
+      "source_order": 31,
+      "title": "Per-pass outputs + probe of seed 1",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does the mechanism replicate across seeds; why is seed 1 weaker at D6-7?",
+      "historical_setting": "analyze_passes.py, analyze_checkpoint.py --what probe (CPU, from seed 1's best.pt)",
+      "historical_notes": "Done Nov 17. Mechanism replicates: no partial paths, legal = valid at every pass, one jump. Seed 1 jumps about half a pass later (D6 most often pass 5 vs pass 4; D7 pass 6 vs 5). Final probe equal to seed 0 (D7 92 vs 93%, D8 53 vs 47%): both seeds read distance equally well by pass 8; seed 1 is slower to read and to produce. Sticker-error part ran out of workspace memory (not needed)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/passes_frontier8_seed1/results.json",
+        "analysis/analysis_frontier8_seed1/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T033",
+      "tracker_id": 33,
+      "source_csv_row": 34,
+      "source_order": 32,
+      "title": "Repeat seed of the any-path run (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Is the any-path gain stable across seeds?",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8_anypath (code cube2mid_v4)",
+      "historical_notes": "Done Nov 20, 1:35 pm. GAIN REPLICATES, SMALLER THAN SEED 0. Unseen: D5 98.9%, D6 89.9%, D7 22.7%, D8+ 0%; exhaustive D6 91.9%, D7 31.2%. Same-seed comparison with canonical labels (run 3a seed 1): D6 71.1 -> 89.9%, D7 7.2 -> 22.7%, exhaustive D7 11.0 -> 31.2%. Seed 0 pair: D6 90.1 -> 98.8%, D7 33.5 -> 46.4%. So any-path adds about +9 to +19 points at D6 and +13 to +16 at D7 within each seed; seed-to-seed spread remains (any-path D7 23-46%). Ambiguity gap closed again (D6 94% one path vs 88% several; canonical seed 1: 90 vs 26). Unlike seed 0, single-path pairs also rose (D7 15 -> 34%). D8 0%",
+      "code_version_reported_by_tracker": "v4",
+      "preset": "frontier8_anypath",
+      "run_id": "frontier8_anypath_seed1",
+      "artifact_paths": [
+        "results/frontier8_anypath_seed1/results.json",
+        "results/frontier8_anypath_seed1/history.json",
+        "code/cube2mid_v4/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_seed1_best.pt",
+          "sha256": "404af95a98477a1efe1feb8f40d336522d5de01c465ccbed1ccbc80233e7f245"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 416,
+          "n": 1835,
+          "accuracy": 0.22670299727520435,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T034",
+      "tracker_id": 34,
+      "source_csv_row": 35,
+      "source_order": 33,
+      "title": "Any-path loss: run 3a with any shortest path accepted (frontier8_anypath)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Is the arbitrary tie-break label part of the wall? Can it break distance 8?",
+      "historical_setting": "./watchdog.sh frontier8_anypath (code cube2mid_v4)",
+      "historical_notes": "Done Nov 19, 12:41 am. BIG GAIN AT THE EDGE, WALL UNCHANGED. Unseen: D5 99.1%, D6 98.8% (3a seeds 71-90%), D7 46.4% (7-34%), D8+ 0%; exhaustive D6 99.3%, D7 56.7% (11-42%). Ambiguity penalty gone: D6 99.6% one shortest path vs 98.8% two; D7 58.5% vs 53%. Single-path accuracy unchanged vs seed 0 (D6 99.6%, D7 ~56-58%): the gain is all on ambiguous pairs. D8 0% even on single-path pairs: depth, not labels, sets the wall. Second seed: row 34 (gain replicates)",
+      "code_version_reported_by_tracker": "v4",
+      "preset": "frontier8_anypath",
+      "run_id": "frontier8_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_seed0/results.json",
+        "results/frontier8_anypath_seed0/history.json",
+        "code/cube2mid_v4/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_seed0_best.pt",
+          "sha256": "f1caec1f95b7e4b65cfe540a0213b40fd87dadee04c377b546bdcbb82b475103"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 851,
+          "n": 1835,
+          "accuracy": 0.46376021798365125,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T035",
+      "tracker_id": 35,
+      "source_csv_row": 36,
+      "source_order": 34,
+      "title": "Per-pass outputs, probe and path-structure split of run 3c",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Why does 3c miss distance 7 when it has 5 passes?",
+      "historical_setting": "analyze_passes.py, analyze_checkpoint.py --what probe, correlate_3c.py (CPU)",
+      "historical_notes": "Done Nov 18. 3c reads distance 7 at 86% after its last pass (8-pass seeds: 79-85% at pass 5), yet produces it at 0.4%: in the 8-pass models the D7 midpoint appears about one pass after D7 becomes readable, and 3c has no pass left. Same one-jump mechanism; D5-6 jump at the same pass as seed 0. Ambiguity pattern replicates: D6 86% with one shortest path vs 8% with several",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/passes_frontier5/results.json",
+        "analysis/analysis_frontier5/results.json",
+        "analysis/analysis_frontier5/correlate_3c.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T036",
+      "tracker_id": 36,
+      "source_csv_row": 37,
+      "source_order": 35,
+      "title": "Per-pass outputs, probe and path-structure split of the any-path run",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Did the any-path loss change how the model reads distance, or only what it outputs?",
+      "historical_setting": "analyze_passes.py, analyze_checkpoint.py --what probe, correlate_any.py (CPU)",
+      "historical_notes": "Done Nov 19. Only the output: distance readout after pass 8 is the same as every other model (D7 91%, D8 55%, flat from pass 6). Same one-jump behaviour; the D7 midpoint now appears over passes 5-8 (most at pass 6), using the extra passes 3c lacked. Ambiguity gap closed (D6 99.6% vs 98%; D7 58.5% vs 50%); D8 0% on single-path pairs too",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/passes_frontier8_anypath/results.json",
+        "analysis/analysis_frontier8_anypath/results.json",
+        "analysis/analysis_frontier8_anypath/correlate_anypath.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T037",
+      "tracker_id": 37,
+      "source_csv_row": 38,
+      "source_order": 36,
+      "title": "Per-pass outputs, probe and path-structure split of the no-step-supervision run",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does step supervision change how the model computes, even if answers change little?",
+      "historical_setting": "analyze_passes.py, analyze_checkpoint.py --what probe, correlate_ns.py (CPU)",
+      "historical_notes": "Done Nov 19. Yes: without per-pass targets the model outputs nothing legal before pass 7 and reads distance much worse by its last pass (D6 93% vs 99-100%, D7 57% vs 91-93%, D8 34% vs 47-55%); distance 5 becomes readable only at pass 6 (pass 3 with step supervision). Ambiguity pattern holds: D6 88% one shortest path vs 27% several",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/passes_frontier8_nosteps/results.json",
+        "analysis/analysis_frontier8_nosteps/results.json",
+        "analysis/analysis_frontier8_nosteps/correlate_nosteps.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T038",
+      "tracker_id": 38,
+      "source_csv_row": 39,
+      "source_order": 37,
+      "title": "Probe and path-structure split of the any-path repeat seed",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does the repeat seed show the same mechanism?",
+      "historical_setting": "analyze_checkpoint.py --what probe, correlate_any1.py (CPU)",
+      "historical_notes": "Done Nov 20. Yes: ambiguity gap closed (D6 94% vs 88%, D7 34% vs 26%); probe after pass 8 D7 93%, D8 49%, flat from pass 6, like every other step-supervised model",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/cloud_workspace/checks63/A_frontier8_anypath_seed1.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "A later per-pair/probe check is available. The tracker places the original full probe/path-split analysis in a private workspace; do not treat the linked later sample as an identical reproduction."
+      ]
+    },
+    {
+      "id": "T039",
+      "tracker_id": 39,
+      "source_csv_row": 40,
+      "source_order": 38,
+      "title": "Probe of the small any-path model",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does the small model's distance reading stop earlier too?",
+      "historical_setting": "analyze_checkpoint.py --what probe (CPU)",
+      "historical_notes": "Done Nov 20. Yes: after the last pass D5 98%, D6 89%, D7 30%, D8 23% (1.6M models: D7 91-93%, D8 47-55%). Flat from pass 6, so not short of passes. Same pattern two distances lower: midpoints are produced only up to where distance is read reliably",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/analysis_frontier8_small_anypath/results.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T040",
+      "tracker_id": 40,
+      "source_csv_row": 41,
+      "source_order": 39,
+      "title": "Repeat seed of the small any-path model (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Is the wall at 6 for the small model seed-robust? Makes the width effect two seeds",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8_small_anypath (code cube2mid_v5)",
+      "historical_notes": "Done Nov 21, 11:30 am. WALL AT 6 REPLICATES. Unseen: D1-4 94-100%, D5 63.6%, D6+ 0%; seen distribution D5 81.7%, D6 0%; exhaustive D5 80.8%, D6 0/50,136. Seed 0: D5 95.1%, D6 0.1%. Seeds differ below the wall (D5 95 vs 64), the wall does not move. D4 and D5 never passed the 95% gate (87%, 69%). Probe after pass 8: D4 95%, D5 82%, D6 37%, D7 15%",
+      "code_version_reported_by_tracker": "v5",
+      "preset": "frontier8_small_anypath",
+      "run_id": "frontier8_small_anypath_seed1",
+      "artifact_paths": [
+        "results/frontier8_small_anypath_seed1/results.json",
+        "results/frontier8_small_anypath_seed1/history.json",
+        "code/cube2mid_v5/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_small_anypath_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_small_anypath_seed1_best.pt",
+          "sha256": "75c8511f82f762763487d6c6239fda214822e1203497cd9f1fa6f10fa7639c62"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T041",
+      "tracker_id": 41,
+      "source_csv_row": 42,
+      "source_order": 40,
+      "title": "Looped 8-pass model on the pancake puzzle",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Other-puzzle controls",
+      "question": "Does the looped model hit a sharp wall on the pancake like on the cube, or a gradual fall?",
+      "historical_setting": "./watchdog.sh control_pancake_looped (code cube2mid_v6)",
+      "historical_notes": "Done Nov 21, 6:48 pm. GRADUAL, NO CLIFF. 1.59M params, same training as the direct pancake run. Unseen: D5 99%, D6 90%, D7 74%, D8 36%, D9 17%, D10 5%, D11 2% (direct: 96/85/57/27/10/1/1). W = 10, F = 7. Probe after pass 8: D6 99%, D7 96%, D8 90%, D9 80%, D10 70% - reads distance far beyond where it produces. Cube's sharp wall is cube-specific: reading limit on the cube (cliff) vs construction limit on the pancake (slope). Legal-but-wrong outputs a few % (D7 81% legal vs 74% valid)",
+      "code_version_reported_by_tracker": "v6",
+      "preset": "control_pancake_looped",
+      "run_id": "control_pancake_looped_seed0",
+      "artifact_paths": [
+        "results/control_pancake_looped_seed0/results.json",
+        "results/control_pancake_looped_seed0/history.json",
+        "code/cube2mid_v6/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "control_pancake_looped_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/control_pancake_looped_seed0_best.pt",
+          "sha256": "710781f602f7dfbefecaff647b12c1ef04e8d229182648f1142b9032dd8f3a03"
+        }
+      ],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T042",
+      "tracker_id": 42,
+      "source_csv_row": 43,
+      "source_order": 41,
+      "title": "Is distance a sum of pairwise pieces? (decomposability test)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Why does the adjacent-swap puzzle have no frontier while the cube and pancake do?",
+      "historical_setting": "analysis_decomposable.py (CPU)",
+      "historical_notes": "Done Nov 21. Least-squares fit of distance from pairwise order features (+ first-order), held-out displacements: adjacent swaps R2 1.000, exact 100%; cube R2 0.50-0.54, exact 18-22%; pancake R2 0.22-0.53, exact 12-15%. The frontier-free puzzle is exactly the one whose distance is a sum of pairwise terms",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/analysis_decomposable/decomposable.json",
+        "analysis/legacy_scripts/analysis_decomposable.py"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "The archived results and a later retained analysis script are linked. The original tracker associates this analysis with v5, but that exact script is absent from the retained v5 ZIP; the linked script is from the later retained source copy."
+      ]
+    },
+    {
+      "id": "T043",
+      "tracker_id": 43,
+      "source_csv_row": 44,
+      "source_order": 42,
+      "title": "Width sweep, part 1: any-path model at width 64 (0.10M)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Wall distance at the smallest width; first test of the prediction written in the log on Nov 21",
+      "historical_setting": "./watchdog.sh frontier8_tiny_anypath (code cube2mid_v6)",
+      "historical_notes": "Done Nov 22, 1:02 am: 104,082 params. Unseen D2 98.9%, D3 74.4%, D4 6.3%, D5+ 0% (seen: D3 98.2%, D4 12.4%; exhaustive D3 91.6%, D4 13.4%). W = 5 (predicted 5: hit), F = 3 (predicted 4-5: miss). Probe after pass 8: D3 86%, D4 75%, D5 47%. Wall by width so far: 5 / 6 / 8 for 64 / 128 / 256",
+      "code_version_reported_by_tracker": "v6",
+      "preset": "frontier8_tiny_anypath",
+      "run_id": "frontier8_tiny_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_tiny_anypath_seed0/results.json",
+        "results/frontier8_tiny_anypath_seed0/history.json",
+        "code/cube2mid_v6/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_tiny_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_tiny_anypath_seed0_best.pt",
+          "sha256": "3384a455fb3107e862fe1d1d49d27a884c1fcf4edcadec5aee09c364b37de5c7"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T046",
+      "tracker_id": 46,
+      "source_csv_row": 45,
+      "source_order": 43,
+      "title": "Width sweep, part 2: any-path model at width 192 (0.90M)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Middle of the width trend; prediction W 6-7, F 5",
+      "historical_setting": "./watchdog.sh frontier8_mid_anypath (code cube2mid_v6)",
+      "historical_notes": "Done Nov 22, 4:30 pm: 902,034 params. Unseen D4 99.7%, D5 97.4%, D6 35.2%, D7+ 0% (seen: D6 50.6%; exhaustive D6 46.3%). Unseen D1 80.7% (very few distance-1 displacements in the held-out bucket). W = 7 (predicted 6-7: hit), F = 5 (predicted 5: hit). Probe after pass 8: D5 99%, D6 92%, D7 29%, D8 22%. Wall by width: 5 / 6 / 7 / 8 for 64 / 128 / 192 / 256 - one distance per 64 width. Second prediction for 3b recorded in the log (linear 12, doubling 9, cap 8)",
+      "code_version_reported_by_tracker": "v6",
+      "preset": "frontier8_mid_anypath",
+      "run_id": "frontier8_mid_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_mid_anypath_seed0/results.json",
+        "results/frontier8_mid_anypath_seed0/history.json",
+        "code/cube2mid_v6/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_mid_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_mid_anypath_seed0_best.pt",
+          "sha256": "4cad822782881b4fc143c0e52c8e22076112cfb9b8c6ba4604391cbf61b48bea"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T047",
+      "tracker_id": 47,
+      "source_csv_row": 46,
+      "source_order": 44,
+      "title": "Width 64, second seed (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Is the width-64 point of the wall-vs-width line seed-robust?",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8_tiny_anypath (code cube2mid_v6), in parallel with 3b",
+      "historical_notes": "Done Nov 22, 11:24 pm: 104,082 params. Unseen D2 95.9%, D3 65.6%, D4+ 0% (seen: D3 89.1%, D4 0%; exhaustive D3 79.1%, D4 0/1,847). W = 4 (seed 0: 5; predicted 5: miss for this seed), F = 3 (same as seed 0; predicted 4-5: miss). Frontier replicates; the wall differs only because seed 0's D4 (6.3%) is just above the 5% line. Width 64 is the only width where seeds disagree on W. Wall by width now 4-5 / 6 / 7 / 8. Probe after pass 8: D3 80%, D4 60%, D5 27% (seed 0: 86/75/47). Produces D3 at 66% while reading it at 80%, so the read-vs-produce threshold was corrected from 85-90% to about 80% (draft, log, fig 3). Gate never fired; all unlocks by patience",
+      "code_version_reported_by_tracker": "v6",
+      "preset": "frontier8_tiny_anypath",
+      "run_id": "frontier8_tiny_anypath_seed1",
+      "artifact_paths": [
+        "results/frontier8_tiny_anypath_seed1/results.json",
+        "results/frontier8_tiny_anypath_seed1/history.json",
+        "code/cube2mid_v6/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_tiny_anypath_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_tiny_anypath_seed1_best.pt",
+          "sha256": "561645a63f73dcdcbdc843232aeda51014e148301b4577f437788beef2ef998d"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T048",
+      "tracker_id": 48,
+      "source_csv_row": 47,
+      "source_order": 45,
+      "title": "Causal test of the distance representation (activation patching)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does the model USE the distance it reads?",
+      "historical_setting": "analysis_steering.py (crude) + analysis_steering2.py (distance subspace), CPU; any-path seed 0 (1.6M), repeated on width 192 (mid) and width 128 (small s0)",
+      "historical_notes": "Done Nov 22 (both versions, three widths). Crude mean shift over all positions: no steering, same as random. Finer, 4-dim distance subspace, 1.6M: (1) the subspace matters - copying in another pair's subspace values changes 39% of answers vs 5% for a random 4-dim subspace; (2) the answer is not read from it - no change moved the output to the target's halfway point (max 1%); shifting a D5 pair toward 7 after pass 4 makes the probe read 7 for 100% of pairs while 72% of outputs stay exact D5 midpoints. REPEATED ON WIDTHS 192 AND 128 (passes 3-4, interchange + 2x shift): same at every width - interchange in the distance subspace changes 31-53% of answers vs 1-8% random; 2x shift makes the probe read the target 24-42% vs 4-7% random; target halfway point at most 0.3%. Width 192, source 4, pass 4: probe reads the target for 100% of pairs while 96-98% of outputs stay correct. Readable distance is a marker of a shared computation, not the variable the answer is built from, at all three widths",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/patching/analysis_steering.py",
+        "analysis/patching/analysis_steering2.py",
+        "analysis/patching/steer_anypath0.json",
+        "analysis/patching/steer2.json",
+        "analysis/patching/steer2_mid_ds4.json",
+        "analysis/patching/steer2_small_fast.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T049",
+      "tracker_id": 49,
+      "source_csv_row": 48,
+      "source_order": 46,
+      "title": "How many dimensions does distance take? (representation size vs width)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Does each extra distance need a fixed number of hidden dimensions, which would explain the straight wall-vs-width line?",
+      "historical_setting": "analysis_repdim.py (CPU), 6 models: widths 64, 128 (2 seeds), 192, 256 (2 seeds)",
+      "historical_notes": "Done Nov 22. HYPOTHESIS REJECTED, CLEANER ANSWER: every distance a model reads at all is read from ~4 principal components (8 at most, D7 at 1.6M); effective dimension of the distance-class means 1.9-2.7 at every width (no growth). Distances beyond the reach are not readable from all components either (D8 best 44-55% at 1.6M). The wall is not lack of room to store distance; width buys computing distance further",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/repdim/analysis_repdim.py",
+        "analysis/repdim/repdim.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T044",
+      "tracker_id": 44,
+      "source_csv_row": 49,
+      "source_order": 47,
+      "title": "Re-score final models on a fresh never-seen test sample (new seed)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Removes the 'test set looked at too often' objection",
+      "historical_setting": "Claude, CPU, from the best.pt files in Downloads",
+      "historical_notes": "Done Nov 21 evening. 7 models (seed 20261121, 20k unseen-displacement + 20k unseen-state pairs): every distance within ~2 points of the original test sets (e.g. any-path s0 D6 98.8 -> 99.2%, D7 46.4 -> 44.6%; D8 0% in all). Run 3a seed 0 and long_d8 not re-scored (models not in Downloads)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/fresh_test/fresh_test.json",
+        "analysis/fresh_test/fresh_test.py"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T045",
+      "tracker_id": 45,
+      "source_csv_row": 50,
+      "source_order": 48,
+      "title": "First draft of the paper",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "superseded administrative entry",
+      "category": "Writing, review and release history",
+      "question": "Write-up of all results; width section completed after the sweep",
+      "historical_setting": "Claude, as a Doc; Uday and the professor comment",
+      "historical_notes": "Nov 23: full draft v2 written (all sections, 5 tables, discussion, verified references) after Stage 1 (19 verified refs) and Stage 2 (contributions C1-C4, claim-evidence audit). Stage 4 reviewer audit done: 6 overclaims/inconsistencies fixed, 1 limitation added (see log 'Paper writing, Stages 3-4'). Placeholders: 12-pass result, width-192 seed 1, release links. Next: insert figures, LaTeX/TMLR template, professor review",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T050",
+      "tracker_id": 50,
+      "source_csv_row": 51,
+      "source_order": 49,
+      "title": "Paper figures 1-6",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Figures for the paper: accuracy by distance per width, wall vs width with the 3b predictions, read vs produce, cube vs pancake, probe by pass, task diagram",
+      "historical_setting": "make_figures.py (matplotlib, CPU) from the results files",
+      "historical_notes": "Done Nov 22 (drafts). Fig 2 gets the 3b point when it lands; Fig 3 shows reading at 85%+ is necessary but not sufficient (e.g. D11 read 100%, produced 0%). While making them, found run 1's numbers in the draft and in the log's pancake table were seen-distribution (66% / 7%); corrected to unseen D5 53.1%, D6 2.7%",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "figures/README.md",
+        "figures/legacy/make_figures.py",
+        "figures/legacy/fig1_v40.py",
+        "figures/legacy/fig2_v40.py"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T051",
+      "tracker_id": 51,
+      "source_csv_row": 52,
+      "source_order": 50,
+      "title": "Width 192, second seed (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Makes every width below 512 two seeds (64 already showed seeds can differ by one distance)",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8_mid_anypath (code cube2mid_v6), in parallel with run 3d",
+      "historical_notes": "DONE Nov 24, 3:08 am (14.2 h on T4; [personal quota/balance omitted].02 after). Unseen D5 99.5%, D6 92.2%, D7 14.7%, D8 0% (seed 0: 97.4 / 35.2 / 0 / 0). W = 8, F = 6 (seed 0: W 7, F 5): the width-192 wall differs by one between seeds, like width 64. Wall by width now 4-5 / 6 / 7-8 / 8 / 8; F 3 / 5 / 5-6 / 6 / 7. Exhaustive D7 21.6%, D8 0/870,072. CPU check: D7 P(valid|probe right) 21% vs 0% if wrong; probe reads D7 at 68% (seed 0: 28%). Paper v3.2 Table 1, Fig 1, Fig 2, seeds paragraph updated.",
+      "code_version_reported_by_tracker": "v6",
+      "preset": "frontier8_mid_anypath",
+      "run_id": "frontier8_mid_anypath_seed1",
+      "artifact_paths": [
+        "results/frontier8_mid_anypath_seed1/results.json",
+        "results/frontier8_mid_anypath_seed1/history.json",
+        "code/cube2mid_v6/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_mid_anypath_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_mid_anypath_seed1_best.pt",
+          "sha256": "a60a393de3ef14974b813e295e11147fa5cc40e67bf0edc9c039eb973da095c4"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 269,
+          "n": 1835,
+          "accuracy": 0.14659400544959128,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T052",
+      "tracker_id": 52,
+      "source_csv_row": 53,
+      "source_order": 51,
+      "title": "No-curriculum baseline: width 256, 8 passes, any-path, all distances mixed from step 0",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Is the wall at 8 caused by the easy-first gated curriculum? (reviewer objection)",
+      "historical_setting": "./watchdog.sh frontier8_anypath_nocurr (code cube2mid_v8, preset added Nov 23)",
+      "historical_notes": "DONE Nov 25, 00:18 am (~20 h T4; [personal quota/balance omitted].53 after). RESULT: WALL FALLS TO 7 without the curriculum. Unseen D4 97.8%, D5 77.6%, D6 9.0%, D7+ 0 (exhaustive D6 11.0%, D7 0/227,536). W 7, F 5 (curriculum seeds: W 8, F 6). Converged: val accuracy flat (<0.2 pt) over last 10k steps. Edge failures are near misses: projection to nearest legal state D5 77.6->98.6%, D6 9.0->46.1% (curriculum models: <2 pt). Probe after pass 8 reads D7 100%, D8 98%, D9 96% (head trained on all distances) yet produces D6 9%: reading not sufficient at width 256. Answers floor(D/2) from A (D5 2 moves, D6 3). Curriculum pushes the wall out; it does not cause it. ~60% of each batch is D8-10 without curriculum.",
+      "code_version_reported_by_tracker": "v8",
+      "preset": "frontier8_anypath_nocurr",
+      "run_id": "frontier8_anypath_nocurr_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_nocurr_seed0/results.json",
+        "results/frontier8_anypath_nocurr_seed0/history.json",
+        "code/cube2mid_v8/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_nocurr_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_nocurr_seed0_best.pt",
+          "sha256": "8b5ebab1d832b45f0e06caa47bed57562b511df1cd673c8419a901b03aefe18f"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 0,
+          "n": 1835,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T053",
+      "tracker_id": 53,
+      "source_csv_row": 54,
+      "source_order": 52,
+      "title": "Why is the wall at 8? Structure + output analysis",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Turn 'no theory for the wall' into a tested account",
+      "historical_setting": "CPU (Claude workspace): sphere sizes, midpoints and shortest paths per distance; which split (3+4 or 4+3) the width-512 model picks at D7; how far off its D8 outputs are",
+      "historical_notes": "DONE Nov 23 (part 1): widths 256/512 never output a state 4+ moves from A at D6-10; every legal answer is exactly 3 from A; wall = first D whose label is 4 from A. Exceptions: long_d8 4/800 at (4,4); w512 D11 4/800. Width 192 fails D7 at 3 moves, so it does not explain smaller widths. Causal test = row #57",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/cloud_workspace/why8/analysis_why8.py",
+        "analysis/cloud_workspace/why8/why8_wide_anypath_seed0.json",
+        "analysis/cloud_workspace/why8/why8_anypath_seed0.json",
+        "analysis/cloud_workspace/x1024/why8_xwide.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T054",
+      "tracker_id": 54,
+      "source_csv_row": 55,
+      "source_order": 53,
+      "title": "Intermediate-moves baseline (model writes the moves one by one)",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Shows the wall is specific to one-shot, search-free output",
+      "historical_setting": "Would need new sequence-output code",
+      "historical_notes": "NOT PLANNED: stated as scope in the paper's limitations; do only if a reviewer asks",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T055",
+      "tracker_id": 55,
+      "source_csv_row": 56,
+      "source_order": 54,
+      "title": "Independent review of the draft by a separate reviewer agent",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Catch overclaims and missing experiments before submission",
+      "historical_setting": "Claude subagent, fresh context, TMLR criteria; spot-checks numbers against results files",
+      "historical_notes": "DONE Nov 23: major revision for TMLR, accept for a workshop; 23/30 numbers match, 7 do not (see log)",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": [
+        "Original literature/review working notes are not published; current manuscript is linked as a later work product, not as the original review record.",
+        "This was an AI-assisted review, not independent human peer review."
+      ]
+    },
+    {
+      "id": "T056",
+      "tracker_id": 56,
+      "source_csv_row": 57,
+      "source_order": 55,
+      "title": "Final paper: LaTeX (TMLR template) with figures and compiled PDF; arXiv version with author details",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "superseded administrative entry",
+      "category": "Writing, review and release history",
+      "question": "Submission-ready manuscript",
+      "historical_setting": "Claude, after rows 31, 51, 52, 53 finish",
+      "historical_notes": "v3.6 Nov 26 ~1 am: review pass (research-paper-writing skill). Abstract shortened to 274 words; label test framed as graded 2x2 (3/3 98.8, 3/4 46.4, 4/3 5.3, 4/4 0); new 'Why A?' caveat (output starts as copy of A; step targets from A); Table 7 covers all new models; 'not run' marks turned into limitations; width/seed/1024 limitations; GPU total ~330 h. Only red mark left: GitHub/Zenodo links. Laptop midcube2x2_local\\paper\\paper_v3.6_*.pdf",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T057",
+      "tracker_id": 57,
+      "source_csv_row": 58,
+      "source_order": 56,
+      "title": "Label-depth test: width 256 any-path, odd-D labels ceil(D/2) moves from A (D7 label 4 moves from A instead of 3)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Tests the why-8 finding that no model ever outputs a state 4+ moves from A. Prediction: D7 collapses to ~0% (wall moves to 7) if the limit is depth from A; D7 stays 23-46% if the limit is the distance itself",
+      "historical_setting": "./watchdog.sh frontier8_anypath_ceil (code cube2mid_v8)",
+      "historical_notes": "DONE Nov 25, 6:24 pm (17.6 h T4; ~22.4 credits; [personal quota/balance omitted].16 after). RESULT: SUPPORTS DEPTH-FROM-A. With odd labels ceil(D/2) from A: unseen D5 98.6%, D6 81.7%, D7 5.3%, D8 0 (floor-label seed 0: 99.1 / 98.8 / 46.4 / 0; seed 1 D7 22.7). Exhaustive D7 8.3% (vs 56.7). W formally 8 (D7 5.3% just above the 5% line; 800-pair check 4.4%), F 6. Model follows the labels: D5 answers (3 from A, 2 from B) 785/785; valid D7 answers (4 from A, 3 from B) 37/800; wrong legal outputs at D7-8 mostly 3 from B (7 of 8). Same distance, same path structure: answer 3 from A learned at 46%, 4 from A at 5%. Caveat: D6 (label unchanged) also fell 98.8 -> 81.7, so part may be interference; one seed. Probe reads D7 75% yet produces 4%. Prediction recorded Nov 23 (D7 ~0 if depth from A) largely met.",
+      "code_version_reported_by_tracker": "v8",
+      "preset": "frontier8_anypath_ceil",
+      "run_id": "frontier8_anypath_ceil_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_ceil_seed0/results.json",
+        "results/frontier8_anypath_ceil_seed0/history.json",
+        "code/cube2mid_v8/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_ceil_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_ceil_seed0_best.pt",
+          "sha256": "fde6d116b57884f9cab5475858e26d0c30415a895febb6f10de3f0b82d458587"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 98,
+          "n": 1835,
+          "accuracy": 0.05340599455040872,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T058",
+      "tracker_id": 58,
+      "source_csv_row": 59,
+      "source_order": 57,
+      "title": "No distance head: width 256 any-path with dist_loss_weight 0",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Reviewer M4: is distance readable only because a head is trained to predict it? Same wall without the head?",
+      "historical_setting": "./watchdog.sh frontier8_anypath_nodist (code cube2mid_v8)",
+      "historical_notes": "DONE Nov 25 (Kaggle, 2 sessions: 11.0 h timeout + 7.96 h; [personal quota/balance omitted].89 h left, resets Nov 28 00:00 UTC). RESULT: WALL STAYS 8 without the distance loss. Unseen D5 99.8%, D6 99.7%, D7 58.3%, D8 0 (exhaustive D7 66.3%, D8 0/870,072). W 8, F 7. BUT linear probe (pass 8) reads only D6 79%, D7 49%, D8 25% (with loss: 99-100 / 91-93 / 47-55). At D6, pairs misread are still solved 99.5%. Stronger probes don't recover it (all-slots linear D7 45%, MLP 47%). So distance readability was demanded by the auxiliary loss; 'read >= 80% needed' claim was a recipe artefact -> paper Section 8 rewritten. Answers 3 moves from A (D7 461/461 legal).",
+      "code_version_reported_by_tracker": "v8",
+      "preset": "frontier8_anypath_nodist",
+      "run_id": "frontier8_anypath_nodist_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_nodist_seed0/results.json",
+        "results/frontier8_anypath_nodist_seed0/history.json",
+        "code/cube2mid_v8/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_nodist_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_nodist_seed0_best.pt",
+          "sha256": "3fb3ad737e0246a279176f2683ee3a24b37bfbe3a7a32bfa6d09a9077b655837"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 1069,
+          "n": 1835,
+          "accuracy": 0.5825613079019074,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T059",
+      "tracker_id": 59,
+      "source_csv_row": 60,
+      "source_order": 58,
+      "title": "Pancake (looped) trained with the cube's gated curriculum and 60k steps",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Reviewer M1/M5: is cliff-vs-gradual about the puzzle or the recipe?",
+      "historical_setting": "Needs new code (pancake training uses a linear curriculum)",
+      "historical_notes": "NOT STARTED",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T060",
+      "tracker_id": 60,
+      "source_csv_row": 61,
+      "source_order": 59,
+      "title": "long_d8 extended: more distance-8 training at constant learning rate, with a learning curve",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Reviewer M1: does D8 saturate near 1% or keep climbing like long_d7 did?",
+      "historical_setting": "Fine-tune from long_d8_best.pt",
+      "historical_notes": "NOT STARTED",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T061",
+      "tracker_id": 61,
+      "source_csv_row": 62,
+      "source_order": 60,
+      "title": "Second width-512 seed, or width 1024",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Reviewer M2: one seed at 512; F kept moving one per doubling. Expensive",
+      "historical_setting": "SEED=1 ./watchdog.sh frontier8_wide_anypath",
+      "historical_notes": "DONE Nov 28 (32 h 5 min: Kaggle T4 10 h 22 m to step 14,000; Modal L4 16 h 58 m to step 54,000; Kaggle T4 4 h 44 m to the end + testing; code v8). RESULT: PREDICTION (1) MET, CAP HOLDS IN BOTH SEEDS. Unseen D5 99.4%, D6 95.1%, D7 23.2% (CI 21.2-25.2, n 1,835), D8 0 of 1,821; exhaustive D7 31.4%, D8 0 of 870,072. W 8, F 6 (seed 0: W 8, F 7). BUT the edge did not sharpen: D7 23.2% vs seed 0's 93.3% (width 256: 22.7-46.4%), so 'width 512 sharpens the edge' was seed 0 only. Refit of the width trend with both 512 seeds: 50% widths D5 103, D6 181, D7 376 (1.9x per distance); predicts D8 ~17% at 512 (observed 0 in both seeds) and ~84% at 1024 (log prediction said 99.9% from the one-seed fit). Best step 58,000.",
+      "code_version_reported_by_tracker": "v8",
+      "preset": "frontier8_wide_anypath",
+      "run_id": "frontier8_wide_anypath_seed1",
+      "artifact_paths": [
+        "results/frontier8_wide_anypath_seed1/results.json",
+        "results/frontier8_wide_anypath_seed1/history.json",
+        "code/cube2mid_v8/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_wide_anypath_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_wide_anypath_seed1_best.pt",
+          "sha256": "9e405a336e5a333bf11261cbcd446db357c0d853fb0ac501da866a99a939c8e7"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 425,
+          "n": 1835,
+          "accuracy": 0.23160762942779292,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T062",
+      "tracker_id": 62,
+      "source_csv_row": 63,
+      "source_order": 61,
+      "title": "Fix the draft errors found by the independent review",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Accuracy before submission",
+      "historical_setting": "Claude: step-supervision seed comparison (wall moves to 7 without steps), 0 of 870,072 (long_d8 solves 7,437), D8 in training ~42,500 steps at w512, 92% at D8-10, pass-gain and 5-pass readout claims, D1 counterexample, report long_d7 and memorize_d7, soften 'extra passes'",
+      "historical_notes": "DONE Nov 24 in the LaTeX v3 paper (the old Docs draft v2 still has the errors): step-supervision comparison, 7,437 D8 pairs, 42,500 steps, 92% at D8-10, pass and readout claims, D1 and D11 caveats, long_d7 and memorize_d7 reported, 'extra passes' softened. 7 new references added and verified against arXiv/ACL/ICLR/NeurIPS pages.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T063",
+      "tracker_id": 63,
+      "source_csv_row": 64,
+      "source_order": 62,
+      "title": "Free CPU checks from the review",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Reviewer M4, M5, M7",
+      "historical_setting": "Claude: per-pair probe-vs-answer within each distance; norm-matched random-subspace controls; bootstrap CIs over held-out displacements; legality rates; cliff width per puzzle",
+      "historical_notes": "DONE Nov 24 (8 models, 800 unseen pairs per distance; interventions on widths 128/192/256/512). (1) CIs: cluster bootstrap over displacements matches Wilson within 0.5 point (at D5+ almost every pair has its own displacement), so Wilson intervals are fine. (2) Legality: valid is within 1 point of legal at every distance and model, so wrong answers are almost never legal wrong states. (3) Per pair, at the edge distance: P(valid | probe reads D right) vs P(valid | probe wrong) = D7 49 vs 3% (w256 s0), 22 vs 0% (s1), 94 vs 0% (w512); D6 39 vs 5% (w192). Reading is needed per pair too, but not enough: w512 reads D8 right on 91% of pairs and solves 0. (4) SIZE-MATCHED CONTROL CHANGES THE PAPER: a random-subspace swap rescaled to the same size changes as many answers as the distance-subspace swap (mean 35 vs 39% w256, 61 vs 62% w192, 77 vs 72% w128, 18 vs 24% w512); 4 high-variance non-distance directions change more (64-92%). The old 27-49% vs 1-8% gap came from size. No swap ever moves the answer to the injected distance's halfway point (<=0.7%). (5) Cliff width, 90% to 10% crossing: cube 0.85-1.7 distances (w512 0.87, w128 0.85), looped pancake 3.6.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/cloud_workspace/checks63/analysis_checks63.py",
+        "analysis/cloud_workspace/checks63/summary63.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T064",
+      "tracker_id": 64,
+      "source_csv_row": 65,
+      "source_order": 63,
+      "title": "Repeat the CPU checks on each new model as it finishes",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Analysis and diagnostics",
+      "question": "Same tables for every model in the paper; no-distance-head tests whether the auxiliary head creates the distance code (reviewer concern)",
+      "historical_setting": "Claude: analysis_checks63.py MODE=A (CIs, legality, probe-vs-answer) on width-192 seed 1, 12-pass, no-curriculum, ceil-label and no-distance-head models; MODE=B (size-matched interventions) on the 12-pass model",
+      "historical_notes": "DONE Nov 25: checks on all new models (w192 s1, 12-pass incl. interventions, nocurr, nodist incl. strong probes, ceil). Results in [private analysis path omitted], [private analysis path omitted], [private analysis path omitted], [private analysis path omitted]",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "analysis/cloud_workspace/checks63/A_frontier12_anypath_seed0.json",
+        "analysis/cloud_workspace/checks63/B_frontier12_anypath_seed0.json",
+        "analysis/cloud_workspace/checks63/A_frontier8_anypath_nodist_seed0.json",
+        "analysis/cloud_workspace/checks63/A_frontier8_anypath_ceil_seed0.json",
+        "analysis/cloud_workspace/checks63/A_frontier8_mid_anypath_seed1.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T065",
+      "tracker_id": 65,
+      "source_csv_row": 66,
+      "source_order": 64,
+      "title": "Label test, second seed (seed 1)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "The label test is now the paper's main causal result and is one seed; D7 seed spread is 20-25 points. Seed 1 floor-label D7 = 22.7%, so the test is clear if ceil seed 1 D7 stays near 0-5%",
+      "historical_setting": "Colab: tmux new-window -t cube -n ceil1 'cd ~/midcube2x2/cube2mid_v8 && SEED=1 ./watchdog.sh frontier8_anypath_ceil; bash' (if credits run out: Fri after 5 pm Phoenix, ADOPT_EXISTING=1 SEED=1 ./kaggle_watchdog.sh frontier8_anypath_ceil)",
+      "historical_notes": "DONE Nov 26, 6:46 pm (Colab T4, one 18.1 h session; [personal credit balance omitted], runtime finished anyway). RESULT: SAME DIRECTION, SMALLER DROP. Unseen D5 99.2%, D6 96.6%, D7 9.8% (CI 8.5-11.3, n 1,835; 800-pair 8.7%), D8 0 of 1,821; exhaustive D7 15.9%, D8 3 of 870,072. W 8, F 6. Floor-label seed 1: D7 22.7% -> ceil 9.8% (x0.43); seed 0: 46.4 -> 5.3 (x0.11). Bar set before the run (D7 near 0-5%) NOT met: 4-from-A answers are a strong penalty, not a hard zero. Model follows labels: D5 796/796 at (3,2), D7 80/80 legal at (4,3). Seed 0's D6 dip does not repeat (96.6 vs floor 89.9). Probe D7 92%, D8 41%; solves 9.5% of D7 pairs read right. Graded table (seed 0/1): (3,3) 98.8/89.9, (3,4) 46.4/22.7, (4,3) 5.3/9.8, (4,4) 0/0. Paper: keep 'depth from A matters more than from B' on two seeds; soften 'collapses'; report both pairs. No third seed.",
+      "code_version_reported_by_tracker": "v8",
+      "preset": "frontier8_anypath_ceil",
+      "run_id": "frontier8_anypath_ceil_seed1",
+      "artifact_paths": [
+        "results/frontier8_anypath_ceil_seed1/results.json",
+        "results/frontier8_anypath_ceil_seed1/history.json",
+        "code/cube2mid_v8/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_ceil_seed1_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_ceil_seed1_best.pt",
+          "sha256": "fed2c022c1ed6608512c5370a69323508ff74d23ade4e42e3d4fae8a819d9b0e"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 180,
+          "n": 1835,
+          "accuracy": 0.09809264305177112,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T066",
+      "tracker_id": 66,
+      "source_csv_row": 67,
+      "source_order": 65,
+      "title": "Blank-start control: output slots start empty instead of as a copy of A (floor labels, width 256, any-path)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Reviewer question from the v3.6 review: is the depth-from-A limit a property of the task or of the design (output initialised as A, step targets along a path from A)? If the wall and answer depth stay, the copy of A is not the cause",
+      "historical_setting": "Modal: cd ~/midcube2x2/modal && CODE_DIR=~/midcube2x2/cube2mid_v9 GPU=L4 ./modal_watchdog.sh frontier8_anypath_blank (code v9, preset frontier8_anypath_blank: output slots start as QRY instead of A)",
+      "historical_notes": "DONE Nov 26, 2:26 pm Phoenix (Modal L4, one 12.5 h session, about $12; fp16 autocast, same as the T4 runs). RESULT: THE COPY OF A IS NOT THE CAUSE. Unseen D5 99.1%, D6 96.8%, D7 7.9% (CI 6.7-9.2, n 1,835; 800-pair check 5.2%), D8 0 of 1,821; exhaustive D7 11.7%, D8 0 of 870,072. W 8 (formally; D7 near the 5% line), F 6 (copy-of-A seeds: W 8/8, F 6/6). Answers still floor(D/2) from A: D5 795/795 at (2,3), D6 781/782 at (3,3), D7 71/72 at (3,4); no legal answer at D8. Same pass-by-pass jump as copy-of-A. Probe (last pass) D7 93%, D8 65%, yet D7 solved on 5.6% of pairs read right. The copy helps at the edge (D7 7.9 vs 22.7-46.4%) but does not set the wall. Prediction recorded Nov 26 (copy not the cause if D8 stays 0 and answers stay floor(D/2) from A) met. Decision: paper 'Why A?' caveat -> result + ledger row; no second blank seed. Checks run with input switched to blank (copy-of-A input gives 0%).",
+      "code_version_reported_by_tracker": "v9",
+      "preset": "frontier8_anypath_blank",
+      "run_id": "frontier8_anypath_blank_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_blank_seed0/results.json",
+        "results/frontier8_anypath_blank_seed0/history.json",
+        "code/cube2mid_v9/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_blank_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_blank_seed0_best.pt",
+          "sha256": "836e890e573809c89b5162858b39f3f14d8ea4001de8b64c942bf8d5006b9015"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 145,
+          "n": 1835,
+          "accuracy": 0.07901907356948229,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 0,
+          "n": 1821,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 0,
+          "n": 1820,
+          "accuracy": 0.0,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T067",
+      "tracker_id": 67,
+      "source_csv_row": 68,
+      "source_order": 66,
+      "title": "Width 1024: any-path, 8 passes, ~25M parameters (seed 0)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Width and seed sweep",
+      "question": "Is 8 a cap or the next step of a slower shift? Trend from widths 64-512 predicts D8 ~99.9% at 1024. Validity: counts only if D1-6 >=99% and D7 >=90%. Prediction (log, Nov 27): (1) D8 <5% cap holds, most likely; (2) 5-50% steep cost, not a wall; (3) >=50% trend resumes, cap claim wrong",
+      "historical_setting": "Colab T4: cd ~/midcube2x2/cube2mid_v10 && EXTRA_ARGS=\"--speed-test\" ./watchdog.sh frontier8_xwide_anypath, then ./watchdog.sh frontier8_xwide_anypath (code v10; grad_accum 4, same 1,024 batch). Continue on Kaggle with ADOPT_EXISTING if credits run out",
+      "historical_notes": "DONE Dec 4 (Colab T4 only, ~8 sessions, ~125-130 h est.). Held-out displacements: D7 99.3%, D8 84.5% (1,538/1,821), D9 1.7% (31/1,820), D10 0.05%, D11 5.5%; exhaustive slice D8 89.3%. Wall W=9, frontier F=8. D8 entered at step 10,500 because D7 passed its gate; D8 gate never passed (11.5% at 18,500). Band (3) of the Nov 27 prediction; the two-seed D5-D7 trend (computed Nov 28) had put D8 at ~84%. D11 iid 67% vs held-out 5.5% = recall of few D11 displacements. Details: log Iteration 27.",
+      "code_version_reported_by_tracker": "v10",
+      "preset": "frontier8_xwide_anypath",
+      "run_id": "frontier8_xwide_anypath_seed0",
+      "artifact_paths": [
+        "results/frontier8_xwide_anypath_seed0/results.json",
+        "results/frontier8_xwide_anypath_seed0/history.json",
+        "code/cube2mid_v10/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_xwide_anypath_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_xwide_anypath_seed0_best.pt",
+          "sha256": "17317df4e9f2eba1ea4e5fdd33100ce340705cd717b8dce72529939fcb8f9836"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 1823,
+          "n": 1835,
+          "accuracy": 0.9934604904632153,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 1538,
+          "n": 1821,
+          "accuracy": 0.8445908841295992,
+          "score": "valid midpoint"
+        },
+        "9": {
+          "correct": 31,
+          "n": 1820,
+          "accuracy": 0.01703296703296703,
+          "score": "valid midpoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T068",
+      "tracker_id": 68,
+      "source_csv_row": 69,
+      "source_order": 67,
+      "title": "Waypoint test (Stage 1, exploratory): answer 3 moves from A at distances 8-11 (width 256, any-path, gated; D8 target 3 from A, 5 from B; D1-7 unchanged)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Training ablations and target interventions",
+      "question": "Fills the missing cell of the answer-depth table (3 from A, 5 from B). If learned well, distance 8 is not hard by itself and depth from A is the limit; if it fails, total distance or the far end matters. From review notes Experiment A, reduced to one run",
+      "historical_setting": "Code v11, preset frontier8_anypath_waypoint3 (final label min(floor(D/2),3) from A; pass t targets min(t,3) at D>=8; waypoint valid = legal, d(A,C)=3, d(C,B)=D-3; true-midpoint score reported separately). Kaggle: QUICK=1 test first on the GPU, then cd ~/midcube2x2/kaggle && CODE_DIR=~/midcube2x2/cube2mid_v11 ./kaggle_watchdog.sh frontier8_anypath_waypoint3. Evaluate best.pt and last.pt on the seed-4242 waypoint sample",
+      "historical_notes": "DONE Nov 29 (Stage 1, seed 0, 20.2 h on Kaggle T4, resumed once at step 30,000). D8 waypoint on held-out displacements 10/1,821 (0.55%); in-distribution 1.0%, held-out positions 1.5%, exhaustive slice 1.0%; seed-4242 sample 3/800 (best and last). Ordinary models 0/800. D1-6 >=99.0%, D7 54.5%. D9-10 ~0.05%, D11 6.9% (median 38 valid waypoints per D11 pair vs 1 at D8). Moving the target closer did not restore useful D8 accuracy in this run. Details: log Iteration 26.",
+      "code_version_reported_by_tracker": "v11",
+      "preset": "frontier8_anypath_waypoint3",
+      "run_id": "frontier8_anypath_waypoint3_seed0",
+      "artifact_paths": [
+        "results/frontier8_anypath_waypoint3_seed0/results.json",
+        "results/frontier8_anypath_waypoint3_seed0/history.json",
+        "code/cube2mid_v11/run_experiment.py"
+      ],
+      "checkpoint_assets": [
+        {
+          "name": "frontier8_anypath_waypoint3_seed0_best.pt",
+          "url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_waypoint3_seed0_best.pt",
+          "sha256": "7806ff12994d0c43d2009ee5c8b9551a2f20fc808d7e11dabe8c7ca6686efa18"
+        }
+      ],
+      "archived_shared_sample_metrics": {
+        "7": {
+          "correct": 1000,
+          "n": 1835,
+          "accuracy": 0.5449591280653951,
+          "score": "valid midpoint"
+        },
+        "8": {
+          "correct": 10,
+          "n": 1821,
+          "accuracy": 0.0054914881933003845,
+          "score": "configured three-move waypoint"
+        },
+        "9": {
+          "correct": 1,
+          "n": 1820,
+          "accuracy": 0.0005494505494505495,
+          "score": "configured three-move waypoint"
+        }
+      },
+      "availability_notes": []
+    },
+    {
+      "id": "T069",
+      "tracker_id": 69,
+      "source_csv_row": 70,
+      "source_order": 68,
+      "title": "Exact-pair diagnostic: can width 256 fit fixed distance-8 training pairs?",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Review notes 1.5 / Experiment B: separates fitting from transfer from generalisation at D8",
+      "historical_setting": "Claude, CPU: continue frontier8_anypath_seed0 on 128 and on 1,024 fixed D8 pairs (training split), 2,000-5,000 updates each; score the same pairs, new starting positions with the same displacements, and unseen displacements; learning curves",
+      "historical_notes": "PLANNED Nov 28",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T070",
+      "tracker_id": 70,
+      "source_csv_row": 71,
+      "source_order": 69,
+      "title": "Paper v3.8: scope wording from the review notes",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Claims match evidence (notes 1.1, 1.2, 1.4-1.7)",
+      "historical_setting": "Ledger verdicts 'Not the cause' -> 'this variant did not remove the wall'; blank start -> 'removing the copy of A did not remove the wall (one seed)'; memorisation test -> 'a fixed set of displacements', not 'the training set'; 'do not walk the path' -> 'no legal intermediate output'; extrapolation as 'did not follow a simple extrapolation'; 'persistent difficulty in tested settings'",
+      "historical_notes": "DONE Nov 28 in paper v3.8 (ledger verdicts name the variant; blank-start heading and caveat; memorisation wording; output-head wording; extrapolation wording; Limitations sentence).",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T071",
+      "tracker_id": 71,
+      "source_csv_row": 72,
+      "source_order": 70,
+      "title": "Paper v3.8: fix the pass-target formula",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Note 1.8: documentation error, results unaffected",
+      "historical_setting": "Code (cube2.path_states): pass 1 is trained toward 1 move from A, pass t toward min(t, floor(D/2)). Paper said min(t+1, floor(D/2)) with passes numbered from 1",
+      "historical_notes": "DONE Nov 28 in paper v3.8: min(t, floor(D/2)) for t = 1..T.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T072",
+      "tracker_id": 72,
+      "source_csv_row": 73,
+      "source_order": 71,
+      "title": "Paper v3.8: name the evaluation sample behind every table",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Note 1.8: explains why e.g. blank-start D7 reads 7.9 / 8.9 / 5.2%",
+      "historical_setting": "Each run's test set (~1,800 pairs per distance, results.json); 800-pair answer-depth sample (analysis_why8.py); 800-pair CI/probe sample (analysis_checks63.py); exhaustive A=solved slice. Captions + appendix table with sample, seed, checkpoint",
+      "historical_notes": "DONE Nov 28 in paper v3.8: new Appendix C 'Evaluation samples' (test sets seed 12345, exhaustive slice, answer-depth seed 777, interval seed 2026, probe sets, fresh re-score seed 20261121); table captions point to it.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T073",
+      "tracker_id": 73,
+      "source_csv_row": 74,
+      "source_order": 72,
+      "title": "Paper v3.8: gate timing in the label test",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Notes section 2: rules out different gate histories as the cause of the seed-1 label effect",
+      "historical_setting": "Unlock steps: floor and ceil seed 1 identical from D5 on (7,500 / 15,500 / 23,500 ...); seed 0 ceil adds D7 and D8 1,500 steps later (17,500 vs 16,000; 25,500 vs 24,000)",
+      "historical_notes": "DONE Nov 28 in paper v3.8 (sentence after the second label-test seed).",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T074",
+      "tracker_id": 74,
+      "source_csv_row": 75,
+      "source_order": 73,
+      "title": "Paper v3.8: second width-512 seed and refitted trend",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Keeps the width claims accurate",
+      "historical_setting": "Add W 8 / F 6, D7 23.2%, D8 0; drop 'edge sharpens' as general; refit (D8 ~17% at 512, ~84% at 1024); L4 + T4 mix in compute note; note in log that the 1024 prediction's 99.9% came from the one-seed fit",
+      "historical_notes": "DONE Nov 28 in v3.8, including the probe row for seed 1 (interval sample: reads D6 98%, D7 74%, D8 46%; seed 0 reads D8 at 91-92%). Paper now says the 92% reading is seed 0 only; no-curriculum (98%, produces 0) still shows reading is not sufficient. Per-pass CPU probe ran out of memory.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T075",
+      "tracker_id": 75,
+      "source_csv_row": 76,
+      "source_order": 74,
+      "title": "Paper v3.9: user's revision checklist (8 items)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Impossibility verdict -> 'harder to learn, not an absolute limit'; D7 success -> high to 6, 22.7-93.3% at 7; curriculum heading; run-to-run variation + resume note; named models/samples for answer depth and legal-vs-valid (1.25-point answer-depth cell); Liang & Pan authors; oracle vs imperfect model",
+      "historical_setting": "Checked each item against main.tex, code and raw results; all 8 confirmed and fixed",
+      "historical_notes": "DONE Nov 28: v3.9, 19 pages, no undefined references. Only a partial reference check this session; release links still pending.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T076",
+      "tracker_id": 76,
+      "source_csv_row": 77,
+      "source_order": 75,
+      "title": "E1: Width 1024, second seed (seed 1) - repeatability of the headline",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "follow-up; results not included",
+      "category": "Remaining follow-ups: E1 and E2 only",
+      "question": "Is the width-1024 success repeatable? Today the main claim rests on one run, and width-512 runs differed by 70 points at D7. A second success makes the frontier shift credible; a failure shows instability but leaves the first result standing",
+      "historical_setting": "Code v10, preset frontier8_xwide_anypath, SEED=1. Freeze the legacy recipe: legacy sampler, LR 5e-4 cosine, batch 1,024 (4x256), 60,000 updates, gated curriculum, same checkpoint rule and evaluation. Report whatever the outcome.",
+      "historical_notes": "READY Dec 9: no new code; v10 preset frontier8_xwide_anypath with SEED=1 (preset identical in v10-v12). Commands in RUN_E1_E2.md (Downloads and release code/). Outcomes to record before results: D8 >=50% / 5-50% / <5%. Not started.",
+      "code_version_reported_by_tracker": "v10",
+      "preset": "frontier8_xwide_anypath",
+      "run_id": null,
+      "artifact_paths": [
+        "code/cube2mid_v10/run_experiment.py",
+        "docs/FOLLOWUP_EXPERIMENTS.md"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T077",
+      "tracker_id": 77,
+      "source_csv_row": 78,
+      "source_order": 76,
+      "title": "Paper v4.0: rewrite around a width-dependent wall",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Width 1024 moves the wall to 9; v3.9 claims of a wall at 8 hold only up to width 512",
+      "historical_setting": "Abstract, contributions, width section, explanation table, waypoint section, discussion, conclusion, figures 1-2, compute (~540 GPU h)",
+      "historical_notes": "DONE Dec 5: paper v4.0 (21 pages). Rewritten around a boundary that width moves; width-1024 rows in Tables 1, 6, 7; Figures 1-2 redrawn; waypoint test added; compute ~540 GPU h.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T078",
+      "tracker_id": 78,
+      "source_csv_row": 79,
+      "source_order": 77,
+      "title": "Paper v4.1-v4.2: review pass",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Paper consistent with the width-1024 result; references correct",
+      "historical_setting": "Five leftover fixed-wall passages fixed (v4.1); research-paper-writing review, 26-reference audit and an independent skeptical reviewer (v4.2)",
+      "historical_notes": "DONE Dec 7. 3 reference fixes (Chervov name, Dziri order, Liang/Xue NeurIPS 2026); depth from A no longer marks the 1024 frontier; D11 recall reported; LR/gate-timing limitation added; ~15 number and wording fixes.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T079",
+      "tracker_id": 79,
+      "source_csv_row": 80,
+      "source_order": 78,
+      "title": "Paper v4.3: external audit handoff (C1-C14, W1-W5)",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Methods described as they actually ran; no overclaiming of width scaling",
+      "historical_setting": "Every item checked against code and data; sampler and held-out roles re-measured independently",
+      "historical_notes": "DONE Dec 9. Sampler is ~2/3 uniform (not 1/2) in every run; bucket-8 positions held out only as inputs; fixed gate sets; probe threshold limited; 12-pass sentence fixed; '2x width per distance' removed from headlines; exact intervals; width confounded with timing/LR/4x compute; new title; 3 new refs. Files: REVISION_CHANGELOG_v4.3.md, CLAIMS_AND_EVIDENCE.md, OPTIONAL_EXPERIMENTS.md, code/KNOWN_ISSUES.md.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex",
+        "analysis/external_audit_dec9/README.md",
+        "analysis/external_audit_dec9/math_summary.json",
+        "analysis/external_audit_dec9/reproduce_math.py",
+        "analysis/external_audit_dec9/sampler_measurements.json"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T080",
+      "tracker_id": 80,
+      "source_csv_row": 81,
+      "source_order": 79,
+      "title": "Release folder for GitHub and Zenodo",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "historical release task; GitHub published, Zenodo not claimed",
+      "category": "Writing, review and release history",
+      "question": "Makes the paper reproducible; replaces the placeholder links",
+      "historical_setting": "[private local path omitted] (code, 25 runs, 28 checkpoints, analyses, Drive runs, paper, log, manifest)",
+      "historical_notes": "IN PROGRESS: assembled and checked for secrets. Dec 9: manifest hardware column filled, REPRODUCE.md added, v4.4 PDFs/source and code v12 added. Left: licence choice, repo README, public email, user creates GitHub repo and Zenodo record, links into the paper.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T081",
+      "tracker_id": 81,
+      "source_csv_row": 82,
+      "source_order": 80,
+      "title": "E2: Width 512 replaying the width-1024 unlock schedule",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "follow-up; results not included",
+      "category": "Remaining follow-ups: E1 and E2 only",
+      "question": "Does part of the 512 vs 1024 difference come from D8 opening earlier at a higher learning rate? If 512 now learns D8, timing matters; if not, this rescue is ruled out",
+      "historical_setting": "Code v12 preset frontier8_wide_anypath_sched1024 (seed 0): width 512 legacy recipe, but distances unlocked at the width-1024 run's steps (D3 1,000 ... D8 10,500, D9 18,500, D10 26,500, D11 34,500); gate still scored at each unlock. A curriculum intervention, not a seed",
+      "historical_notes": "READY Dec 9: v12 written and tested on CPU (schedule fires on time, resume keeps it, full quick chain to RUN COMPLETE; empty schedule = v11 gate). Zip midcube2x2_v12.zip (md5 377d3b19...) in Downloads; commands in RUN_E1_E2.md. Not started.",
+      "code_version_reported_by_tracker": "v12",
+      "preset": "frontier8_wide_anypath_sched1024",
+      "run_id": null,
+      "artifact_paths": [
+        "code/cube2mid_v12/run_experiment.py",
+        "docs/FOLLOWUP_EXPERIMENTS.md"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T082",
+      "tracker_id": 82,
+      "source_csv_row": 83,
+      "source_order": 81,
+      "title": "E3: Matched pancake control",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Only needed to claim the cliff is specific to the cube's geometry; the paper now states the controls are not matched",
+      "historical_setting": "Looped width 256, 8 passes, 60,000 updates, comparable gated curriculum, same optimiser and batch",
+      "historical_notes": "PROPOSED Dec 9; optional.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T083",
+      "tracker_id": 83,
+      "source_csv_row": 84,
+      "source_order": 82,
+      "title": "E4: Small learning-rate study",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Is the width-512 failure robust to the learning rate?",
+      "historical_setting": "Pre-specified 2.5e-4 / 5e-4 / 1e-3 at width 512 (or 256 as a cheaper screen); select on validation only; report all settings",
+      "historical_notes": "PROPOSED Dec 9; optional.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T084",
+      "tracker_id": 84,
+      "source_csv_row": 85,
+      "source_order": 83,
+      "title": "E5: Extra seeds for one ablation",
+      "tracker_done": false,
+      "tracker_done_original": "FALSE",
+      "status": "not pursued / abandoned",
+      "category": "Not pursued in this paper",
+      "question": "Only if a ranking of these ablations becomes central; the paper now describes them as single runs",
+      "historical_setting": "Matched seeds for 12 passes or no distance loss, width 256",
+      "historical_notes": "PROPOSED Dec 9; not recommended now.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    },
+    {
+      "id": "T085",
+      "tracker_id": 85,
+      "source_csv_row": 86,
+      "source_order": 84,
+      "title": "Paper v4.4: 13-point wording checklist",
+      "tracker_done": true,
+      "tracker_done_original": "TRUE",
+      "status": "completed",
+      "category": "Writing, review and release history",
+      "question": "Claims match what was measured; scope of recipe, sampler and wall statements",
+      "historical_setting": "Items 1-11 checked against raw results, code, archives and file dates; item 12 partly (needs user choices); item 13 waits for E1/E2",
+      "historical_notes": "DONE Dec 9: v4.4 (23 pages anon.). Wall 8 only for ordinary 256/512 runs; 60k recipe scoped (notebook 5-pass run: 30k, patience 3k); 'group composition' removed; 'unevenly'; 'walls differ by at most one'; sampler scoped (v2-v11 md5 identical, notebook copy differs only in caching); 84% fit verified (fit2.py and notes dated Nov 28, result Dec 4); floor(D/2) qualified with exceptions; 'exact procedure' removed; 12-pass sentence fixed; Chen title already complete; AI disclosure lists 3 checks.",
+      "code_version_reported_by_tracker": null,
+      "preset": null,
+      "run_id": null,
+      "artifact_paths": [
+        "paper/midcube2x2_paper_v4.4.pdf",
+        "paper/source_v4.4/main.tex"
+      ],
+      "checkpoint_assets": [],
+      "archived_shared_sample_metrics": {},
+      "availability_notes": []
+    }
+  ]
+}

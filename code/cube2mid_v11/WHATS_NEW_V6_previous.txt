@@ -1,0 +1,9 @@
+cube2mid_v6 (Nov 21, 2026) = cube2mid_v5 plus:
+  - frontier8_tiny_anypath: any-path setting at width 64 (0.10M parameters)   [width sweep]
+  - frontier8_mid_anypath:  any-path setting at width 192 (0.90M parameters)  [width sweep]
+  - control_pancake_looped: pancake puzzle with the cube's looped 8-pass design + step
+    supervision (same training as control_pancake); also reports per-pass outputs and a
+    per-pass linear probe of distance
+  - analysis_decomposable.py: is distance a sum of pairwise pieces? (CPU)
+  - experiments.generic_train: optional gradient splitting (accum); default unchanged
+All v5 presets work exactly as before. Results still go to ~/midcube2x2/runs/<preset>_seed<n>/.

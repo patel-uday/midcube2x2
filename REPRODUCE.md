@@ -74,6 +74,6 @@ For E1/E2, see [docs/FOLLOWUP_EXPERIMENTS.md](docs/FOLLOWUP_EXPERIMENTS.md). Clo
 
 ## 6. Notebook and paper provenance
 
-The four notebooks are early self-contained experiments. They do not implement all later presets and should not be used as substitutes for the current code versions. Their metadata/outputs were cleared and stale instructions were documented in `docs/NOTEBOOK_CLEANUP.json`. Scientific training logic was retained.
+The notebook collection contains five top-level historical notebooks and three additional source revisions recovered from the code archives. The initial four-loose-file inventory was incomplete. Notebooks do not implement all later presets and should not be used as substitutes for the current code versions. Their metadata/outputs were cleared; cleanup and source hashes are documented in `docs/NOTEBOOK_CLEANUP.json` and `docs/NOTEBOOK_ARCHIVE_PROVENANCE.json`. Scientific training logic was retained. Follow `START_HERE.md` and the tracker-linked experiment pages to identify the relevant version.
 
 The supplied v4.4 PDF is unchanged. Its release links and the follow-up results will be updated in a future manuscript revision. LaTeX source is in `paper/source_v4.4/`; build the named version using the source's PREPRINT switch. Historical private chat transcripts and earlier draft PDFs are not included.

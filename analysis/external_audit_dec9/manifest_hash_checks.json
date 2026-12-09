@@ -1,0 +1,102 @@
+[
+  {
+    "run": "control_pancake_looped_seed0",
+    "matches": true
+  },
+  {
+    "run": "control_pancake_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier12_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier5_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_blank_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_ceil_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_ceil_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_nocurr_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_nodist_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_anypath_waypoint3_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_mid_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_mid_anypath_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_nosteps_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_small_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_small_anypath_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_tiny_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_tiny_anypath_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_wide_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "frontier8_wide_anypath_seed1",
+    "matches": true
+  },
+  {
+    "run": "frontier8_xwide_anypath_seed0",
+    "matches": true
+  },
+  {
+    "run": "long_d8_seed0",
+    "matches": true
+  }
+]

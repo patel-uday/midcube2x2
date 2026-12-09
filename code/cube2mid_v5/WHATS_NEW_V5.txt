@@ -1,0 +1,5 @@
+cube2mid_v5 (Nov 21, 2026) = cube2mid_v4 plus:
+  - control_pancake preset: pancake puzzle control (n=10 prefix reversals), ~2 h on a T4
+  - frontier8_wide_anypath preset: run 3b (4x wider, 6.3M parameters) with the any-path loss
+Only experiments.py and run_experiment.py changed; all v4 presets work exactly as before.
+Results still go to ~/midcube2x2/runs/<preset>_seed<n>/ on the server.

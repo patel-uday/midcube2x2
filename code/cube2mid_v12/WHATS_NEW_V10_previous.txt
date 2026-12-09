@@ -1,0 +1,16 @@
+Code v10 (Nov 27, 2026) = v9 + one preset. Nothing else changed.
+
+New preset: frontier8_xwide_anypath
+  Width 1024 (d_model 1024, d_ff 4096, 8 heads, 2 layers, 8 passes; ~25M parameters).
+  Identical to frontier8_wide_anypath (width 512) in every training setting: gated curriculum,
+  patience 8,000, 60,000 steps, batch 1,024, lr 5e-4, any-path loss (4 paths), floor labels,
+  output starts as a copy of A, fp16 mixed precision.
+  Only difference besides width: grad_accum=4 (micro-batches of 256) so it fits a 16 GB T4.
+  The effective batch is still 1,024 (loss is averaged over micro-batches); accumulation doubles
+  by itself on out-of-memory.
+
+Commands (Colab T4, from ~/midcube2x2/cube2mid_v10, in tmux):
+  EXTRA_ARGS="--speed-test" ./watchdog.sh frontier8_xwide_anypath   # ~15 min, prints s/step and hours
+  ./watchdog.sh frontier8_xwide_anypath                               # the real run (seed 0)
+Continue on Kaggle if Colab credits run out: use the Kaggle watchdog with ADOPT_EXISTING=1 and its
+code-folder setting pointed at ~/midcube2x2/cube2mid_v10 (see README_KAGGLE.md for the variable name).

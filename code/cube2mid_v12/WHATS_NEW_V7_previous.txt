@@ -1,0 +1,17 @@
+midcube2x2 code v7 (Nov 23, 2026)
+
+Same as v6, plus ONE new preset in run_experiment.py:
+
+  frontier12_anypath   width 256, 2 layers, 12 passes, any-path loss, gated curriculum,
+                       patience 8,000, 60,000 steps, grad_accum 2 (safe on a 16 GB T4).
+                       Question: is the wall at distance 8 the cube's structure or the 8-pass budget?
+
+Nothing else changed. v6 runs (tiny, mid, pancake_looped) and v5 runs (3b) are unaffected.
+Smoke-tested on CPU (--quick) end to end on Nov 23.
+
+Start it (on the server, inside tmux):
+  cd ~/midcube2x2/cube2mid_v7
+  ./watchdog.sh frontier12_anypath                                  # T4
+  GPU=L4 EXTRA_ARGS="--grad-accum 1" ./watchdog.sh frontier12_anypath   # L4 (24 GB)
+Speed test only (about 10 minutes, prints the full-run estimate):
+  EXTRA_ARGS="--speed-test" ./watchdog.sh frontier12_anypath

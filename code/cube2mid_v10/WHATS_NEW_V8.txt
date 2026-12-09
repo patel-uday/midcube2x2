@@ -1,0 +1,26 @@
+midcube2x2 code v8 (Nov 23, 2026)
+
+Same as v7, plus THREE new presets in run_experiment.py (all width 256, 8 passes, any-path loss,
+60,000 steps, ~20 h and ~22 credits each on a T4):
+
+  frontier8_anypath_nocurr   NO curriculum: all distances 0-11 mixed from step 0.
+                             Question: is the wall at distance 8 caused by the easy-first curriculum?
+                             (tracker #52; run this one first)
+
+  frontier8_anypath_ceil     Labels for odd distances placed ceil(D/2) moves from A instead of
+                             floor(D/2) (distance 7: 4 moves from A instead of 3).
+                             Question: is the wall "no answer 4+ moves from A"? (tracker #57)
+
+  frontier8_anypath_nodist   No auxiliary distance head in the loss (dist_loss_weight 0).
+                             Question: is distance readable only because a head is trained on it?
+                             (tracker #58)
+
+Code changes, none of which alter earlier presets:
+  cube2.py           MID_ROUND switch ("floor" default = every earlier run)
+  midpoint_model.py  TrainConfig.mid_round (default "floor"), applied at the start of training
+
+v7 (12 passes) and v6 runs are unaffected; do not stop them.
+
+Start one (on the server, inside tmux) once a current run has finished:
+  cd ~/midcube2x2/cube2mid_v8
+  ./watchdog.sh frontier8_anypath_nocurr

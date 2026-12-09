@@ -1,0 +1,19 @@
+Code v11 (Nov 28, 2026) = v10 + the waypoint option. Nothing else changed; every earlier preset behaves as before.
+
+New preset: frontier8_anypath_waypoint3  (width 256, 8 passes, any-path, gated curriculum, 60,000 steps)
+  Identical to frontier8_anypath except labels sit min(floor(D/2), 3) moves from A:
+    D1-D7: unchanged (midpoints).  D8-D11: a state 3 moves from A and D-3 from B on a shortest path.
+  Step targets follow the same path (pass t: min(t, label depth) moves).
+  Scoring: at D8-D11 "valid" = on a shortest path with d(A,C) = 3 exactly ("waypoint"); the curriculum
+  gate uses the same score. results.json keeps reporting it under "valid_midpoint";
+  cube2.verify_midpoints also returns "true_midpoint" and "waypoint" separately.
+  The setting is TrainConfig.waypoint (0 = off) -> cube2.WAYPOINT_K; it is stored in the checkpoint
+  and restored when best.pt is reloaded for testing.
+
+Commands
+  Kaggle (from ~/midcube2x2/kaggle, in tmux), with the code folder pointed at ~/midcube2x2/cube2mid_v11:
+    CODE_DIR=~/midcube2x2/cube2mid_v11 ./kaggle_watchdog.sh frontier8_anypath_waypoint3
+  (check the code-folder variable name in README_KAGGLE.md: grep -n CODE_DIR kaggle_watchdog.sh)
+  About 19-20 T4-hours (two Kaggle sessions).
+
+Analysis scripts: set cube2.WAYPOINT_K = 3 before scoring this model, or D8-11 will be scored as midpoints.

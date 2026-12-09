@@ -1,0 +1,1962 @@
+[
+  {
+    "public_path": "code/cube2mid_unversioned/requirements.txt",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/build_notebook.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/build_notebook.py",
+    "original_sha256": "691212dc3a99a607d5734b8bc9a9d84e70cdb81d608331624be8a72a944bab02",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/test_cube2.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/cube2.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/README.md",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/README.md",
+    "original_sha256": "609c35236b3dab6656aeb1c661972d3ea8fa9544c071b81aa2a7284c32de67b7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/build_explain_notebook.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/build_explain_notebook.py",
+    "original_sha256": "bf4f22567a9210a5b87e18af6cf57e6bb0f871b2625681516348ff2bf910bf57",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/SETUP_VPS.md",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/SETUP_VPS.md",
+    "original_sha256": "d1994ecc89a8974d3a6fa3c0f5404d447510823995e41010f251c09aa10b625d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/midpoint_data.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/experiments.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/experiments.py",
+    "original_sha256": "23a681c836144654adfc5729142377fb3c78f5b8778554ff01883729b15f2f16",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/watchdog.sh",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/watchdog.sh",
+    "original_sha256": "d2a58421b7abfceb329e54af5167d0cb6abcd110c508fbbc19b0250504ce0968",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/midpoint_model.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/midpoint_model.py",
+    "original_sha256": "8e7434583c5be7c4f22cadafeb95e31faf44d1d26afed2796a13ab15928e7046",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/run_experiment.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/run_experiment.py",
+    "original_sha256": "c598f07ac4aea0d542f2fd41067e64f147dc3387f0c4abd643f2b3ac39983664",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_unversioned/build_run3_notebook.py",
+    "archive": "midcube2x2.zip",
+    "member": "cube2mid/build_run3_notebook.py",
+    "original_sha256": "cc94c6af77cca45bed4439d7756550cbf0f6a23f5d234f096fed33b7a66f8947",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/WHATS_NEW_V9_previous.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/WHATS_NEW_V9_previous.txt",
+    "original_sha256": "d1a72fba6299442fd9808c9a72f201bf5ca823db278e7f6717c8c8f8157b8245",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_decomposable.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analyze_passes.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/requirements.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/WHATS_NEW_V8.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/WHATS_NEW_V8.txt",
+    "original_sha256": "743707c8e0123a9673200dce1c9f55f3569b0a2a3ed7a8305f22dee16bd10f5f",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/test_cube2.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/cube2.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/cube2.py",
+    "original_sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/ORIGINAL_README.md",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/WHATS_NEW_V10.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/WHATS_NEW_V10.txt",
+    "original_sha256": "a6a6c62b60f4e78e0e54ac1a2d015ad33873909014e40c7ce3730618ffea4648",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/WHATS_NEW_V7_previous.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/WHATS_NEW_V7_previous.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/SETUP_VPS.md",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/midpoint_data.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/experiments.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analyze_checkpoint.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/watchdog.sh",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v10/midpoint_model.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/midpoint_model.py",
+    "original_sha256": "1ae7c9c110fbb41640d9b3f2a9ac606aad048c8e5e3571b9359a86fbcd6703d9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/run_experiment.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/run_experiment.py",
+    "original_sha256": "d5092446c488ce6d4c77093fec739143321a15d94b428444522658b7066a1a02",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v10/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v10.zip",
+    "member": "cube2mid_v10/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V9_previous.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V9_previous.txt",
+    "original_sha256": "d1a72fba6299442fd9808c9a72f201bf5ca823db278e7f6717c8c8f8157b8245",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_decomposable.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V10_previous.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V10_previous.txt",
+    "original_sha256": "a6a6c62b60f4e78e0e54ac1a2d015ad33873909014e40c7ce3730618ffea4648",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analyze_passes.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/requirements.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V8.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V8.txt",
+    "original_sha256": "743707c8e0123a9673200dce1c9f55f3569b0a2a3ed7a8305f22dee16bd10f5f",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/test_cube2.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/cube2.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/cube2.py",
+    "original_sha256": "15f13d110372c99c2ea4a91a0764440a2f769adc4c37779f9ee5915d2ab68c43",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/ORIGINAL_README.md",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V7_previous.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V7_previous.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/SETUP_VPS.md",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/midpoint_data.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/WHATS_NEW_V11.txt",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/WHATS_NEW_V11.txt",
+    "original_sha256": "2e3449dce187657e64bb77288dbd16bbf514ec533a27965406c2258073e506ef",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/experiments.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analyze_checkpoint.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/watchdog.sh",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v11/midpoint_model.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/midpoint_model.py",
+    "original_sha256": "6afb91e83f962b65bdf9efc45eb7efb1d993dc24d653fbc87af0dbd0b1db1d9d",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/run_experiment.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/run_experiment.py",
+    "original_sha256": "365a347e41888101ad7734ce13ee09e611fc8b7b6d41babf57931492bd287d55",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v11/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v11.zip",
+    "member": "cube2mid_v11/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V9_previous.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V9_previous.txt",
+    "original_sha256": "d1a72fba6299442fd9808c9a72f201bf5ca823db278e7f6717c8c8f8157b8245",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_decomposable.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V10_previous.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V10_previous.txt",
+    "original_sha256": "a6a6c62b60f4e78e0e54ac1a2d015ad33873909014e40c7ce3730618ffea4648",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analyze_passes.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/requirements.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V8.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V8.txt",
+    "original_sha256": "743707c8e0123a9673200dce1c9f55f3569b0a2a3ed7a8305f22dee16bd10f5f",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/test_cube2.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/cube2.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/cube2.py",
+    "original_sha256": "15f13d110372c99c2ea4a91a0764440a2f769adc4c37779f9ee5915d2ab68c43",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/ORIGINAL_README.md",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V7_previous.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V7_previous.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/SETUP_VPS.md",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/midpoint_data.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V11.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V11.txt",
+    "original_sha256": "2e3449dce187657e64bb77288dbd16bbf514ec533a27965406c2258073e506ef",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/experiments.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analyze_checkpoint.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/WHATS_NEW_V12.txt",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/WHATS_NEW_V12.txt",
+    "original_sha256": "f951d24611e4240b24913eac09cf79315ab4918607329c041431696fc7d9d640",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/watchdog.sh",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v12/RUN_E1_E2.md",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/RUN_E1_E2.md",
+    "original_sha256": "eb40ce8ecf37e5fb717e15d4666925a27862ebe3f3906d09a80a4185d846b5c4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/midpoint_model.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/midpoint_model.py",
+    "original_sha256": "32af5cb19a9f0de08392433ee96a98a6e2a9179fd12769ab42e16b4bc8d5063b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/run_experiment.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/run_experiment.py",
+    "original_sha256": "0d453e1c08030dfad0738404d12a85f04e551256e8e965fa345287ed1dc74e3a",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v12/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v12.zip",
+    "member": "cube2mid_v12/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v2/requirements.txt",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/build_notebook.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/build_notebook.py",
+    "original_sha256": "691212dc3a99a607d5734b8bc9a9d84e70cdb81d608331624be8a72a944bab02",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v2/test_cube2.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/cube2.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/ORIGINAL_README.md",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v2/build_explain_notebook.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/build_explain_notebook.py",
+    "original_sha256": "bf4f22567a9210a5b87e18af6cf57e6bb0f871b2625681516348ff2bf910bf57",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v2/SETUP_VPS.md",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v2/midpoint_data.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/experiments.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/experiments.py",
+    "original_sha256": "0ec1c7ed10e22cdbddb8728c8b0c87fb26e364bdb8781534a37c8e9dae4f8ec3",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/analyze_checkpoint.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/watchdog.sh",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/watchdog.sh",
+    "original_sha256": "b5c5f2b6534b9db613736a3c1bbbfe4850e8e0fc2c04dd2dd05caeec2bf7d026",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v2/midpoint_model.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/midpoint_model.py",
+    "original_sha256": "8e7434583c5be7c4f22cadafeb95e31faf44d1d26afed2796a13ab15928e7046",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/run_experiment.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/run_experiment.py",
+    "original_sha256": "80cdb93f77a43de91295c0325a6852094e084f968c3ac5d13f8fc3f4cd3b868d",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v2/build_run3_notebook.py",
+    "archive": "midcube2x2_v2.zip",
+    "member": "cube2mid_v2/build_run3_notebook.py",
+    "original_sha256": "cc94c6af77cca45bed4439d7756550cbf0f6a23f5d234f096fed33b7a66f8947",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/analyze_passes.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/requirements.txt",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/build_notebook.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/build_notebook.py",
+    "original_sha256": "691212dc3a99a607d5734b8bc9a9d84e70cdb81d608331624be8a72a944bab02",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/test_cube2.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/cube2.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/README.md",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v3/build_explain_notebook.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/build_explain_notebook.py",
+    "original_sha256": "bf4f22567a9210a5b87e18af6cf57e6bb0f871b2625681516348ff2bf910bf57",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/SETUP_VPS.md",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v3/midpoint_data.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/experiments.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/experiments.py",
+    "original_sha256": "8f383e68593c318df8ca278bb2a74e0e3e80e86a1a1d914bcda3fb6f914ddc67",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/analyze_checkpoint.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/watchdog.sh",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/watchdog.sh",
+    "original_sha256": "b5c5f2b6534b9db613736a3c1bbbfe4850e8e0fc2c04dd2dd05caeec2bf7d026",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/midpoint_model.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/midpoint_model.py",
+    "original_sha256": "809adf4aba14e4792125741a5053d904971c68402d06e0738ac3ad771ccbfe11",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/run_experiment.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/run_experiment.py",
+    "original_sha256": "b51d17f5b0c288b105e0cf68f0f9d12ec8be4c98805b7813899ac674c6fb2c2e",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v3/build_run3_notebook.py",
+    "archive": "midcube2x2_v3.zip",
+    "member": "cube2mid_v3/build_run3_notebook.py",
+    "original_sha256": "cc94c6af77cca45bed4439d7756550cbf0f6a23f5d234f096fed33b7a66f8947",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v4/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v4/analyze_passes.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/requirements.txt",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/test_cube2.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/cube2.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/ORIGINAL_README.md",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v4/SETUP_VPS.md",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v4/midpoint_data.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/experiments.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/experiments.py",
+    "original_sha256": "8f383e68593c318df8ca278bb2a74e0e3e80e86a1a1d914bcda3fb6f914ddc67",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/analyze_checkpoint.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/watchdog.sh",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v4/midpoint_model.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/midpoint_model.py",
+    "original_sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/run_experiment.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/run_experiment.py",
+    "original_sha256": "9ceb33033d1ad5c04a6d3fb883ea535d55b60876d8ec1c5f2054d1fd77baa19c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v4/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v4/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v4/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v4.zip",
+    "member": "cube2mid_v4/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v5/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analyze_passes.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/requirements.txt",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/test_cube2.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/cube2.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/WHATS_NEW_V5.txt",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/WHATS_NEW_V5.txt",
+    "original_sha256": "47fc52df68c7f32f10e1078f0ad0febbc087da2a9222814c63a9cd58148343b3",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v5/ORIGINAL_README.md",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/SETUP_VPS.md",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/midpoint_data.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/experiments.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/experiments.py",
+    "original_sha256": "27771e45acb01a126cb2b10b75485a2656a885c9fed1a28ccc1070a055dd783e",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analyze_checkpoint.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/START_PANCAKE.bat",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/START_PANCAKE.bat",
+    "original_sha256": "af247d7abb47bf72396c20ff61b2dcea4aed34e8e695bc7800425ba0341929cd",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v5/watchdog.sh",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v5/midpoint_model.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/midpoint_model.py",
+    "original_sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/run_experiment.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/run_experiment.py",
+    "original_sha256": "1aa5d6ced765b5f0bb5bad5018ef4dfda89d39f43d95618a08ac2807b47717ec",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v5/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v5.zip",
+    "member": "cube2mid_v5/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_decomposable.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analyze_passes.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/WHATS_NEW_V6.txt",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/WHATS_NEW_V6.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v6/requirements.txt",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/test_cube2.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/cube2.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/ORIGINAL_README.md",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/SETUP_VPS.md",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/midpoint_data.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/experiments.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analyze_checkpoint.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/watchdog.sh",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v6/midpoint_model.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/midpoint_model.py",
+    "original_sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/run_experiment.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/run_experiment.py",
+    "original_sha256": "e6ab9ba698590b51c76b7bbe7e59fac78b36e4350722a0f7ebb4640aec0b053e",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v6/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v6.zip",
+    "member": "cube2mid_v6/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_decomposable.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analyze_passes.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/requirements.txt",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/test_cube2.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/cube2.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/cube2.py",
+    "original_sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/ORIGINAL_README.md",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/WHATS_NEW_V7.txt",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/WHATS_NEW_V7.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v7/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v7/SETUP_VPS.md",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/midpoint_data.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/experiments.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analyze_checkpoint.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/watchdog.sh",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v7/midpoint_model.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/midpoint_model.py",
+    "original_sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/run_experiment.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/run_experiment.py",
+    "original_sha256": "b8b5229554694df87fdd8256c7d82b0dd19d914098e851bce3d971a6cde843dd",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v7/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v7.zip",
+    "member": "cube2mid_v7/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_decomposable.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analyze_passes.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/requirements.txt",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/WHATS_NEW_V8.txt",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/WHATS_NEW_V8.txt",
+    "original_sha256": "743707c8e0123a9673200dce1c9f55f3569b0a2a3ed7a8305f22dee16bd10f5f",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v8/test_cube2.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/cube2.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/cube2.py",
+    "original_sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/ORIGINAL_README.md",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/WHATS_NEW_V7_previous.txt",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/WHATS_NEW_V7_previous.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v8/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v8/SETUP_VPS.md",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/midpoint_data.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/experiments.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analyze_checkpoint.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/watchdog.sh",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v8/midpoint_model.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/midpoint_model.py",
+    "original_sha256": "2bfdef34e4c5b8981fe0b91680156c423a82c1274fbae8156f281064ee16043a",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/run_experiment.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/run_experiment.py",
+    "original_sha256": "128083597e6e47343d73f13591ec8c162afc130631f62536dc8903b2aa35c9db",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v8/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v8.zip",
+    "member": "cube2mid_v8/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/START_SMALL_RUN.bat",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/START_SMALL_RUN.bat",
+    "original_sha256": "a02458b92d2822ab0a3a5d3edc667c67a112ac59addc157e58eb5dbd148b5ed7",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_decomposable.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_decomposable.py",
+    "original_sha256": "454a1ba463aa84bc6f333fd5ef02673e9ba8cc7042382662302940a5a43671bd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/RUN_LOCAL_WINDOWS.md",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/RUN_LOCAL_WINDOWS.md",
+    "original_sha256": "d5dbc026396ee6cdf873b1792a5b0869d5ba8e662bc54a765b808c9ecb310c18",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analyze_passes.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analyze_passes.py",
+    "original_sha256": "4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/requirements.txt",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/requirements.txt",
+    "original_sha256": "a1a57d2d62702e2e682c56a42c7bd70a70b28fc0c12a6b97f252ff73e2806976",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/WHATS_NEW_V9.txt",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/WHATS_NEW_V9.txt",
+    "original_sha256": "d1a72fba6299442fd9808c9a72f201bf5ca823db278e7f6717c8c8f8157b8245",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/WHATS_NEW_V8.txt",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/WHATS_NEW_V8.txt",
+    "original_sha256": "743707c8e0123a9673200dce1c9f55f3569b0a2a3ed7a8305f22dee16bd10f5f",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/test_cube2.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/test_cube2.py",
+    "original_sha256": "a0452471241dd0ef297777d01573d2db3aeda15126131bb6b1dba5f6d749717b",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/cube2.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/cube2.py",
+    "original_sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/ORIGINAL_README.md",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/README.md",
+    "original_sha256": "0adb09fcdcb5c0fb108cb0fd21c0320d79803c67b105722a3185fda9fb15405c",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/WHATS_NEW_V7_previous.txt",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/WHATS_NEW_V7_previous.txt",
+    "original_sha256": "42437c329f7ef729a3b0d462783787328ff60d56026bfb7ebefe2d0de63acbff",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/WHATS_NEW_V6_previous.txt",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/WHATS_NEW_V6_previous.txt",
+    "original_sha256": "a63a022c14b09174579bbd0e2fb7c09428129cb0024d8b2e111093cf122569df",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/SETUP_VPS.md",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/SETUP_VPS.md",
+    "original_sha256": "09e4748634eb0a7d7e9424f5186863c583b70e2e82aa47b6f53a5f25037282b4",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/midpoint_data.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/midpoint_data.py",
+    "original_sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/experiments.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/experiments.py",
+    "original_sha256": "29eb6465f1da84ac7e7ac637ab2bbe06bb6c9e2881474ae500a0c84f3d269bb9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analyze_checkpoint.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analyze_checkpoint.py",
+    "original_sha256": "e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/watchdog.sh",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/watchdog.sh",
+    "original_sha256": "d784f6171fd5f78475049cbff522a33fa1bce995c613810afae53c227e3b4678",
+    "content": "Original text"
+  },
+  {
+    "public_path": "code/cube2mid_v9/midpoint_model.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/midpoint_model.py",
+    "original_sha256": "1ae7c9c110fbb41640d9b3f2a9ac606aad048c8e5e3571b9359a86fbcd6703d9",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/run_experiment.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/run_experiment.py",
+    "original_sha256": "12aa1e5039f19b8818051fcb13907e8c78a78b152474dae78e185d8b2750112d",
+    "content": "Original extracted module already present"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/coverage.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/coverage.py",
+    "original_sha256": "4861201aca5b0a8a24358e5bb2ae7029b52fa446e7f595451604571d9b799ffd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/structure.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/structure.py",
+    "original_sha256": "607b4834df37f478963215f4859469cfa57a3273c557fa3b6d68a153bc93ace0",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/midcount.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/midcount.py",
+    "original_sha256": "9cc1b77f6c5794e2c94783ff8b8fac1e479fe54caeff7fdd14abd0076f0438fd",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/test_anypath.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/test_anypath.py",
+    "original_sha256": "960c2363ebda14b7167abb4006d457bd6d3d3722c1c8b52518bf9cffea95bdd9",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/correlate_ns.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/correlate_ns.py",
+    "original_sha256": "cba5f32c44f7260c9837562cec3667729b00b8e0ccf6c7ef881fd1b9da5df427",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/correlate_3c.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/correlate_3c.py",
+    "original_sha256": "46ff9a3bef73ae86e19057519e91e20ab4bbfdd02cb3799e6069a6036176b884",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/correlate_any.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/correlate_any.py",
+    "original_sha256": "c3351f36da8a7d9e51d3959a24c3f73d3bc419f773e5901533160a76843223d7",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/correlate_any1.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/correlate_any1.py",
+    "original_sha256": "3830e16bda5729b757503c1593ac8119346a416817bd66cd61b54422cb30ac9d",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  },
+  {
+    "public_path": "code/cube2mid_v9/analysis_scripts/correlate.py",
+    "archive": "midcube2x2_v9.zip",
+    "member": "cube2mid_v9/analysis_scripts/correlate.py",
+    "original_sha256": "44d827a78736e039b3bdfb4395efac9fe7a3d0436b5e08a0f3ec472a34a7458e",
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+  }
+]

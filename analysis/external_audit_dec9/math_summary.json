@@ -1,0 +1,1453 @@
+{
+  "fits": {
+    "pre1024_all_D5_7": {
+      "Ds": [
+        5,
+        6,
+        7
+      ],
+      "slope": 3.2286527944952303,
+      "centers": {
+        "5": 103.13556927830116,
+        "6": 182.05309518999866,
+        "7": 375.76017552946274
+      },
+      "ratios": [
+        1.7651824337997917,
+        2.0640142104549377
+      ],
+      "geometric_ratio": 1.9087591852845667,
+      "next_center": 717.235686506003,
+      "next_prediction": {
+        "512": 0.172201419192067,
+        "1024": 0.8400429611937387
+      },
+      "nll": 14247.089344832362,
+      "success": true
+    },
+    "all_D5_8": {
+      "Ds": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "slope": 3.416106443294174,
+      "centers": {
+        "5": 104.1173788460667,
+        "6": 182.54757753141627,
+        "7": 373.6497584333335,
+        "8": 864.3481279220607
+      },
+      "ratios": [
+        1.7532863346598977,
+        2.046862322065209,
+        2.3132575584851542
+      ],
+      "geometric_ratio": 2.0248296414578753,
+      "next_center": 1750.157709955213,
+      "next_prediction": {
+        "512": 0.0023343693862604062,
+        "1024": 0.06651049578430246
+      },
+      "nll": 15758.555286504905,
+      "success": true
+    },
+    "all_D5_7": {
+      "Ds": [
+        5,
+        6,
+        7
+      ],
+      "slope": 3.181200157740872,
+      "centers": {
+        "5": 103.17276345680376,
+        "6": 182.21623656412638,
+        "7": 375.9250222984795
+      },
+      "ratios": [
+        1.7661273233261454,
+        2.063070939159597
+      ],
+      "geometric_ratio": 1.9088336636831131,
+      "next_center": 717.5783375841626,
+      "next_prediction": {
+        "512": 0.17519885066729873,
+        "1024": 0.8364406231615921
+      },
+      "nll": 14554.841779775143,
+      "success": true
+    }
+  },
+  "D8_conditional_CIs": {
+    "frontier8_anypath_seed0": {
+      "n": 1821,
+      "k": 0,
+      "lo": 0,
+      "hi": 0.0020236933626973487
+    },
+    "frontier8_anypath_seed1": {
+      "n": 1821,
+      "k": 0,
+      "lo": 0,
+      "hi": 0.0020236933626973487
+    },
+    "frontier8_wide_anypath_seed0": {
+      "n": 1821,
+      "k": 0,
+      "lo": 0,
+      "hi": 0.0020236933626973487
+    },
+    "frontier8_wide_anypath_seed1": {
+      "n": 1821,
+      "k": 0,
+      "lo": 0,
+      "hi": 0.0020236933626973487
+    },
+    "frontier8_xwide_anypath_seed0": {
+      "n": 1821,
+      "k": 1538,
+      "lo": 0.8271232651419904,
+      "hi": 0.8609402393028991
+    }
+  },
+  "width_runs": [
+    {
+      "run": "frontier8_anypath_seed0",
+      "width": 256,
+      "W": 8,
+      "F": 6,
+      "D5": 0.9908519153802172,
+      "D6": 0.9877163595756561,
+      "D7": 0.46376021798365125,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_anypath_seed1",
+      "width": 256,
+      "W": 8,
+      "F": 6,
+      "D5": 0.989136649514008,
+      "D6": 0.8989391401451703,
+      "D7": 0.22670299727520435,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_mid_anypath_seed0",
+      "width": 192,
+      "W": 7,
+      "F": 5,
+      "D5": 0.9736992567181246,
+      "D6": 0.35175879396984927,
+      "D7": 0.0,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_mid_anypath_seed1",
+      "width": 192,
+      "W": 8,
+      "F": 6,
+      "D5": 0.9954259576901087,
+      "D6": 0.9223897264098269,
+      "D7": 0.14659400544959128,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_small_anypath_seed0",
+      "width": 128,
+      "W": 6,
+      "F": 5,
+      "D5": 0.9514008004574043,
+      "D6": 0.0005583472920156337,
+      "D7": 0.0,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_small_anypath_seed1",
+      "width": 128,
+      "W": 6,
+      "F": 5,
+      "D5": 0.6363636363636364,
+      "D6": 0.0,
+      "D7": 0.0,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_tiny_anypath_seed0",
+      "width": 64,
+      "W": 5,
+      "F": 3,
+      "D5": 0.0,
+      "D6": 0.0,
+      "D7": 0.0,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_tiny_anypath_seed1",
+      "width": 64,
+      "W": 4,
+      "F": 3,
+      "D5": 0.0,
+      "D6": 0.0,
+      "D7": 0.0,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_wide_anypath_seed0",
+      "width": 512,
+      "W": 8,
+      "F": 7,
+      "D5": 0.9948542024013722,
+      "D6": 0.9955332216638749,
+      "D7": 0.9329700272479564,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_wide_anypath_seed1",
+      "width": 512,
+      "W": 8,
+      "F": 6,
+      "D5": 0.9937106918238994,
+      "D6": 0.9508654383026243,
+      "D7": 0.23160762942779292,
+      "D8": 0.0,
+      "D9": 0.0
+    },
+    {
+      "run": "frontier8_xwide_anypath_seed0",
+      "width": 1024,
+      "W": 9,
+      "F": 8,
+      "D5": 0.9925671812464265,
+      "D6": 0.9932998324958124,
+      "D7": 0.9934604904632153,
+      "D8": 0.8445908841295992,
+      "D9": 0.01703296703296703
+    }
+  ],
+  "configuration": [
+    {
+      "run": "frontier8_anypath_seed0",
+      "best_step": 60000,
+      "model": {
+        "d_model": 256,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 1024,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 48000,
+        "best": 0.591,
+        "unlocks": [
+          {
+            "step": 1500,
+            "from_d": 2,
+            "valid": 0.970703125,
+            "reason": "learned"
+          },
+          {
+            "step": 2500,
+            "from_d": 3,
+            "valid": 0.982421875,
+            "reason": "learned"
+          },
+          {
+            "step": 5500,
+            "from_d": 4,
+            "valid": 0.994140625,
+            "reason": "learned"
+          },
+          {
+            "step": 8000,
+            "from_d": 5,
+            "valid": 0.97265625,
+            "reason": "learned"
+          },
+          {
+            "step": 16000,
+            "from_d": 6,
+            "valid": 0.939453125,
+            "reason": "patience"
+          },
+          {
+            "step": 24000,
+            "from_d": 7,
+            "valid": 0.365234375,
+            "reason": "patience"
+          },
+          {
+            "step": 32000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 40000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 48000,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_anypath_seed1",
+      "best_step": 60000,
+      "model": {
+        "d_model": 256,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 1024,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 1,
+        "ckpt_dir": "/content/midcube2x2/frontier8_anypath_seed1/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 47500,
+        "best": 0.56375,
+        "unlocks": [
+          {
+            "step": 1500,
+            "from_d": 2,
+            "valid": 0.970703125,
+            "reason": "learned"
+          },
+          {
+            "step": 2000,
+            "from_d": 3,
+            "valid": 0.953125,
+            "reason": "learned"
+          },
+          {
+            "step": 4000,
+            "from_d": 4,
+            "valid": 0.96875,
+            "reason": "learned"
+          },
+          {
+            "step": 7500,
+            "from_d": 5,
+            "valid": 0.951171875,
+            "reason": "learned"
+          },
+          {
+            "step": 15500,
+            "from_d": 6,
+            "valid": 0.79296875,
+            "reason": "patience"
+          },
+          {
+            "step": 23500,
+            "from_d": 7,
+            "valid": 0.15625,
+            "reason": "patience"
+          },
+          {
+            "step": 31500,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 39500,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 47500,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_mid_anypath_seed0",
+      "best_step": 54000,
+      "model": {
+        "d_model": 192,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 768,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_mid_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 54000,
+        "best": 0.497,
+        "unlocks": [
+          {
+            "step": 2000,
+            "from_d": 2,
+            "valid": 0.98046875,
+            "reason": "learned"
+          },
+          {
+            "step": 3000,
+            "from_d": 3,
+            "valid": 0.962890625,
+            "reason": "learned"
+          },
+          {
+            "step": 7000,
+            "from_d": 4,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 14000,
+            "from_d": 5,
+            "valid": 0.958984375,
+            "reason": "learned"
+          },
+          {
+            "step": 22000,
+            "from_d": 6,
+            "valid": 0.18359375,
+            "reason": "patience"
+          },
+          {
+            "step": 30000,
+            "from_d": 7,
+            "valid": 0.001953125,
+            "reason": "patience"
+          },
+          {
+            "step": 38000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 46000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 54000,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_mid_anypath_seed1",
+      "best_step": 54000,
+      "model": {
+        "d_model": 192,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 768,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 1,
+        "ckpt_dir": "/content/midcube2x2/frontier8_mid_anypath_seed1/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 48000,
+        "best": 0.557,
+        "unlocks": [
+          {
+            "step": 2000,
+            "from_d": 2,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 3000,
+            "from_d": 3,
+            "valid": 0.96484375,
+            "reason": "learned"
+          },
+          {
+            "step": 5500,
+            "from_d": 4,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 8000,
+            "from_d": 5,
+            "valid": 0.96875,
+            "reason": "learned"
+          },
+          {
+            "step": 16000,
+            "from_d": 6,
+            "valid": 0.697265625,
+            "reason": "patience"
+          },
+          {
+            "step": 24000,
+            "from_d": 7,
+            "valid": 0.078125,
+            "reason": "patience"
+          },
+          {
+            "step": 32000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 40000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 48000,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_small_anypath_seed0",
+      "best_step": 58000,
+      "model": {
+        "d_model": 128,
+        "n_layers": 2,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_small_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 10,
+        "last_unlock": 51000,
+        "best": 0.45375,
+        "unlocks": [
+          {
+            "step": 5000,
+            "from_d": 2,
+            "valid": 0.97265625,
+            "reason": "learned"
+          },
+          {
+            "step": 8000,
+            "from_d": 3,
+            "valid": 0.953125,
+            "reason": "learned"
+          },
+          {
+            "step": 12500,
+            "from_d": 4,
+            "valid": 0.966796875,
+            "reason": "learned"
+          },
+          {
+            "step": 19000,
+            "from_d": 5,
+            "valid": 0.955078125,
+            "reason": "learned"
+          },
+          {
+            "step": 27000,
+            "from_d": 6,
+            "valid": 0.00390625,
+            "reason": "patience"
+          },
+          {
+            "step": 35000,
+            "from_d": 7,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 43000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 51000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_small_anypath_seed1",
+      "best_step": 58000,
+      "model": {
+        "d_model": 128,
+        "n_layers": 2,
+        "n_heads": 4,
+        "d_ff": 512,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 1,
+        "ckpt_dir": "/content/midcube2x2/frontier8_small_anypath_seed1/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 10,
+        "last_unlock": 58000,
+        "best": 0.43925,
+        "unlocks": [
+          {
+            "step": 6000,
+            "from_d": 2,
+            "valid": 0.974609375,
+            "reason": "learned"
+          },
+          {
+            "step": 10000,
+            "from_d": 3,
+            "valid": 0.953125,
+            "reason": "learned"
+          },
+          {
+            "step": 18000,
+            "from_d": 4,
+            "valid": 0.87109375,
+            "reason": "patience"
+          },
+          {
+            "step": 26000,
+            "from_d": 5,
+            "valid": 0.693359375,
+            "reason": "patience"
+          },
+          {
+            "step": 34000,
+            "from_d": 6,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 42000,
+            "from_d": 7,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 50000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 58000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_tiny_anypath_seed0",
+      "best_step": 56000,
+      "model": {
+        "d_model": 64,
+        "n_layers": 2,
+        "n_heads": 4,
+        "d_ff": 256,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_tiny_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 9,
+        "last_unlock": 48500,
+        "best": 0.2855,
+        "unlocks": [
+          {
+            "step": 6000,
+            "from_d": 2,
+            "valid": 0.95703125,
+            "reason": "learned"
+          },
+          {
+            "step": 8500,
+            "from_d": 3,
+            "valid": 0.955078125,
+            "reason": "learned"
+          },
+          {
+            "step": 16500,
+            "from_d": 4,
+            "valid": 0.068359375,
+            "reason": "patience"
+          },
+          {
+            "step": 24500,
+            "from_d": 5,
+            "valid": 0.001953125,
+            "reason": "patience"
+          },
+          {
+            "step": 32500,
+            "from_d": 6,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 40500,
+            "from_d": 7,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 48500,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_tiny_anypath_seed1",
+      "best_step": 50000,
+      "model": {
+        "d_model": 64,
+        "n_layers": 2,
+        "n_heads": 4,
+        "d_ff": 256,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 1,
+        "ckpt_dir": "/content/midcube2x2/frontier8_tiny_anypath_seed1/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 1,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 8,
+        "last_unlock": 48000,
+        "best": 0.26625,
+        "unlocks": [
+          {
+            "step": 8000,
+            "from_d": 2,
+            "valid": 0.240234375,
+            "reason": "patience"
+          },
+          {
+            "step": 16000,
+            "from_d": 3,
+            "valid": 0.80078125,
+            "reason": "patience"
+          },
+          {
+            "step": 24000,
+            "from_d": 4,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 32000,
+            "from_d": 5,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 40000,
+            "from_d": 6,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 48000,
+            "from_d": 7,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_wide_anypath_seed0",
+      "best_step": 54000,
+      "model": {
+        "d_model": 512,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 2048,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_wide_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 2,
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 41500,
+        "best": 0.62575,
+        "unlocks": [
+          {
+            "step": 1000,
+            "from_d": 2,
+            "valid": 0.958984375,
+            "reason": "learned"
+          },
+          {
+            "step": 1500,
+            "from_d": 3,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 3000,
+            "from_d": 4,
+            "valid": 1.0,
+            "reason": "learned"
+          },
+          {
+            "step": 4000,
+            "from_d": 5,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 9500,
+            "from_d": 6,
+            "valid": 0.95703125,
+            "reason": "learned"
+          },
+          {
+            "step": 17500,
+            "from_d": 7,
+            "valid": 0.84765625,
+            "reason": "patience"
+          },
+          {
+            "step": 25500,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 33500,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 41500,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_wide_anypath_seed1",
+      "best_step": 58000,
+      "model": {
+        "d_model": 512,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 2048,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 1,
+        "ckpt_dir": "/kaggle/working/runs/frontier8_wide_anypath_seed1/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 2,
+        "mid_round": "floor",
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 47000,
+        "best": 0.567,
+        "unlocks": [
+          {
+            "step": 1500,
+            "from_d": 2,
+            "valid": 0.986328125,
+            "reason": "learned"
+          },
+          {
+            "step": 2000,
+            "from_d": 3,
+            "valid": 0.9921875,
+            "reason": "learned"
+          },
+          {
+            "step": 3500,
+            "from_d": 4,
+            "valid": 0.951171875,
+            "reason": "learned"
+          },
+          {
+            "step": 7000,
+            "from_d": 5,
+            "valid": 0.9765625,
+            "reason": "learned"
+          },
+          {
+            "step": 15000,
+            "from_d": 6,
+            "valid": 0.88671875,
+            "reason": "patience"
+          },
+          {
+            "step": 23000,
+            "from_d": 7,
+            "valid": 0.171875,
+            "reason": "patience"
+          },
+          {
+            "step": 31000,
+            "from_d": 8,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 39000,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 47000,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    },
+    {
+      "run": "frontier8_xwide_anypath_seed0",
+      "best_step": 58000,
+      "model": {
+        "d_model": 1024,
+        "n_layers": 2,
+        "n_heads": 8,
+        "d_ff": 4096,
+        "dropout": 0.0,
+        "n_loops": 8,
+        "deep_supervision": true
+      },
+      "train": {
+        "steps": 60000,
+        "batch_size": 1024,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "warmup": 1000,
+        "dist_loss_weight": 0.1,
+        "uniform_frac": 0.5,
+        "eval_every": 2000,
+        "eval_subset": 4000,
+        "seed": 0,
+        "ckpt_dir": "/content/midcube2x2/frontier8_xwide_anypath_seed0/checkpoints",
+        "log_every": 200,
+        "curriculum_start": 2,
+        "curriculum_frac": 0.4,
+        "curriculum": "gated",
+        "gate_threshold": 0.95,
+        "gate_every": 500,
+        "gate_patience": 8000,
+        "gate_n": 512,
+        "min_train_d": 0,
+        "grad_accum": 4,
+        "mid_round": "floor",
+        "out_init": "A",
+        "path_samples": 4
+      },
+      "curriculum": {
+        "cur_max": 11,
+        "last_unlock": 34500,
+        "best": 0.77725,
+        "unlocks": [
+          {
+            "step": 1000,
+            "from_d": 2,
+            "valid": 0.9921875,
+            "reason": "learned"
+          },
+          {
+            "step": 1500,
+            "from_d": 3,
+            "valid": 1.0,
+            "reason": "learned"
+          },
+          {
+            "step": 2000,
+            "from_d": 4,
+            "valid": 0.978515625,
+            "reason": "learned"
+          },
+          {
+            "step": 3000,
+            "from_d": 5,
+            "valid": 0.982421875,
+            "reason": "learned"
+          },
+          {
+            "step": 5500,
+            "from_d": 6,
+            "valid": 0.9609375,
+            "reason": "learned"
+          },
+          {
+            "step": 10500,
+            "from_d": 7,
+            "valid": 0.953125,
+            "reason": "learned"
+          },
+          {
+            "step": 18500,
+            "from_d": 8,
+            "valid": 0.115234375,
+            "reason": "patience"
+          },
+          {
+            "step": 26500,
+            "from_d": 9,
+            "valid": 0.0,
+            "reason": "patience"
+          },
+          {
+            "step": 34500,
+            "from_d": 10,
+            "valid": 0.0,
+            "reason": "patience"
+          }
+        ]
+      }
+    }
+  ],
+  "synthetic_sampler_mixture": [
+    {
+      "microbatch": 256,
+      "nominal_uniform": 0.5,
+      "observed_uniform_component": 0.6629375,
+      "assumed_endpoint_acceptance": 0.8
+    },
+    {
+      "microbatch": 512,
+      "nominal_uniform": 0.5,
+      "observed_uniform_component": 0.6537141927083333,
+      "assumed_endpoint_acceptance": 0.8
+    },
+    {
+      "microbatch": 1024,
+      "nominal_uniform": 0.5,
+      "observed_uniform_component": 0.6462024739583333,
+      "assumed_endpoint_acceptance": 0.8
+    }
+  ],
+  "version_checks": {
+    "2": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "8e7434583c5be7c4f22cadafeb95e31faf44d1d26afed2796a13ab15928e7046",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "4": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "5": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "6": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "7": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "289ef01b16456f7baba12cfd49846882949f968437ddfc73ad91033084d259bd",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3998466d4890ddf78b661e2c99618667d1d53cc79b7e063d6c8fce492490dd90",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "8": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "2bfdef34e4c5b8981fe0b91680156c423a82c1274fbae8156f281064ee16043a",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "9": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "1ae7c9c110fbb41640d9b3f2a9ac606aad048c8e5e3571b9359a86fbcd6703d9",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "10": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "1ae7c9c110fbb41640d9b3f2a9ac606aad048c8e5e3571b9359a86fbcd6703d9",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "3455b595790ce19864c7fa0756824c784ee4cae30a6b5c6852fe87c2803e26c3",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    },
+    "11": {
+      "midpoint_data.py": {
+        "sha256": "dbac77242283fa43c95e52ba50da35da8515ad4a699c9df1dc301e8c53fe1999",
+        "prefix_truncation": true,
+        "gate_fixed_sample": false
+      },
+      "midpoint_model.py": {
+        "sha256": "6afb91e83f962b65bdf9efc45eb7efb1d993dc24d653fbc87af0dbd0b1db1d9d",
+        "prefix_truncation": false,
+        "gate_fixed_sample": true
+      },
+      "cube2.py": {
+        "sha256": "15f13d110372c99c2ea4a91a0764440a2f769adc4c37779f9ee5915d2ab68c43",
+        "prefix_truncation": false,
+        "gate_fixed_sample": false
+      }
+    }
+  }
+}

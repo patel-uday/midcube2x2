@@ -1,0 +1,8 @@
+{
+  "formula": "sigmoid(10 * log2(width / 1024) + logit(1538/1821))",
+  "logit_1024": 1.6927912524223518,
+  "illustrative_p512": 0.0002466709122104915,
+  "expected_successes_512": 0.449187731135305,
+  "P_zero_512_for_fixed_illustrative_p": 0.6381109288875271,
+  "note": "Constructed after observing the results as a mathematical counterexample to a hard-cap inference; not a fitted or prospective scaling law."
+}

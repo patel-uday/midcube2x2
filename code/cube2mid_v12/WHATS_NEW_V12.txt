@@ -1,0 +1,19 @@
+Code v12 (Dec 9, 2026) = v11 + one option, TrainConfig.fixed_unlocks, and one new preset. Nothing else changed:
+with fixed_unlocks empty (every earlier preset) the curriculum code path is the same as v11.
+
+fixed_unlocks (gated curriculum only): a list of step numbers. Entry k unlocks distance 3+k at that step, whatever
+the gate score. The gate set is still scored at each unlock and stored in history/results ("reason": "schedule"),
+so the gate reading at the moment of each unlock is kept for comparison with other runs.
+
+New preset: frontier8_wide_anypath_sched1024  (experiment E2)
+  = frontier8_wide_anypath (width 512, 8 passes, any-path, 60,000 steps, 2 accumulation steps)
+  with distances unlocked at the steps where the width-1024 seed-0 run unlocked them (its history.json):
+    D3 1,000  D4 1,500  D5 2,000  D6 3,000  D7 5,500  D8 10,500  D9 18,500  D10 26,500  D11 34,500
+  Question: does width 512 learn distance 8 if distance 8 enters training as early, and at as high a learning
+  rate (94% of peak), as it did at width 1024?  Seed 0 compares directly with the width-512 seed-0 run.
+
+E1 (second width-1024 seed) needs no new code: run the v10 preset frontier8_xwide_anypath with SEED=1.
+(The preset is byte-for-byte the same in v10, v11 and v12; use v10 so the run matches seed 0 exactly.)
+
+Tested on CPU: --quick run of frontier8_wide_anypath_sched1024 (schedule scaled to 300 steps) unlocks on schedule,
+saves, resumes and tests; frontier8_anypath --quick still unlocks by the gate as in v11.

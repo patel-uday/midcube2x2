@@ -1,0 +1,323 @@
+[
+  {
+    "archive": "midcube2x2.zip",
+    "sha256": "84f42bbcc7e60996ee899561267b10be746001a20bb4c04ea5427563742eb445",
+    "version": "unversioned",
+    "public_directory": "code/cube2mid_unversioned",
+    "added_files": [
+      "code/cube2mid_unversioned/requirements.txt",
+      "code/cube2mid_unversioned/build_notebook.py",
+      "code/cube2mid_unversioned/test_cube2.py",
+      "code/cube2mid_unversioned/cube2.py",
+      "code/cube2mid_unversioned/README.md",
+      "code/cube2mid_unversioned/build_explain_notebook.py",
+      "code/cube2mid_unversioned/SETUP_VPS.md",
+      "code/cube2mid_unversioned/midpoint_data.py",
+      "code/cube2mid_unversioned/experiments.py",
+      "code/cube2mid_unversioned/watchdog.sh",
+      "code/cube2mid_unversioned/midpoint_model.py",
+      "code/cube2mid_unversioned/run_experiment.py",
+      "code/cube2mid_unversioned/build_run3_notebook.py"
+    ],
+    "omitted_non_source_members": [
+      ".gitignore"
+    ]
+  },
+  {
+    "archive": "midcube2x2_code_2026-11-22.zip",
+    "sha256": "977f7081877b5826482c4481ab4457e510fa70cedf56e738e76dec6dd0a0ca6a",
+    "role": "Consolidated historical bundle; notebook variants recovered and scientific source duplicates inventoried separately"
+  },
+  {
+    "archive": "midcube2x2_v10.zip",
+    "sha256": "4678167a17595fb6e1e3cf0fd2039df8e0a063ea004dd64b004abac2070f74de",
+    "version": "v10",
+    "public_directory": "code/cube2mid_v10",
+    "added_files": [
+      "code/cube2mid_v10/WHATS_NEW_V9_previous.txt",
+      "code/cube2mid_v10/START_SMALL_RUN.bat",
+      "code/cube2mid_v10/analysis_decomposable.py",
+      "code/cube2mid_v10/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v10/WHATS_NEW_V8.txt",
+      "code/cube2mid_v10/ORIGINAL_README.md",
+      "code/cube2mid_v10/WHATS_NEW_V10.txt",
+      "code/cube2mid_v10/WHATS_NEW_V7_previous.txt",
+      "code/cube2mid_v10/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v10/SETUP_VPS.md",
+      "code/cube2mid_v10/watchdog.sh",
+      "code/cube2mid_v10/analysis_scripts/coverage.py",
+      "code/cube2mid_v10/analysis_scripts/structure.py",
+      "code/cube2mid_v10/analysis_scripts/midcount.py",
+      "code/cube2mid_v10/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v10/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v10/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v10/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v10/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v10/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v11.zip",
+    "sha256": "4b895dacae20502f751bb2115bd36965a7efe3a0159e85c338ad143baf5509a1",
+    "version": "v11",
+    "public_directory": "code/cube2mid_v11",
+    "added_files": [
+      "code/cube2mid_v11/WHATS_NEW_V9_previous.txt",
+      "code/cube2mid_v11/START_SMALL_RUN.bat",
+      "code/cube2mid_v11/analysis_decomposable.py",
+      "code/cube2mid_v11/WHATS_NEW_V10_previous.txt",
+      "code/cube2mid_v11/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v11/WHATS_NEW_V8.txt",
+      "code/cube2mid_v11/ORIGINAL_README.md",
+      "code/cube2mid_v11/WHATS_NEW_V7_previous.txt",
+      "code/cube2mid_v11/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v11/SETUP_VPS.md",
+      "code/cube2mid_v11/WHATS_NEW_V11.txt",
+      "code/cube2mid_v11/watchdog.sh",
+      "code/cube2mid_v11/analysis_scripts/coverage.py",
+      "code/cube2mid_v11/analysis_scripts/structure.py",
+      "code/cube2mid_v11/analysis_scripts/midcount.py",
+      "code/cube2mid_v11/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v11/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v11/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v11/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v11/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v11/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v12.zip",
+    "sha256": "ba9246dd0a7d1580cf433a58cb9a6d0217649c97c1d424edbb94538489629f1f",
+    "version": "v12",
+    "public_directory": "code/cube2mid_v12",
+    "added_files": [
+      "code/cube2mid_v12/WHATS_NEW_V9_previous.txt",
+      "code/cube2mid_v12/START_SMALL_RUN.bat",
+      "code/cube2mid_v12/analysis_decomposable.py",
+      "code/cube2mid_v12/WHATS_NEW_V10_previous.txt",
+      "code/cube2mid_v12/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v12/WHATS_NEW_V8.txt",
+      "code/cube2mid_v12/ORIGINAL_README.md",
+      "code/cube2mid_v12/WHATS_NEW_V7_previous.txt",
+      "code/cube2mid_v12/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v12/SETUP_VPS.md",
+      "code/cube2mid_v12/WHATS_NEW_V11.txt",
+      "code/cube2mid_v12/WHATS_NEW_V12.txt",
+      "code/cube2mid_v12/watchdog.sh",
+      "code/cube2mid_v12/RUN_E1_E2.md",
+      "code/cube2mid_v12/analysis_scripts/coverage.py",
+      "code/cube2mid_v12/analysis_scripts/structure.py",
+      "code/cube2mid_v12/analysis_scripts/midcount.py",
+      "code/cube2mid_v12/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v12/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v12/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v12/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v12/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v12/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v2.zip",
+    "sha256": "7b02b5826911b365aeafd2f40b1ec6b73b222ed3fbd2b7447f03eef433405712",
+    "version": "v2",
+    "public_directory": "code/cube2mid_v2",
+    "added_files": [
+      "code/cube2mid_v2/build_notebook.py",
+      "code/cube2mid_v2/ORIGINAL_README.md",
+      "code/cube2mid_v2/build_explain_notebook.py",
+      "code/cube2mid_v2/SETUP_VPS.md",
+      "code/cube2mid_v2/watchdog.sh",
+      "code/cube2mid_v2/build_run3_notebook.py"
+    ],
+    "omitted_non_source_members": [
+      ".gitignore"
+    ]
+  },
+  {
+    "archive": "midcube2x2_v3.zip",
+    "sha256": "f4ec83dc55c30c6eae89119ef2baf8d72034fcf8718f9731861b6486b07e1a66",
+    "version": "v3",
+    "public_directory": "code/cube2mid_v3",
+    "added_files": [
+      "code/cube2mid_v3/analyze_passes.py",
+      "code/cube2mid_v3/requirements.txt",
+      "code/cube2mid_v3/build_notebook.py",
+      "code/cube2mid_v3/test_cube2.py",
+      "code/cube2mid_v3/cube2.py",
+      "code/cube2mid_v3/README.md",
+      "code/cube2mid_v3/build_explain_notebook.py",
+      "code/cube2mid_v3/SETUP_VPS.md",
+      "code/cube2mid_v3/midpoint_data.py",
+      "code/cube2mid_v3/experiments.py",
+      "code/cube2mid_v3/analyze_checkpoint.py",
+      "code/cube2mid_v3/watchdog.sh",
+      "code/cube2mid_v3/midpoint_model.py",
+      "code/cube2mid_v3/run_experiment.py",
+      "code/cube2mid_v3/build_run3_notebook.py"
+    ],
+    "omitted_non_source_members": [
+      ".gitignore"
+    ]
+  },
+  {
+    "archive": "midcube2x2_v4.zip",
+    "sha256": "20a6b5cec861c5a716b26937710c0e692ea59ea8d0e802696d1ebf41f9ce98a7",
+    "version": "v4",
+    "public_directory": "code/cube2mid_v4",
+    "added_files": [
+      "code/cube2mid_v4/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v4/ORIGINAL_README.md",
+      "code/cube2mid_v4/SETUP_VPS.md",
+      "code/cube2mid_v4/watchdog.sh",
+      "code/cube2mid_v4/analysis_scripts/structure.py",
+      "code/cube2mid_v4/analysis_scripts/midcount.py",
+      "code/cube2mid_v4/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": [
+      ".gitignore",
+      "analysis_scripts/levels.json",
+      "analysis_scripts/correlate.json"
+    ]
+  },
+  {
+    "archive": "midcube2x2_v5.zip",
+    "sha256": "89a152168cabe58120b619e951521ed8f0ba03f690e58cebb2021750d7f595e5",
+    "version": "v5",
+    "public_directory": "code/cube2mid_v5",
+    "added_files": [
+      "code/cube2mid_v5/START_SMALL_RUN.bat",
+      "code/cube2mid_v5/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v5/WHATS_NEW_V5.txt",
+      "code/cube2mid_v5/ORIGINAL_README.md",
+      "code/cube2mid_v5/SETUP_VPS.md",
+      "code/cube2mid_v5/START_PANCAKE.bat",
+      "code/cube2mid_v5/watchdog.sh",
+      "code/cube2mid_v5/analysis_scripts/coverage.py",
+      "code/cube2mid_v5/analysis_scripts/structure.py",
+      "code/cube2mid_v5/analysis_scripts/midcount.py",
+      "code/cube2mid_v5/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v5/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v5/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v5/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v5/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v5/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v6.zip",
+    "sha256": "78f143d10b48c847d83a0f3d3f6bca1d9648c152e0c5a44b9a7d317eb91ed947",
+    "version": "v6",
+    "public_directory": "code/cube2mid_v6",
+    "added_files": [
+      "code/cube2mid_v6/START_SMALL_RUN.bat",
+      "code/cube2mid_v6/analysis_decomposable.py",
+      "code/cube2mid_v6/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v6/WHATS_NEW_V6.txt",
+      "code/cube2mid_v6/ORIGINAL_README.md",
+      "code/cube2mid_v6/SETUP_VPS.md",
+      "code/cube2mid_v6/watchdog.sh",
+      "code/cube2mid_v6/analysis_scripts/coverage.py",
+      "code/cube2mid_v6/analysis_scripts/structure.py",
+      "code/cube2mid_v6/analysis_scripts/midcount.py",
+      "code/cube2mid_v6/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v6/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v6/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v6/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v6/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v6/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v7.zip",
+    "sha256": "9d3bf34be21a4772ed0bb224633038c58c782752f423550251f7dbbda754a9b7",
+    "version": "v7",
+    "public_directory": "code/cube2mid_v7",
+    "added_files": [
+      "code/cube2mid_v7/START_SMALL_RUN.bat",
+      "code/cube2mid_v7/analysis_decomposable.py",
+      "code/cube2mid_v7/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v7/ORIGINAL_README.md",
+      "code/cube2mid_v7/WHATS_NEW_V7.txt",
+      "code/cube2mid_v7/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v7/SETUP_VPS.md",
+      "code/cube2mid_v7/watchdog.sh",
+      "code/cube2mid_v7/analysis_scripts/coverage.py",
+      "code/cube2mid_v7/analysis_scripts/structure.py",
+      "code/cube2mid_v7/analysis_scripts/midcount.py",
+      "code/cube2mid_v7/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v7/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v7/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v7/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v7/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v7/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v8.zip",
+    "sha256": "0699f312468d6df3da1c145f60fb26359015abac2cf0ac91a365a5e04876e589",
+    "version": "v8",
+    "public_directory": "code/cube2mid_v8",
+    "added_files": [
+      "code/cube2mid_v8/START_SMALL_RUN.bat",
+      "code/cube2mid_v8/analysis_decomposable.py",
+      "code/cube2mid_v8/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v8/WHATS_NEW_V8.txt",
+      "code/cube2mid_v8/ORIGINAL_README.md",
+      "code/cube2mid_v8/WHATS_NEW_V7_previous.txt",
+      "code/cube2mid_v8/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v8/SETUP_VPS.md",
+      "code/cube2mid_v8/watchdog.sh",
+      "code/cube2mid_v8/analysis_scripts/coverage.py",
+      "code/cube2mid_v8/analysis_scripts/structure.py",
+      "code/cube2mid_v8/analysis_scripts/midcount.py",
+      "code/cube2mid_v8/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v8/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v8/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v8/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v8/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v8/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "midcube2x2_v9.zip",
+    "sha256": "b8d5f0731252de6060b5490ad8ab895119c4480e83577bc84a60e651cd77091f",
+    "version": "v9",
+    "public_directory": "code/cube2mid_v9",
+    "added_files": [
+      "code/cube2mid_v9/START_SMALL_RUN.bat",
+      "code/cube2mid_v9/analysis_decomposable.py",
+      "code/cube2mid_v9/RUN_LOCAL_WINDOWS.md",
+      "code/cube2mid_v9/WHATS_NEW_V9.txt",
+      "code/cube2mid_v9/WHATS_NEW_V8.txt",
+      "code/cube2mid_v9/ORIGINAL_README.md",
+      "code/cube2mid_v9/WHATS_NEW_V7_previous.txt",
+      "code/cube2mid_v9/WHATS_NEW_V6_previous.txt",
+      "code/cube2mid_v9/SETUP_VPS.md",
+      "code/cube2mid_v9/watchdog.sh",
+      "code/cube2mid_v9/analysis_scripts/coverage.py",
+      "code/cube2mid_v9/analysis_scripts/structure.py",
+      "code/cube2mid_v9/analysis_scripts/midcount.py",
+      "code/cube2mid_v9/analysis_scripts/test_anypath.py",
+      "code/cube2mid_v9/analysis_scripts/correlate_ns.py",
+      "code/cube2mid_v9/analysis_scripts/correlate_3c.py",
+      "code/cube2mid_v9/analysis_scripts/correlate_any.py",
+      "code/cube2mid_v9/analysis_scripts/correlate_any1.py",
+      "code/cube2mid_v9/analysis_scripts/correlate.py"
+    ],
+    "omitted_non_source_members": []
+  },
+  {
+    "archive": "Recovered project-parent v3 archive",
+    "sha256": "f4ec83dc55c30c6eae89119ef2baf8d72034fcf8718f9731861b6486b07e1a66",
+    "version": "v3",
+    "public_directory": "code/cube2mid_v3",
+    "role": "Supplementary recovery outside exact release root; notebooks duplicate the recovered v2 archive versions"
+  }
+]

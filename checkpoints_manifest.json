@@ -224,31 +224,31 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_long_d7__long_d7.pt"
   },
   {
-    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K=1000.pt",
+    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt",
     "source_path": "drive_run2_and_explain/explain_memorize_d7/memorize_K=1000.pt",
     "bytes": 19184713,
     "sha256": "7ba9c5fe15cc71362d279b5a11aae3a7e4508318ea00abbd13c6cf92e9f30a7b",
-    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K=1000.pt"
+    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt"
   },
   {
-    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K=10000.pt",
+    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt",
     "source_path": "drive_run2_and_explain/explain_memorize_d7/memorize_K=10000.pt",
     "bytes": 19184855,
     "sha256": "5c2a58bc94d89d092d2b0f6d91cab64d3908bd5739fae73fd89cfc4d59dae19d",
-    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K=10000.pt"
+    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt"
   },
   {
-    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K=100000.pt",
+    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt",
     "source_path": "drive_run2_and_explain/explain_memorize_d7/memorize_K=100000.pt",
     "bytes": 19184997,
     "sha256": "972b30d030db0e398261c9315e17a340e5c84e2c6c7088e526567dd607389382",
-    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K=100000.pt"
+    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt"
   },
   {
-    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K=182190.pt",
+    "asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt",
     "source_path": "drive_run2_and_explain/explain_memorize_d7/memorize_K=182190.pt",
     "bytes": 19184997,
     "sha256": "6a098698bc22692f8773e6bd2277a1bcb82811856bbfba7f1b8b1fa410fc0ac5",
-    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K=182190.pt"
+    "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt"
   }
 ]

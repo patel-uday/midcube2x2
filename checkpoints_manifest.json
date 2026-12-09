@@ -6,8 +6,7 @@
     "sha256": "710781f602f7dfbefecaff647b12c1ef04e8d229182648f1142b9032dd8f3a03",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/control_pancake_looped_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/control_pancake_looped_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "control_pancake_seed0_best.pt",
@@ -16,8 +15,7 @@
     "sha256": "694445868eb7268dea6b5b5d58219046bda2ca422ba76dff96144a69eb765159",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/control_pancake_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/control_pancake_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier12_anypath_seed0_best.pt",
@@ -26,8 +24,7 @@
     "sha256": "fb341e016509790a1bcf8c94b044945a129cd8b25d2a795c4f9380bfe4899ade",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier12_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier12_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier5_seed0_best.pt",
@@ -36,8 +33,7 @@
     "sha256": "219960f2209a7e4bcce156044b740eee34fe05281f2bbcd533c9ff87917beedf",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier5_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier5_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_blank_seed0_best.pt",
@@ -46,8 +42,7 @@
     "sha256": "836e890e573809c89b5162858b39f3f14d8ea4001de8b64c942bf8d5006b9015",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_blank_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_blank_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_ceil_seed0_best.pt",
@@ -56,8 +51,7 @@
     "sha256": "fde6d116b57884f9cab5475858e26d0c30415a895febb6f10de3f0b82d458587",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_ceil_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_ceil_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_ceil_seed1_best.pt",
@@ -66,8 +60,7 @@
     "sha256": "fed2c022c1ed6608512c5370a69323508ff74d23ade4e42e3d4fae8a819d9b0e",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_ceil_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_ceil_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_nocurr_seed0_best.pt",
@@ -76,8 +69,7 @@
     "sha256": "8b5ebab1d832b45f0e06caa47bed57562b511df1cd673c8419a901b03aefe18f",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_nocurr_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_nocurr_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_nodist_seed0_best.pt",
@@ -86,8 +78,7 @@
     "sha256": "3fb3ad737e0246a279176f2683ee3a24b37bfbe3a7a32bfa6d09a9077b655837",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_nodist_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_nodist_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_seed0_best.pt",
@@ -96,8 +87,7 @@
     "sha256": "f1caec1f95b7e4b65cfe540a0213b40fd87dadee04c377b546bdcbb82b475103",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_seed1_best.pt",
@@ -106,8 +96,7 @@
     "sha256": "404af95a98477a1efe1feb8f40d336522d5de01c465ccbed1ccbc80233e7f245",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_waypoint3_seed0_best.pt",
@@ -116,8 +105,7 @@
     "sha256": "7806ff12994d0c43d2009ee5c8b9551a2f20fc808d7e11dabe8c7ca6686efa18",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_waypoint3_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_waypoint3_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_mid_anypath_seed0_best.pt",
@@ -126,8 +114,7 @@
     "sha256": "4cad822782881b4fc143c0e52c8e22076112cfb9b8c6ba4604391cbf61b48bea",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_mid_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_mid_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_mid_anypath_seed1_best.pt",
@@ -136,8 +123,7 @@
     "sha256": "a60a393de3ef14974b813e295e11147fa5cc40e67bf0edc9c039eb973da095c4",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_mid_anypath_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_mid_anypath_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_nosteps_seed0_best.pt",
@@ -146,8 +132,7 @@
     "sha256": "a695c57f47310a8b39a56cf674474e271fa4bad9177004a4713dc71ba5074081",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_nosteps_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_nosteps_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_seed0_best.pt",
@@ -156,8 +141,7 @@
     "sha256": "50a4d2dc055365dd13f5d8d81521ae1d6a8480790fbae29221ad1152525e9f60",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_seed1_best.pt",
@@ -166,8 +150,7 @@
     "sha256": "71e8a727112e281794474600fdf9a5d9584ae764c888015d2ebb576c634d4841",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_small_anypath_seed0_best.pt",
@@ -176,8 +159,7 @@
     "sha256": "5225fb99e2e96fc70266a709e25f9834253d6d631f6f349535fc371451538db7",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_small_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_small_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_small_anypath_seed1_best.pt",
@@ -186,8 +168,7 @@
     "sha256": "75c8511f82f762763487d6c6239fda214822e1203497cd9f1fa6f10fa7639c62",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_small_anypath_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_small_anypath_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_tiny_anypath_seed0_best.pt",
@@ -196,8 +177,7 @@
     "sha256": "3384a455fb3107e862fe1d1d49d27a884c1fcf4edcadec5aee09c364b37de5c7",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_tiny_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_tiny_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_tiny_anypath_seed1_best.pt",
@@ -206,8 +186,7 @@
     "sha256": "561645a63f73dcdcbdc843232aeda51014e148301b4577f437788beef2ef998d",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_tiny_anypath_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_tiny_anypath_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_wide_anypath_seed0_best.pt",
@@ -216,8 +195,7 @@
     "sha256": "dd0fa0e34348333cbc2b616bada769f22e3950c5f37a8d09c2f169fe699f83ae",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_wide_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_wide_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_wide_anypath_seed1_best.pt",
@@ -226,8 +204,7 @@
     "sha256": "9e405a336e5a333bf11261cbcd446db357c0d853fb0ac501da866a99a939c8e7",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_wide_anypath_seed1_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_wide_anypath_seed1_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_xwide_anypath_seed0_best.pt",
@@ -236,8 +213,7 @@
     "sha256": "17317df4e9f2eba1ea4e5fdd33100ce340705cd717b8dce72529939fcb8f9836",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_xwide_anypath_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_xwide_anypath_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "long_d8_seed0_best.pt",
@@ -246,8 +222,7 @@
     "sha256": "4dab21208591f905b6f1280c92c7938ab6fe98e755c9aafa8bc2106163a7a732",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/long_d8_seed0_best.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/long_d8_seed0_best.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_xwide_anypath_seed0_last.pt",
@@ -256,8 +231,7 @@
     "sha256": "2c284f157c664b9540111ecb85002483e0cd71f82101b1d0dae3ec590663f102",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_xwide_anypath_seed0_last.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_xwide_anypath_seed0_last.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "frontier8_anypath_waypoint3_seed0_last.pt",
@@ -266,8 +240,7 @@
     "sha256": "56e55332d5a8a11ab509902681bf71e0d28d75955094532a75980d358576b47e",
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/frontier8_anypath_waypoint3_seed0_last.pt",
     "license": "CC-BY-4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/frontier8_anypath_waypoint3_seed0_last.pt"
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "asset_name": "baseline_seed0_best.pt",
@@ -277,8 +250,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/baseline_seed0_best.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run1_cube2mid__checkpoints__best.pt",
-    "original_asset_name": "drive_run1_cube2mid__checkpoints__best.pt",
     "description": "Run 1, direct one-pass baseline (6 layers, width 256, linear curriculum, 30,000 steps; preset 'baseline')"
   },
   {
@@ -289,8 +260,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/looped_deep_seed0_best.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__looped_deep_seed0__checkpoints__best.pt",
-    "original_asset_name": "drive_run2_and_explain__looped_deep_seed0__checkpoints__best.pt",
     "description": "Run 2, 5 passes, short patience (width 256, gated, patience 3,000, 30,000 steps; preset 'looped_deep')"
   },
   {
@@ -301,8 +270,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/control_sn_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_control_sn__control_sn.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_control_sn__control_sn.pt",
     "description": "Adjacent-swaps control on permutations of 10 (30,000 steps)"
   },
   {
@@ -313,8 +280,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/distance_only_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_distance_only__distance_only.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_distance_only__distance_only.pt",
     "description": "Distance-only prediction experiment (predicts d(A,B) only)"
   },
   {
@@ -325,8 +290,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/long_d7_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_long_d7__long_d7.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_long_d7__long_d7.pt",
     "description": "Targeted distance-7 training continued from run 2 (20,000 steps, 25% replay)"
   },
   {
@@ -337,8 +300,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/memorize_d7_K1000_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.1000.pt",
     "description": "Memorisation test, 1,000 distance-7 displacements"
   },
   {
@@ -349,8 +310,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/memorize_d7_K10000_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.10000.pt",
     "description": "Memorisation test, 10,000 distance-7 displacements"
   },
   {
@@ -361,8 +320,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/memorize_d7_K100000_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.100000.pt",
     "description": "Memorisation test, 100,000 distance-7 displacements"
   },
   {
@@ -373,8 +330,6 @@
     "download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.2.2/memorize_d7_Kall182190_seed0_last.pt",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "previous_download_url": "https://github.com/patel-uday/midcube2x2/releases/download/v0.1.0/drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt",
-    "original_asset_name": "drive_run2_and_explain__explain_memorize_d7__memorize_K.182190.pt",
     "description": "Memorisation test, all 182,190 training distance-7 displacements"
   }
 ]

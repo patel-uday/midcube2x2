@@ -206,8 +206,8 @@
     },
     {
       "name": "checkpoints_manifest.json",
-      "bytes": 23431,
-      "checksum": "5d641849c9ec34a29a6a7f7cc17102fd"
+      "bytes": 17570,
+      "checksum": "ba112f942abdb144b67959a4436ba9a4"
     },
     {
       "name": "README.md",

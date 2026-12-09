@@ -6,7 +6,7 @@ authors:
   - family-names: Patel
     given-names: Uday Kiranbhai
 repository-code: "https://github.com/patel-uday/midcube2x2"
-version: "0.2.2"
+version: "0.2.3"
 date-released: "2026-12-09"
 license: MIT
 url: "https://github.com/patel-uday/midcube2x2"
@@ -17,5 +17,5 @@ preferred-citation:
     - family-names: Patel
       given-names: Uday Kiranbhai
   year: 2026
-  url: "https://github.com/patel-uday/midcube2x2/blob/main/paper/midcube2x2_paper_v4.4.pdf"
-  notes: "Working draft v4.4; no arXiv identifier or publication DOI assigned."
+  url: "https://github.com/patel-uday/midcube2x2/blob/main/paper/midcube2x2_paper_v4.5.pdf"
+  notes: "Working draft v4.5; no arXiv identifier or publication DOI assigned."

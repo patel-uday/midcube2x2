@@ -10,7 +10,7 @@ The repository is organized around the author's experiment tracker. Each entry l
 
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
-**Status:** public research snapshot accompanying the [v4.4 working draft](paper/midcube2x2_paper_v4.4.pdf). This is not a peer-reviewed publication or an arXiv acceptance. The second width-1024 seed (E1) and width-512 curriculum replay (E2) are follow-up experiments; no outcomes from them are included here. The named draft's availability paragraph links to this repository and its model release. The current 36-checkpoint snapshot is archived on [Zenodo](https://doi.org/10.5281/zenodo.25026270); E1/E2 are not included in that archive.
+**Status:** public research snapshot accompanying the [v4.5 working draft](paper/midcube2x2_paper_v4.5.pdf). This is not a peer-reviewed publication or an arXiv acceptance. The second width-1024 seed (E1) and width-512 curriculum replay (E2) are follow-up experiments; no outcomes from them are included here. The named draft's availability paragraph links to this repository and its model release. The current 36-checkpoint snapshot is archived on [Zenodo](https://doi.org/10.5281/zenodo.25026270); E1/E2 are not included in that archive.
 
 ## Main observation
 
@@ -30,7 +30,7 @@ python scripts/verify_results.py
 
 That check reads archived JSON files and verifies the principal counts without installing ML libraries, loading models, using a GPU, or starting training.
 
-To check the experiment catalog, its completion flags and its file links, also run `python scripts/verify_catalog.py`. Source tracker IDs use the prefix `T` in the catalog (for example T067); this distinguishes them from the follow-up names E1 and E2.
+To check the experiment catalog, its completion flags and its file links, also run `python scripts/verify_catalog.py`. Run `python scripts/verify_artifact_naming.py --zenodo` to compare every current checkpoint filename and checksum entry with the public archive. Source tracker IDs use the prefix `T` in the catalog (for example T067); this distinguishes them from the follow-up names E1 and E2.
 
 For execution, install the requirements in a Python 3.10+ environment. The release was locally checked with Python 3.12; the earlier checkpoint audit used PyTorch 2.5.1+cu121. The requirements are not a reconstruction of every historical cloud environment.
 
@@ -54,7 +54,7 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 | `results/legacy/` | Early notebook and explanation-experiment results |
 | `analysis/` | Scientific analysis scripts and archived JSON/NPZ outputs |
 | `figures/` | Figure assets and the original figure-data summary |
-| `paper/` | Named v4.4 draft, editable LaTeX, bibliography, and figure assets |
+| `paper/` | Named v4.5 draft, editable LaTeX, bibliography, and figure assets |
 | `MANIFEST_runs.csv` | Original per-run settings, provenance, and checkpoint hashes |
 | `checkpoints_manifest.json` | Download links, sizes, and SHA-256 checksums for checkpoint release assets |
 | `docs/` | Notebook cleanup notes, public-release scope, and follow-up protocol |

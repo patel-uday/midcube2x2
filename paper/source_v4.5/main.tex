@@ -1,0 +1,533 @@
+\documentclass[10pt]{article}
+\ifdefined\PREPRINT
+  \usepackage[preprint]{tmlr}
+\else
+  \usepackage{tmlr}
+\fi
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{float}
+
+% Placeholders for results that are still running (shown in red; remove before submission).
+\newcommand{\todo}[1]{{\color{red}[#1]}}
+\newcommand{\cube}{2$\times$2$\times$2}
+\newcommand{\dist}{d}
+\newcommand{\mset}{\mathcal{M}}
+
+\title{Geodesic Midpoints Without Search: Width-Dependent Frontiers of Looped Transformers on the \cube{} Rubik's Cube}
+
+\author{\name Uday Kiranbhai Patel \email upatel22@asu.edu \\
+      \addr Arizona State University\\
+      Tempe, AZ, USA}
+
+\def\month{MM}
+\def\year{YYYY}
+\def\openreview{\url{https://openreview.net/forum?id=XXXX}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Can a neural network learn to move along shortest paths in a discrete state space without searching it? We study a task with an exact answer key: given two positions $A$ and $B$ of the \cube{} Rubik's cube, output a position halfway between them on a shortest path. All 3,674,160 positions fit in a distance table, so every output is checked exactly, on move patterns held out of training. Weight-shared (``looped'') Transformers trained on this task show a sharp, distance-dependent frontier: accuracy falls from high to near zero within about one distance, and wrong outputs are rarely even legal positions. Under our training recipe the frontier advances unevenly across the tested widths. Both width-512 runs solve none of 1,821 held-out distance-8 pairs, while one width-1024 run solves 84.5\% of them (and 1.7\% at distance 9), so the apparent plateau at distance 8 is not a fixed limit of the task or the architecture; with a single width-1024 run, how reliably width moves it remains open. At width 256, label ambiguity, per-pass supervision, extra passes, the auxiliary distance loss and targeted training change accuracy near the frontier without moving it past distance 8, and linear probes show that models can read distances they do not produce. In the ordinary models, trained with labels $\lfloor D/2\rfloor$ moves from $A$, legal answers almost always sit at that depth; changing the depth changes accuracy at width 256, but depth from $A$ does not explain the frontier at width 1024. What sets the frontier remains open.
+\end{abstract}
+
+\section{Introduction}
+
+Can a neural network learn to move through a discrete state space along shortest paths without searching it, and where does that ability break down as the model and its computation grow? Transformers trained without intermediate reasoning text still solve problems that seem to need several steps of computation, and looped Transformers, which apply the same block repeatedly, can in principle express much more than a fixed-depth network \citep{giannou2023,saunshi2025}. What a trained model actually learns to compute in one pass is harder to measure. On natural-language benchmarks a wrong answer cannot be graded as close or far, and a right answer may come from memorised patterns rather than computation.
+
+We therefore pick a task with an exact answer key and a natural difficulty scale. Given two positions $A$ and $B$ of the \cube{} Rubik's cube, the model must output a position $C$ that lies halfway between them on a shortest path. The cube's 3,674,160 positions fit in a breadth-first-search table, so every prediction is checked exactly; the distance $\dist(A,B)$ gives a difficulty axis from 1 to 11; and whole move patterns $A^{-1}B$ can be held out of training so that memorising pairs cannot help. A model that outputs $C$ must, in effect, relate $A$ and $B$ through the cube's distance structure, which search-based solvers compute with many network calls \citep{agostinelli2019,czechowski2021,chervov2025}. Midpoints are also a natural unit of shortest-path navigation: a perfect midpoint function, applied again to each half, yields a complete shortest path. For an imperfect model, errors would compound along such a recursion; we measure single midpoints, not end-to-end path success.
+
+Prior work on looped and recurrent networks reports reasoning frontiers that move outward when the network is allowed more iterations \citep{schwarzschild2021,bansal2022,fan2025,chen2026}. It leaves open where such a frontier stops once data and width are also available, and what inside the network marks the stopping point. Exact per-distance accuracy, and puzzles of the same size with different distance functions, let us study both.
+
+Our main result is a sharp frontier that moves with width (Section~\ref{sec:wall}). Looped Transformers produce exact midpoints with high accuracy up to some distance and almost none a little beyond it, and the failures are complete: almost no output past the frontier is even a legal position. The first failing distance, which we call the wall, is 8 in all four ordinary runs at widths 256 and 512 (narrower models fail at 4--8), and both width-512 runs score zero on the held-out distance-8 test; one width-1024 run solves most of it. The rest of the paper asks what holds the wall at 8 at a fixed width, mostly at width 256. Table~\ref{tab:ledger} lists the explanations we tested, the test of each and what it showed. Labels, supervision, passes and training budget change accuracy near the wall, two of them move the wall by one distance, and removing the curriculum lowers it (Section~\ref{sec:explanations}); same-size controls, trained with a shorter recipe, show no comparable cliff (Section~\ref{sec:controls}); probes show that how readable the distance is depends on the auxiliary loss and does not predict the wall (Section~\ref{sec:mech}); and in the ordinary models the answers almost always sit at the trained depth from $A$: a label test in two seeds shows that this depth matters at width 256, a waypoint test shows that it is not the whole story, and it does not mark the frontier at width 1024 (Section~\ref{sec:where}).
+
+Our contributions are:
+\begin{enumerate}
+\item \textbf{An exactly verified, search-free midpoint task on a finite group} (Section~\ref{sec:task}): geodesic midpoints on the \cube{} cube, with move patterns and input positions held out of training and an exhaustive check from the solved position. Labels come from an exact distance table; only inference is free of search.
+\item \textbf{A sharp frontier that width moves} (Section~\ref{sec:wall}): in every looped model accuracy falls from 90\% to 10\% within 0.84--1.8 distances. The wall is 8 in all four ordinary width-256 and width-512 runs and lower in most narrower runs; both width-512 runs solve 0 of 1,821 held-out distance-8 pairs (distance 7: 23\% and 93\%); one width-1024 run solves 84.5\%.
+\item \textbf{A test of the obvious explanations} (Sections~\ref{sec:explanations}--\ref{sec:mech}; Table~\ref{tab:ledger}): label ambiguity, per-pass supervision, pass count (5, 8 and 12 passes), the easy-first curriculum, the auxiliary distance loss, training budget, puzzle size and distance readability each fail to explain the wall at 8 at width 256 on their own.
+\item \textbf{A measurement and a test of where answers lie} (Section~\ref{sec:where}): in the ordinary models, legal answers almost always sit $\lfloor D/2\rfloor$ moves from $A$, the depth of their labels (Section~\ref{sec:where} lists the exceptions). At width 256, moving the distance-7 training answer from three to four moves from $A$ cuts distance-7 accuracy from 46\% to 5\% and from 23\% to 10\% (two seeds); removing the copy of $A$ from the output's starting state leaves the wall in place, and asking for distance-8 answers three moves from $A$ did not restore useful accuracy (one seed each). Depth from $A$ does not mark the frontier at width 1024.
+\end{enumerate}
+
+\section{Related work}
+
+\paragraph{Looped and recurrent computation.} Universal Transformers share weights across depth and iterate \citep{dehghani2019}; looped Transformers can emulate general programs \citep{giannou2023} and match deeper models on reasoning tasks \citep{saunshi2025}, and a recurrent-depth language model scales test-time compute by iterating a block \citep{geiping2025}. Recurrent networks trained on easy instances extrapolate to harder ones by iterating longer \citep{schwarzschild2021}, and recall connections with progressive training prevent degradation over many iterations \citep{bansal2022}. Looped Transformers with adaptive iteration counts generalise to longer inputs \citep{fan2025}. Closest to us, \citet{chen2026} reports a ``computational frontier'' in depth-recurrent Transformers that moves once the number of thinking steps matches task complexity. Small recursive models also reach strong results on puzzles \citep{wang2025,jolicoeur2025}. In these works the frontier moves with iterations. Ours moved when we went from 5 to 8 passes, but not from 8 to 12; it moved again with width.
+
+\paragraph{Fixed-depth limits and chain of thought.} Transformer depth corresponds to rounds of parallel computation \citep{sanford2024}, fixed-depth log-precision Transformers lie in a weak parallel complexity class \citep{merrill2023}, and chain of thought lets Transformers solve inherently serial problems that a fixed number of passes cannot \citep{li2024}. Shallow Transformers compute products of group elements and automaton states through learned shortcuts \citep{liu2023}, and small networks learn group composition through representation theory \citep{chughtai2023}. We do not test group composition directly. What we measure is whether outputs are legal cube positions and valid midpoints; below the wall almost all outputs are both, and a valid midpoint depends on the distance structure of the Cayley graph, not only on composing moves. \citet{dziri2023} show that accuracy falls as compositional depth grows, and \citet{saparov2025} find that Transformers struggle to learn graph search as graphs grow; our boundary is a measured, exact instance of such a limit and of how it moves with model size.
+
+\paragraph{Learning to solve the Rubik's cube.} DeepCubeA learns a cost-to-go heuristic and solves the cube with search \citep{agostinelli2019}; subgoal search generates states several moves ahead and searches over them \citep{czechowski2021}; self-supervised learning also solves the cube with search \citep{takano2023}; and recent work combines learned distance estimates with beam search on large cubes \citep{chervov2025}. All use search. We remove it and ask for one exact state, which makes the limit of search-free computation measurable.
+
+\paragraph{Planning and midpoints without search.} Large Transformers can play chess at grandmaster level without explicit search at inference, trained on engine annotations \citep{ruoss2024}; Searchformer instead trains on $A^*$ search traces and generates a search before its plan \citep{lehnert2024}. Closest to our task, \citet{kasaura2025} learns to predict midpoints of geodesics on manifolds with an actor-critic method and builds paths by applying it recursively. We do not introduce neural midpoint prediction or search-free planning. Our contribution is an exactly checked finite-group version with held-out move patterns, the measured frontier, and tests of explanations for it. Our labels come from an exact distance table during training; only inference is free of search.
+
+\paragraph{Mechanisms and measurement.} \citet{liang2026} use probes and activation patching to study latent chain-of-thought models, and \citet{xue2026} study scaling training-time reasoning length. We use similar tools on a task with an exact difficulty scale. Probe accuracy can overstate what a model uses \citep{hewitt2019}, and subspace interventions can mislead without matched controls \citep{makelov2024}, so we compare every intervention with controls of the same size (Section~\ref{sec:mech}). Sharp transitions in accuracy can be artefacts of all-or-nothing metrics \citep{schaeffer2023}; we address this by measuring how far failed outputs are from valid midpoints (Sections~\ref{sec:wall} and~\ref{sec:where}).
+
+\section{Task and exact evaluation}
+\label{sec:task}
+
+\paragraph{Group and distance.} Fixing one corner, the \cube{} cube has $|\mathcal{G}|=3{,}674{,}160$ positions. A position is a string of 24 sticker colours. The move set $M$ has 9 moves: U, R and F by a quarter, a half and a three-quarter turn (half-turn metric). The distance $\dist(A,B)$ is the length of a shortest move sequence from $A$ to $B$; it depends only on the displacement $G=A^{-1}B$ and ranges from 0 to 11. One breadth-first search from the solved position gives $\dist$ for every displacement. Figure~\ref{fig:task} shows the task.
+
+\paragraph{Midpoint task.} Given $(A,B)$ with $D=\dist(A,B)$, the model must output a position $C$ in the midpoint set
+\[
+\mset(A,B)=\{C:\ \dist(A,C)+\dist(C,B)=D\ \text{ and }\ |\dist(A,C)-\dist(C,B)|\le 1\}.
+\]
+An output is \emph{legal} if it is a real cube position and \emph{valid} if it is in $\mset(A,B)$. Most pairs have several valid midpoints; any of them counts as correct. For even $D$ a valid midpoint is $D/2$ moves from both ends; for odd $D$ it is $(D-1)/2$ moves from one end and $(D+1)/2$ from the other, in either order.
+
+\paragraph{Splits.} Positions and displacements are assigned to ten buckets by a hash. Training and the in-distribution test draw $A$, $B$ and $G$ from buckets 0--7. The \emph{unseen-displacement} test draws $G$ from bucket 9 (no training pair has this move pattern), and the \emph{unseen-position} test draws $A$ and $B$ from bucket 8. Bucket-8 positions never appear as training inputs, but they can appear as training targets or as intermediate supervised states, because targets are not restricted to buckets 0--7 (in 10,240 freshly drawn training pairs, 899 midpoint targets lie in bucket 8); this test therefore holds positions out as inputs, not entirely. Each test set has 20,000 pairs, drawn uniformly over distance (about 1,800 per distance) or from the natural distribution of random pairs (in which 92\% of pairs lie at distance 8--10). The \emph{exhaustive slice} scores all 3,674,160 pairs with $A=$ solved; most of its displacements also occur in training, so it complements rather than replaces the unseen-displacement test. Bucket 9 holds only 1, 3, 37 and 166 displacements at distances 1--4, so scores there rest on few distinct move patterns.
+
+\paragraph{Wall and frontier.} For a model, the wall $W$ is the first distance at which fewer than 5\% of unseen-displacement pairs are valid, and the frontier $F$ is the last distance at which at least 50\% are. Appendix~\ref{app:samples} lists the evaluation samples. All numbers are valid midpoints on unseen displacements with distances drawn uniformly, unless marked otherwise. With about 1,800 pairs per distance, a 95\% Wilson interval is at most $\pm2.3$ points; exact (Clopper--Pearson) 95\% intervals are 0--0.20\% for 0 of 1,821 and 82.7--86.1\% for 1,538 of 1,821. These intervals describe the test sample for one trained model, not variation between training runs; at distances 1--4, and at distance 11, which has only 2,644 displacements in all, the intervals understate the uncertainty because few distinct displacements are held out. At distances 5--9, where almost every pair has its own displacement, a bootstrap that resamples displacements on the 800-pair interval sample gives intervals within 0.8 points of the Wilson intervals.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figs/fig6_task.pdf}
+\caption{The task: a never-seen pair at distance 6 and its midpoint.}
+\label{fig:task}
+\end{figure}
+
+\section{Models and training}
+\label{sec:models}
+
+\paragraph{Input.} Each example has 73 tokens: the 24 stickers of $A$, a separator, the 24 stickers of $B$, and 24 output slots initialised with $A$. Each sticker position has a learned embedding shared by $A$, $B$ and the output, plus a segment embedding. We start the output at $A$ because step supervision (below) trains every pass toward a state on a shortest path from $A$, so the first pass edits $A$ by one move rather than writing a position from scratch, and because at $D\le1$ the copy is already a valid midpoint. Section~\ref{sec:where} tests a blank start instead.
+
+\paragraph{Looped model.} Let $x$ be the embedded input and $f$ a block of two Transformer encoder layers. With a learned pass embedding $e_t$, the hidden state after pass $t$ is $h^{(t)}=f(h^{(t-1)}+e_t)$, $h^{(0)}=x$, for $t=1,\dots,T$ ($T=8$ unless stated). A linear head reads the 24 output slots after every pass and predicts a colour per sticker; a second head at the separator predicts $D$ (loss weight 0.1). The base model has width 256, 8 heads and feed-forward size 1,024 (1.6M parameters). The width sweep uses widths 64, 128, 192, 256, 512 and 1024 (0.10M--25.3M parameters), feed-forward size $4\times$ width, and 4 heads at widths 64 and 128 and 8 otherwise.
+
+\paragraph{Direct model.} A 6-layer encoder of width 256 (4.75M parameters) applied once; used as a baseline, for the adjacent-swap control and for one of the two pancake models.
+
+\paragraph{Step supervision.} The output after pass $t$ is trained toward the state reached after $\min(t,\lfloor D/2\rfloor)$ moves along a shortest path ($t=1,\dots,T$), so the last passes target a midpoint $\lfloor D/2\rfloor$ moves from $A$. An ablation supervises only the last pass.
+
+\paragraph{Any-path loss.} With one label path, the loss penalises correct alternative midpoints. The any-path loss draws up to $K=4$ distinct shortest paths (the label path and three with random tie-breaks), giving targets $y_1,\dots,y_m$, and minimises $-\log\sum_k p_\theta(y_k\mid A,B)$ per pass.
+
+\paragraph{Training.} AdamW (learning rate $5\times10^{-4}$ at every width, weight decay 0.01), 1,000 warm-up steps, cosine decay, batch 1,024 (width 512 and the 12-pass model: two accumulation steps of 512; width 1024: four of 256), 60,000 updates for every run made with the packaged code; Table~\ref{tab:runs} and Section~\ref{sec:limits} list the early notebook runs, targeted runs and controls that used other budgets. The sampler is meant to draw half of each batch uniformly over the allowed distances and half from the natural distribution. In practice it draws $1.6n+16$ candidate pairs for a microbatch of $n$, the uniform part first, keeps those whose $B$ lies in a training bucket, takes the first $n$ accepted pairs and then shuffles them. Because the uniform part comes first, it supplies about two thirds of each batch. We measured this by re-running the released sampler with all distances unlocked and minimum distance 0, as in the main runs, for microbatches of 256, 512 and 1,024 pairs (40 microbatches each): the uniform part was 66--68\% and 46--48\% of pairs fell at distances 8--10. These are measurements of the sampler under those settings, not counts from any training run; the share changes with the curriculum stage, the minimum distance and the microbatch size (with minimum distance 1, a separate audit measured 64--66\%). The sampler file is byte-identical in code versions v2--v11, which ran every packaged-code run in Table~\ref{tab:runs}, and on the training server; the one copy we kept from the early notebook runs differs only in caching, not in how pairs are drawn. We report the results under this sampler as it ran. A gated curriculum starts with distances up to 2 and unlocks the next distance when 95\% of a fixed set of 512 pairs at the current maximum distance are valid, or after 8,000 steps without that (the patience). The gate sets are drawn once (seed 999) from the training buckets, not from the held-out test. In every curriculum-trained model up to width 512 the gate failed at or before distance 7, so every later distance was opened by the 8,000-step timer; distance 8 entered training at steps 17,500 and 23,000 for the two width-512 seeds and at step 24,000 for the width-256 any-path seed-0 model. At width 1024 the gate passed at distances 2--7, so distance 8 entered training at step 10,500 because distance 7 passed (95.3\%); distance 8 itself never passed (11.5\% when the timer opened distance 9 at step 18,500), and later distances were opened by the timer. The checkpoint with the best in-distribution validation score is kept; test sets are never used for selection. Runs used NVIDIA T4 GPUs (1.5--47 GPU hours; width 1024 about 125--130), except the blank-start control and part of the second width-512 seed, which used an NVIDIA L4; all runs use fp16 mixed precision.
+
+\paragraph{Probes.} For each pass we take the hidden state at the separator and the mean over output slots, fit a multinomial logistic-regression probe for $D$ on training-split pairs, and score it on unseen displacements. The separator is also where the auxiliary distance head reads, so a readable distance there is partly demanded by the loss (Section~\ref{sec:limits}).
+
+\section{The wall and how width moves it}
+\label{sec:wall}
+
+Table~\ref{tab:width} and Figures~\ref{fig:acc}--\ref{fig:wall} show the main result for the any-path setting at six widths.
+
+\begin{table}[t]
+\centering
+\caption{Valid midpoints (\%) by width, any-path loss, 8 passes, unseen displacements (the shared test set, about 1,800 pairs per distance; seed 0 / seed 1; width 1024 has one seed, and scores 1.7\% at distance 9, 0.05\% at 10 and 5.5\% at 11).}
+\label{tab:width}
+\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Width & Params & D3 & D4 & D5 & D6 & D7 & D8 & $W$ & $F$\\
+\midrule
+64 & 0.10M & 74.4 / 65.6 & 6.3 / 0 & 0 / 0 & 0 & 0 & 0 & 5 / 4 & 3 / 3\\
+128 & 0.40M & 98.6 / 96.4 & 99.7 / 93.8 & 95.1 / 63.6 & 0.1 / 0 & 0 & 0 & 6 / 6 & 5 / 5\\
+192 & 0.90M & 99.9 / 99.9 & 99.7 / 99.5 & 97.4 / 99.5 & 35.2 / 92.2 & 0 / 14.7 & 0 / 0 & 7 / 8 & 5 / 6\\
+256 & 1.60M & 100 / 100 & 100 / 100 & 99.1 / 98.9 & 98.8 / 89.9 & 46.4 / 22.7 & 0 / 0 & 8 / 8 & 6 / 6\\
+512 & 6.34M & 100 / 100 & 99.7 / 99.7 & 99.5 / 99.4 & 99.6 / 95.1 & 93.3 / 23.2 & 0 / 0 & 8 / 8 & 7 / 6\\
+1024 & 25.3M & 100 & 99.9 & 99.3 & 99.3 & 99.3 & 84.5 & 9 & 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{figs/fig1_accuracy_by_distance_width.pdf}
+\caption{Valid midpoints by distance for each width (unseen displacements; two-seed range as bars where two seeds exist).}
+\label{fig:acc}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figs/fig2_wall_frontier.pdf}
+\caption{Wall $W$ and frontier $F$ against width (log scale; hollow markers: individual seeds). $W$ reaches 8 at width 192 in one of two seeds and at width 256 in both, stays at 8 in both width-512 seeds and reaches 9 at width 1024 (one seed); $F$ rises from 3 to 8 and differs by up to one distance between seeds.}
+\label{fig:wall}
+\end{figure}
+
+\paragraph{A cliff, not a slope.} At width 512, seed 0 solves 93.3\% of unseen distance-7 pairs and seed 1 23.2\%; neither solves any of 1,821 distance-8 pairs. The exhaustive slice agrees (distance 7: 95.9\% and 31.4\%; distance 8: 2 and 0 of 870,072), and so do new distance-8 pairs whose move patterns appeared in training (0\% in both). At width 1024 the cliff sits one distance further out: 99.3\% at distance 7, 84.5\% at 8 and 1.7\% at 9 (exhaustive slice 99.3\%, 89.3\% and 3.2\%). In curriculum-trained models up to width 512 the failures at distance 8 are complete rather than near misses: at most 5 of 800 outputs are legal positions at all, and projecting the outputs of the targeted-training model to the nearest legal position gives only 1.9\% valid midpoints (Section~\ref{sec:explanations}). Width 1024 fails at distance 9 in the same way (23 of 800 outputs legal), although projection helps it more near its edge: it raises distance 8 from 84.5\% to 90.1\% and distance 9 from 1.7\% to 6.5\%. The failure therefore covers new pairs with familiar move patterns, not only unseen move patterns; whether the models could fit identical training pairs at distance 8 we have not tested. In every looped cube model, accuracy falls from 90\% to 10\% within 0.84--1.8 distances (interpolated crossings; width 512: 0.86 and 1.50; width 1024: 1.27; the one-pass direct model: 2.2), against 3.6 distances for the looped pancake model (Section~\ref{sec:controls}). On the interval sample (17 models, 800 pairs per distance; Appendix~\ref{app:samples}) the valid rate is within 1.1 points of the legal rate at every distance; on the answer-depth sample the largest gap is 1.25 points (372 legal, 362 valid of 800; Table~\ref{tab:where}), and on the larger test sets it is within 4.2 points (the largest gaps are in width-64 and width-128 models): a wrong answer is rarely a legal wrong position.
+
+\paragraph{Width moves the wall unevenly.} $W$ is 4--5, 6, 7--8, 8, 8 and 9 for widths 64 to 1024, while $F$ is 3, 5, 5--6, 6, 6--7 and 8. In the ordinary width-256 and width-512 runs the wall is 8 (in one width-192 seed too): both width-512 runs solve none of the 1,821 held-out distance-8 pairs, after training with distance 8 in their batches for about 42,500 and 37,000 steps. A zero on this test bounds, but does not rule out, a small success rate. Below the wall the two runs disagree: distance 7 is 93.3\% in seed 0 and 23.2\% in seed 1, which is within the width-256 range (22.7--46.4\%). So one doubling beyond 256 did not reliably improve distance 7 either. The two runs share code and settings but differ in seed and in hardware history (seed 1 resumed twice, moving between T4 and L4 GPUs), so we call this run-to-run variation rather than seed variance alone. The next doubling moved both edges. Width 1024 (one seed, 25.3M parameters, the sweep's recipe with four accumulation steps) solves 99.3\% at distance 7, 84.5\% at distance 8 (1,538 of 1,821) and 1.7\% at distance 9, so $W=9$ and $F=8$. On distance-8 pairs whose displacements occur in training it does better (90.1\%; exhaustive slice 89.3\%). At distance 11 it solves 67.2\% of pairs with familiar displacements but 5.5\% of unseen ones; distance 11 has only 2,644 displacements, so we read this as recall of familiar ones, not as progress. Doubling the width from 512 to 1024 multiplied parameters by four (6.34M to 25.3M) and compute per update by about as much; the number of updates was matched, the compute was not. As a descriptive summary we fit $p_D(w)=\sigma(a(\log_2 w-c_D))$, one slope and one centre per distance, to distances 5--7 over the models up to width 512. It puts the 50\% widths at 103, 182 and 376. Continuing that step puts distance 8 at about 84\% for width 1024 but also about 17\% for width 512, where both runs score 0. We computed this extrapolation on 28 November, six days before the width-1024 run finished; the fitting script and our notes from that day record it, but they are our own files, not an external registration; it was not one of the outcomes we had set down for that run, and agreement at one width does not validate it. The fit is fragile: choosing one run at each lower width (32 combinations) gives anything from 23\% to almost 100\% for distance 8 at width 1024, and weighting every cell equally instead gives about 47\%. Including all widths and distance 8 gives 50\% widths of 104, 182, 374 and 864, ratios of 1.75, 2.05 and 2.31. We read this as a description of these runs, not as a law, a minimum width or evidence for any particular width at which distance 9 would be solved. Seeds can matter at the wall: at widths 64 and 192 one seed scored a distance at 0\% that the other scored at 6 and 15\%, and the width-1024 result rests on one seed.
+
+\paragraph{A note on predictions.} Before the width-512 run finished, our research log listed three outcomes for its wall: 9 if each doubling moves the wall by one, 12 if the dependence is linear in width, and 8 if the cube's structure caps it. The measured 8 matches the third. For the second width-512 seed we again recorded three outcomes before the run (wall 8, wall 9, or distance 8 at 50\% or more); it gave 8. For width 1024 we recorded three outcomes before its result (distance 8 below 5\%, 5--50\%, or 50\% or more) and named the first, a cap at 8, as the most likely; it gave the third. A gate reading during training (11.5\% at distance 8 on the fixed 512-pair gate set) was visible before the end and changed neither the training nor the stopping rule. Since the entries were private and covered the plausible outcomes, we treat this as a consistency check, not a pre-registration.
+
+\paragraph{Seeds.} Every width from 64 to 512 has two seeds; width 1024 has one. Below width 256 the wall itself can differ by one distance between seeds: at width 64 it is 5 and 4 (distance 4: 6.3\% and 0\%, over only 166 held-out displacements), and at width 192 it is 7 and 8 (distance 6: 35.2\% and 92.2\%; distance 7: 0\% and 14.7\%). Scores just below the wall differ by 9--70 points between runs (width 512: 93.3\% and 23.2\% at distance 7), while distance 8 is below 1\% in every run up to width 512. At each width with two runs, the two walls differ by at most one distance, and run-to-run variation decides much of what happens just below the wall.
+
+\section{Testing explanations of the wall}
+\label{sec:explanations}
+
+The wall at 8 invites several explanations, which we tested in turn, mostly at width 256, the smallest width whose wall is 8 in both seeds. Width itself moves the wall (Section~\ref{sec:wall}); the tests below ask what holds it at 8 at a given width. Table~\ref{tab:ledger} summarises them; this section gives the training-side tests at width 256 (Table~\ref{tab:edge}), and Sections~\ref{sec:controls}--\ref{sec:where} give the rest.
+
+\begin{table}[t]
+\centering
+\caption{Explanations of the wall, the test of each, and what it showed. ``Edge'' means accuracy just below the wall changed; ``wall'' means $W$ changed. A verdict refers to the variant tested, not to every version of the explanation.}
+\label{tab:ledger}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}p{2.4cm}}
+\toprule
+Explanation & Test & Result & Verdict\\
+\midrule
+One arbitrary label path penalises correct answers & Any-path loss (\S\ref{sec:explanations}) & D6 +9--19, D7 +13--16 points; D8 0\% even with a single shortest path & Explains the edge, not the wall\\
+Too few passes & 5 vs 8 passes; 12 passes (\S\ref{sec:explanations}) & 5$\to$8 moved $W$ from 7 to 8; 8$\to$12 left $W$ at 8 (D7 55.9\%, D8 0\%) & Moved it once; not beyond 8\\
+Per-pass targets force a fixed schedule & Supervise last pass only (\S\ref{sec:explanations}) & $W$ moves from 8 to 7; distance read worse & Helps; removing it lowers the wall\\
+Too little distance-8 training & 30,000 steps aimed at D8 (\S\ref{sec:explanations}) & 0.5\% unseen after 30,000 steps; similar training at D7 gave 43\% & Strongly slowed, not impossible\\
+Easy-first curriculum holds it at 8 & No curriculum (\S\ref{sec:explanations}) & $W$ falls from 8 to 7 (D6 9.0\%, D7 0\%); training had converged & Helps; removing it lowers the wall\\
+Too little capacity & Widths 64--1024 (\S\ref{sec:wall}) & $W$ 4--5$\to$8, 8 at 512 (two seeds), 9 at 1024 (one seed; D8 84.5\%) & Moves the wall (one run at 1024; width confounded with gate timing and compute)\\
+A property of puzzles of this size & Adjacent swaps, pancake (\S\ref{sec:controls}) & No wall; gradual decline & Different shape under a shorter recipe; not a matched comparison\\
+The auxiliary distance loss creates the wall & No distance loss (\S\ref{sec:explanations}) & $W$ stays 8 (D7 58.3\%, D8 0\%) & Removing it leaves the wall\\
+The distance cannot be read & Linear probes, with and without the distance loss and curriculum (\S\ref{sec:mech}) & Fits only models trained with both; width-512 seed 0 and no-curriculum read D8 at 92 and 98\% (width-512 seed 1: 46\%); no distance loss solves D7 at 58\% reading it at 49\% & No\\
+Targets farther from $A$ are harder to learn & Answer positions; label test (\S\ref{sec:where}) & Ordinary models' answers almost always sit $\lfloor D/2\rfloor$ moves from $A$; with $\lceil D/2\rceil$ labels D7 falls from 46.4\% to 5.3\% and from 22.7\% to 9.8\%, and those answers lie four moves from $A$ & Supported at width 256 for the tested label change (two seeds); does not mark the width-1024 boundary\\
+The D8 answer is too far from $A$ & D8--11 answers trained three moves from $A$ (\S\ref{sec:where}) & D8 0.5\% (ordinary models 0\%); D7 54.5\% & Not sufficient at width 256 (one seed)\\
+The output starts as a copy of $A$ & Blank output start (\S\ref{sec:where}) & $W$ stays 8 (D7 7.9\%, D8 0\%); answers still $\lfloor D/2\rfloor$ moves from $A$ & Removing the copy leaves the wall; the copy helps D7 (one seed)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Valid midpoints (\%) on unseen displacements, width-256 models unless marked. $W$: first distance below 5\%. $^\ddagger$D8+ scored as exact three-move waypoints, not midpoints.}
+\label{tab:edge}
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Run & Change & D5 & D6 & D7 & D8+ & $W$\\
+\midrule
+Direct & 6-layer encoder, 4.75M, one pass & 53.1 & 2.7 & 0 & 0 & 6\\
+5 passes & short patience, 30k steps & 90.5 & 51.0 & 0 & 0 & 7\\
+5 passes & patience 8,000 & 91.8 & 61.6 & 0.4 & 0 & 7\\
+8 passes & patience 8,000 & 97.3 / 94.3 & 90.1 / 71.1 & 33.5 / 7.2 & 0 & 8 / 8\\
+8 passes, seed 0 & last pass supervised only & 94.9 & 68.0 & 2.3 & 0 & 7\\
+8 passes, seed 0 & +30,000 steps mostly on D8 & 96.5 & 81.7 & 14.1 & 0.5 & 8\\
+8 passes & any-path loss & 99.1 / 98.9 & 98.8 / 89.9 & 46.4 / 22.7 & 0 & 8 / 8\\
+12 passes, seed 0 & any-path loss & 99.4 & 99.7 & 55.9 & 0 & 8\\
+8 passes, seed 0 & any-path, no curriculum & 77.6 & 9.0 & 0 & 0 & 7\\
+8 passes, seed 0 & any-path, no distance loss & 99.8 & 99.7 & 58.3 & 0 & 8\\
+8 passes & any-path, odd labels $\lceil D/2\rceil$ from $A$ & 98.6 / 99.2 & 81.7 / 96.6 & 5.3 / 9.8 & 0 & 8 / 8\\
+8 passes, seed 0 & any-path, output starts blank & 99.1 & 96.8 & 7.9 & 0 & 8\\
+8 passes, seed 0 & any-path, D8+ answer 3 from $A^\ddagger$ & 99.4 & 99.0 & 54.5 & 0.5 & 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Labels explain the edge.} The first models were trained toward one arbitrary (``canonical'') shortest path, which penalises correct alternative midpoints. Pairs with several shortest paths were indeed much harder (seed 0: D6 99.6\% with a single shortest path vs 76\% with several; D7 56\% vs 11\%). The any-path loss closes most of this gap and adds 9--19 points at D6 and 13--16 at D7 within each seed. It does not reach distance 8, even on pairs with a single shortest path. At distance 7 the exhaustive slice gives 56.7\% and 31.2\% for the any-path models (canonical labels: 42.4\% and 11.0\%).
+
+\paragraph{Passes moved the wall once.} Five passes reach distance 6 but almost never 7 ($W=7$); eight reach 7 ($W=8$). The 5-pass model reads distance 7 at 80\% already at pass 4, so its failure at 7 is not simply a late readout. Twelve passes did not move it again. The 12-pass model (seed 0, same width, loss and curriculum) solves 99.7\% at D6 and 55.9\% at D7, above both 8-pass seeds (46.4\% and 22.7\%); its 9.5-point gain over seed 0 is smaller than the 23.7-point gap between the two 8-pass seeds, so one run cannot separate a pass effect from run-to-run variation. At distance 8 it solves 0 of 1,821 never-seen pairs (0 of 870,072 on the exhaustive slice), so $W$ stays at 8, while $F$ moves from 6 to 7. The extra passes are not used to read further: a probe after each pass reads distance 7 at 90\% by pass 6 and 95\% from pass 7, and distance 8 at 45--64\% from pass 5 to pass 12 with no upward trend, the same level as the 8-pass models (47--55\%). Its answers also sit where the 8-pass answers do: its legal answers at D6 and D7 are three moves from $A$ (all 798 at D6; 454 of 455 at D7, the other ten moves away). So pass count explains the wall at 7 for the 5-pass model but not the wall at 8. Twelve passes cost 1.5 times the compute of eight; we did not test more passes or a schedule that adds passes during training.
+
+\paragraph{Step supervision helps.} Without per-pass targets the same seed drops from 90.1\% to 68.0\% at distance 6 and from 33.5\% to 2.3\% at distance 7, so $W$ moves from 8 to 7, and distance is read much worse inside the model (Section~\ref{sec:mech}). Per-pass targets thus help the models reach the wall; they do not create it.
+
+\paragraph{Targeted training: slowed, not impossible.} To ask whether distance 8 was simply under-trained, we continued the 8-pass seed-0 model for 30,000 steps on distance 8, with 25\% of each batch replaying distances 0--7 (learning rate $3\times10^{-4}$). Unseen distance-8 accuracy stayed at 0.0\% for the first 12,000 steps, reached 0.1\% at 16,000, 0.2\% at 20,000 and 0.4--0.6\% over the last 9,000 steps, ending at 0.5\% unseen, 1.2\% on seen move patterns and 0.85\% of the exhaustive slice (7,437 of 870,072 pairs). Distance 7 fell from 33.5\% to 14.1\%. A similar procedure at distance 7 (20,000 steps, 25\% replay), applied to the 5-pass model whose wall was at 7, behaved very differently: unseen distance-7 accuracy was 0.4\% after 2,000 steps, 3.9\% after 4,000, 17\% after 8,000 and 42.6\% at the end, still rising. So a wall at the 5\% line can be a property of the training recipe, and distance 8 is not unreachable in principle: the targeted model does produce valid distance-8 midpoints. But after 20,000 steps it had reached 0.2\% where distance 7 had reached 43\%, and its rate had flattened by the end of the run. We therefore say that the models do not learn distance 8 within these budgets, not that they cannot. We did not run a longer distance-8 schedule at constant learning rate.
+
+A short memorisation test points the same way. A looped model from our early experiments, trained for only 4,000 steps per condition (fit still rising at the end), fits distance-7 displacements perfectly when there are 1,000 of them (held-out 0.1\%), 88\% at 10,000, and only 16\% at 100,000 (held-out 8.0\%), so within that budget even fitting a fixed set of distance-7 move patterns is slow. We did not test whether the models can fit identical training pairs at distance 8.
+
+\paragraph{Removing the curriculum lowers the wall.} In every run the gated curriculum opened distance 8 mid-run, at a partly decayed learning rate, so the wall might reflect training order. Training on all distances from step 0 (same model, any-path loss and 60,000 steps, seed 0) makes things worse, not better: unseen accuracy is 97.8\% at D4, 77.6\% at D5, 9.0\% at D6 and 0 from D7 on (exhaustive slice: 11.0\% at D6, 0 of 227,536 at D7), so $W$ falls from 8 to 7 and $F$ from 6 to 5. The run had converged: validation accuracy changed by less than 0.2 points over its last 10,000 steps. Its edge failures are near misses rather than complete: projecting outputs to the nearest legal position raises D5 from 77.6\% to 98.6\% and D6 from 9.0\% to 46.1\%, while in the curriculum-trained 12-pass and no-distance-loss models projection moves the edge by under 2 points; at D7 projection still gives 0. The easy-first curriculum therefore pushes the wall outward rather than holding it at 8. Without it, about 47\% of training pairs would fall at distances 8--10 throughout training (re-measured from the released sampler, not counted from the run; Section~\ref{sec:models}), which may explain the lower wall; we did not test other orderings.
+
+\section{Controls: the same task on other puzzles}
+\label{sec:controls}
+
+If the wall came from the size of the problem alone, other puzzles of the same size might show it too. The controls below were trained with a shorter recipe (30,000 updates, linear curriculum), so they describe a different accuracy shape rather than isolate the effect of the cube's distance function. We repeat the task on two puzzles of almost the same size: permutations of 10 elements (3,628,800 states against the cube's 3,674,160), with similar splits and exact checks (test sets of 300--930 pairs per distance, against about 1,800 for the cube).
+
+\paragraph{Adjacent swaps.} A move swaps two neighbouring elements, so the distance is the number of out-of-order pairs (up to 45). The direct model solves midpoints at every distance up to 45: there is no wall.
+
+\paragraph{Pancake flips.} A move reverses the first $k$ elements; the distance has no closed form and comes from breadth-first search (diameter 11). Accuracy declines over five distances rather than falling from 93\% to 0\% in one (Table~\ref{tab:pancake}, Figure~\ref{fig:pancake}). By the 5\% definition the pancake wall is at distance 10 (looped 4.95\%, direct 0.9\%), so the contrast is in the steepness of the fall, not in whether accuracy eventually reaches zero. The looped pancake model also reads distance well beyond where it produces midpoints (probe after the last pass: 99\% at D6, 96\% at D7, 90\% at D8, 80\% at D9, 70\% at D10). The pancake runs used 30,000 steps with a linear curriculum, not the cube's 60,000 gated steps, so the two differ in recipe as well as in puzzle; we did not rerun the pancake with the cube's recipe.
+
+\begin{table}[t]
+\centering
+\caption{Valid midpoints (\%) on unseen displacements.}
+\label{tab:pancake}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Distance & Pancake, direct (4.75M) & Pancake, looped (1.59M) & Cube, looped (1.6M, any-path)\\
+\midrule
+6 & 85 & 90 & 90--99\\
+7 & 57 & 74 & 23--46\\
+8 & 27 & 36 & 0\\
+9 & 10 & 17 & 0\\
+10 & 1 & 5 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figs/fig4_cube_vs_pancake.pdf}
+\caption{Cube against pancake: valid midpoints by distance. Pancake test sets are smaller; dips at distance 2 come from very few held-out displacements.}
+\label{fig:pancake}
+\end{figure}
+
+\paragraph{Is distance a sum of simple pieces?} We fit $\dist(e,G)$ by least squares from pairwise order indicators $[G(i)>G(j)]$, alone and with first-order features, on 80,000 displacements and score 20,000 held-out ones (Table~\ref{tab:ls}). Adjacent swaps are exactly decomposable, which explains why that puzzle is easy. The pancake is less decomposable than the cube yet declines gradually, so decomposability does not explain the difference between the cube and the pancake.
+
+\begin{table}[t]
+\centering
+\caption{Least-squares fit of distance on held-out displacements.}
+\label{tab:ls}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Puzzle & Pairwise $R^2$ & Pairwise exact & + first-order $R^2$ & + first-order exact\\
+\midrule
+Adjacent swaps & 1.000 & 100\% & 1.000 & 100\%\\
+Cube & 0.50 & 18\% & 0.54 & 22\%\\
+Pancake & 0.22 & 12\% & 0.53 & 15\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Inside the models: reading the distance}
+\label{sec:mech}
+
+A natural explanation of a wall in distance is that the model cannot work out the distance beyond it. We test this with linear probes.
+
+\paragraph{Read versus produce.} Table~\ref{tab:read} compares how well the last pass encodes $D$ with how often midpoints are produced; Figure~\ref{fig:read} plots every distance from 2 to 11 for one model per width (distance 1 is excluded because copying $A$ solves it).
+
+\begin{table}[t]
+\centering
+\caption{Probe accuracy after the last pass (``read'') and valid midpoints (``produce''), unseen displacements. Rows above the line use the auxiliary distance loss and the gated curriculum. $^\ast$Read on the interval sample (Appendix~\ref{app:samples}); on width-512 seed 0 that sample gives 100, 98 and 91\%.}
+\label{tab:read}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Read D6 & Read D7 & Read D8 & Prod. D6 & Prod. D7 & Prod. D8\\
+\midrule
+Width 256, step-supervised (6 models) & 99--100\% & 91--93\% & 47--55\% & 71--99\% & 7--46\% & 0\%\\
+Width 256, last pass supervised only & 93\% & 57\% & 34\% & 68\% & 2.3\% & 0\%\\
+Width 128, seed 0 / 1 & 89 / 37\% & 30 / 15\% & 23 / 13\% & 0.1 / 0\% & 0\% & 0\%\\
+Width 512, seed 0 & 100\% & 99\% & 92\% & 99.6\% & 93.3\% & 0\%\\
+Width 512, seed 1$^\ast$ & 98\% & 74\% & 46\% & 95.1\% & 23.2\% & 0\%\\
+Width 1024, seed 0$^\ast$ & 100\% & 100\% & 99\% & 99.3\% & 99.3\% & 84.5\%\\
+\midrule
+Width 256, no distance loss & 79\% & 49\% & 25\% & 99.7\% & 58.3\% & 0\%\\
+Width 256, no curriculum & 100\% & 100\% & 98\% & 9.0\% & 0\% & 0\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figs/fig3_read_vs_produce.pdf}
+\caption{Probe accuracy against valid midpoints for each distance 2--11 of one model per width from 64 to 512, all trained with the distance loss and the gated curriculum (width 256: the 5-pass short-patience model only). In these models no distance is produced above 7\% where it is read below 80\% (width-512 seed 1, not shown, is an exception: distance 7 read at 74\%, produced at 23\%); at width 512, distances 8--10 are read at 87--92\% and produced at 0\%.}
+\label{fig:read}
+\end{figure}
+
+Across the step-supervised models trained with the distance loss and the gated curriculum, a distance is produced at 50\% or more only where it is read at about 80\% or better (lowest cases: width 64, seed 1 reads D3 at 80\% and produces 66\%; width 128, seed 1 reads D5 at 82\% and produces 64\%), and, in the models of Figure~\ref{fig:read}, never above 7\% where it is read worse. That pattern does not hold in general: width-512 seed 1, not in the figure, reads distance 7 at 74\% and solves 23\% on the same 800-pair sample. Reading is not sufficient: width 128, seed 0 reads D6 at 89\% and produces 0.1\%. The pattern also holds pair by pair within a distance. With a logistic probe on the pooled last-pass state (800 unseen-displacement pairs per distance), pairs whose distance is read correctly are solved far more often than pairs whose distance is misread at the last partly solved distance: at distance 7, 49\% against 3\% (width 256, seed 0), 22\% against 0\% (seed 1) and 94\% against 0\% (width 512); at distance 6 for width 192, 39\% against 5\% (seed 0); at distance 3 for width 64, 89\% against 5\%. Correct reading is not sufficient on single pairs either: width 512 reads distance 8 correctly for 91\% of pairs and solves none. Misreading and failing may still share a cause, so this remains correlational. Extreme classes are cheap to read (width 512 reads D11 at 100\%), and distance 1 is produced without being read (width 192 reads it at 35\% and solves 81\%, since $C=A$ is valid), so we treat the pattern as descriptive.
+
+\paragraph{The explanation fails, and readability follows the auxiliary loss.} Among models trained with the distance loss and the curriculum, the wall sits where distance stops being readable up to width 256 (width 256 reads D8 at 47--55\%), but the width-512 seed-0 model reads distance 8 at 92\%, 9 at 87\% and 10 at 89\% and produces no distance-8 midpoints, as the looped pancake model does beyond its edge. Its seed 1 reads distance 8 at only 46\%, like width 256, and also produces none. Width 1024 reads distances 8, 9 and 10 at 99--100\% (interval sample) and produces 84.5, 1.7 and 0.05\%: reading again runs ahead of producing. Two width-256 runs break the pattern in both directions. Without the distance loss (seed 0, otherwise identical), the last pass reads D6 at 79\%, D7 at 49\% and D8 at 25\%, yet the model solves 99.7\% of D6 and 58.3\% of D7, the best width-256 edge of any 8-pass run; at D6 pairs whose distance is misread are solved 99.5\% of the time. Stronger probes on the last pass do not recover the distance: a linear probe on all 25 separator and output positions reads D6 at 73\% and D7 at 45\%, and a two-layer MLP on the pooled state 76\% and 47\%, while the same three probes read D7 at 90--93\% in the seed-0 model trained with the loss. Without the curriculum, the distance head is trained on every distance from the start, and the last pass reads D7 at 100\%, D8 at 98\% and D9 at 96\%, while the model solves 9.0\% of D6 and nothing beyond. So linear readability at the probed position is neither necessary nor sufficient for producing midpoints. In the models above the line in Table~\ref{tab:read}, it mostly tracks which distances the auxiliary head has been trained on, which the curriculum controls; the earlier read-then-produce pattern is a property of that training recipe, not evidence that reading limits the wall.
+
+\paragraph{The distance code is small.} In models trained with the distance loss, every distance a model reads at all is read to 90\% from about four principal components (eight at most), and the participation ratio of the class means is 1.9--2.7, at every width from 64 to 256. A low dimension is what an ordinal quantity embedded along a curve gives, so we do not draw conclusions about width from it.
+
+\paragraph{Interventions.} At widths 128, 192, 256 and 512 we swapped the four-dimensional distance subspace, after pass 3 or 4, for its value in a donor pair with the same $A$ and a different distance (300 pairs per condition; source distances 5--7, target distances 3, 4 and 8). Two controls make a change of the same size elsewhere: a random four-dimensional subspace with the change rescaled pair by pair to the norm of the distance-subspace change, and the four highest-variance directions orthogonal to the distance subspace. Averaged over conditions, the distance swap changes 72, 62, 39 and 24\% of answers at widths 128, 192, 256 and 512; the size-matched random swap changes 77, 61, 35 and 18\%, and the high-variance swap 92, 82, 64 and 26\%. An unscaled random swap, which moves the state far less because four random directions carry about 0.1\% of the variance against about 25\% for the distance subspace, changes 0--27\%. Changing the distance code is therefore no more disruptive than any change of the same size, the trap described by \citet{makelov2024}. The 12-pass model gives the same picture (interventions after pass 4 or 6: distance swap 29\%, size-matched random 34\%, high-variance 23\%). In no condition does the answer move to the halfway point of the injected distance (at most 0.7\% of outputs), and in earlier mean-shift runs the probe read the injected distance for nearly every pair while most outputs stayed correct (width 256, distance 5 shifted toward 7 after pass 4: probe reads 7 for every pair, 72\% of outputs remain exact midpoints; width 192: 96--98\%). The readable distance code, changed at one pass, does not steer the output, and we find no evidence that the answer is computed from it; later passes may recompute it.
+
+\section{Where the answers lie}
+\label{sec:where}
+
+Since reading the distance does not explain the wall, we looked at the answers themselves. On 800 unseen-displacement pairs per distance we record, for the output after every pass, whether it is a legal position, and for legal outputs $X$ the distances $a=\dist(A,X)$ and $b=\dist(X,B)$ (Table~\ref{tab:where}).
+
+\begin{table}[t]
+\centering
+\caption{Outputs at distances 6--11 (800 unseen-displacement pairs per cell, one seed per row). Legal / valid counts out of 800. Label depth: training labels place the midpoint $\lfloor D/2\rfloor$ moves from $A$ ($^\dagger$the label-test models: $\lceil D/2\rceil$, so 3, 4, 4 at D6--8).}
+\label{tab:where}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & D6 & D7 & D8 & D9 & D10 & D11\\
+\midrule
+Label depth $\lfloor D/2\rfloor$ & 3 & 3 & 4 & 4 & 5 & 5\\
+\midrule
+Width 512, seed 0 & 799 / 799 & 744 / 744 & 1 / 0 & 2 / 0 & 0 / 0 & 4 / 4\\
+Width 512, seed 1 & 760 / 760 & 184 / 180 & 2 / 0 & 4 / 0 & 2 / 0 & --\\
+Width 256, any-path, seed 0 & 789 / 789 & 372 / 362 & 0 / 0 & 2 / 0 & -- & --\\
+Width 192, seed 0 & 290 / 288 & 0 / 0 & 1 / 0 & 4 / 0 & -- & --\\
+Width 256, targeted at D8 & -- & 120 / 119 & 5 / 4 & 6 / 0 & -- & --\\
+Width 256, 12 passes & 798 / 798 & 455 / 451 & 0 / 0 & 0 / 0 & -- & --\\
+Width 256, no distance loss & 797 / 797 & 461 / 460 & 1 / 0 & -- & -- & --\\
+Width 256, no curriculum & 75 / 75 & 0 / 0 & 0 / 0 & -- & -- & --\\
+Width 256, $\lceil D/2\rceil$ labels, seed 0$^\dagger$ & 660 / 659 & 41 / 37 & 4 / 0 & -- & -- & --\\
+Width 256, $\lceil D/2\rceil$ labels, seed 1$^\dagger$ & 766 / 766 & 80 / 80 & 0 / 0 & -- & -- & --\\
+Width 256, blank output start & 782 / 781 & 72 / 71 & 0 / 0 & -- & -- & --\\
+Width 1024, seed 0 & 796 / 796 & 794 / 794 & 679 / 678 & 23 / 17 & 1 / 1 & 52 / 44\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Failures are not near misses.} At distances 8--10, 0--4 of 800 outputs are legal positions for models up to width 512 not trained on distance 8; the output is a broken sticker pattern, not a wrong position.
+
+\paragraph{Answers appear in one jump.} At width 512 a legal answer for distance 6 first appears at pass 3 (49\% of pairs; 99.9\% at pass 8) and for distance 7 at pass 4 (37\%; 93\% at pass 8), with almost no legal outputs before (seed 1: 18\% at pass 3 and 68\% at pass 4 for distance 6). At width 1024, valid distance-8 answers first appear at pass 4 (26\% of pairs; 70\% at pass 5 and 85\% at pass 8). Although intermediate passes are trained toward intermediate path states, the output head shows no legal intermediate state before the answer; this does not rule out partial computation in the hidden states.
+
+\paragraph{Answers usually sit at the label depth.} Every legal output of the width-512 seed-0 model at distances 6--9 is exactly three moves from $A$; in seed 1, all 760 legal outputs at distance 6 and all 180 valid ones at distance 7 are, and its other legal outputs at distances 7--10 lie two, three, nine or ten moves from $A$. At width 256, 370 of 372 legal outputs at distance 7 are three moves from $A$ and the other two are ten moves away; on this sample no legal output of the width-512 seed-0 or width-256 seed-0 model lies four to nine moves from $A$ (width-512 seed 1 has four legal distance-7 outputs nine or ten moves away). The 12-pass width-256 model shows the same pattern (454 of 455 legal outputs at distance 7 three moves from $A$, one at ten), so four more passes did not let it build answers deeper. So do the runs without the distance loss (all 461 legal outputs at distance 7 three moves from $A$) and without the curriculum (all legal outputs two moves from $A$ at distance 5 and three at distance 6). The width-1024 model keeps the label depth one distance further: all 678 valid distance-8 answers lie four moves from both ends, and 14 of its 17 valid distance-9 answers four moves from $A$. The exceptions are those listed above: a few legal outputs two or nine to ten moves from $A$, the rare legal distance-8 and distance-9 outputs of the ordinary width-256 and width-512 models above, none of which lies at the label depth of four, and the other 3 valid distance-9 answers of the width-1024 model, five moves from $A$; the $\lceil D/2\rceil$-label and waypoint models move the depth by design.
+
+\paragraph{The depth matches the wall.} Labels place the midpoint three moves from $A$ at distances 6 and 7 and four moves at 8 and 9. At distance 7 a valid midpoint can lie three moves from $A$ and four from $B$ or the reverse; at distance 8 every valid midpoint is four moves from both ends. So, for the width-256 and width-512 runs, the wall at 8 is the first distance whose label must lie four moves from $A$, and also the first at which no valid midpoint lies within three moves of either end. The label test below separates these two readings.
+
+\paragraph{Caveats.} These observations are correlational; the test below intervenes on the label. Width 192, seed 0, fails at distance 7 although its answers there would be three moves from $A$ (seed 1 solves 14.7\%), so at smaller widths another limit acts first, which we have not identified. The limit is not absolute: the model trained on distance 8 produces four valid distance-8 answers, which lie four moves from $A$, and the width-512 model solves 4 of 800 distance-11 pairs with answers five or six moves from $A$. At width 1024 four moves from $A$ is no barrier: distance 8 is solved for 84.5\% of pairs, while distance 9, whose training labels also lie four moves from $A$ (as do 14 of its 17 correct answers), is solved for 1.7\%.
+
+\paragraph{The label test.} Placing odd-distance labels $\lceil D/2\rceil$ moves from $A$ puts the distance-7 answer four moves from $A$ and three from $B$. If the limit is depth from $A$, distance 7 should collapse; if what matters is depth from either end, or the distance itself, it should not. We trained this model at width 256 with the any-path loss and seed 0, otherwise identical to the 8-pass any-path run. Distance 7 falls from 46.4\% to 5.3\% (exhaustive slice: 56.7\% to 8.3\%), below both seeds of the floor-label model (46.4\% and 22.7\%), and distance 8 stays at 0. The model follows the new labels: its distance-5 answers sit three moves from $A$ and two from $B$ (all 785 legal outputs), and its few valid distance-7 answers sit four moves from $A$ and three from $B$ (37 of 800 pairs). Its legal but wrong outputs at distances 7 and 8 mostly sit three moves from $B$ and six to ten from $A$ (7 of 8). A second seed gives the same direction with a smaller drop: distance 7 falls from 22.7\% (floor labels, seed 1) to 9.8\% (exhaustive slice: 31.2\% to 15.9\%), and distance 8 stays at 0 (3 of 870,072 on the exhaustive slice). It also follows the labels: all 80 legal distance-7 outputs sit four moves from $A$ and three from $B$, so answers four moves from $A$ are learnable at distance 7, at a much lower rate. In seed 0, distance 6, whose label did not change, also fell (98.8\% to 81.7\%), which suggested general interference from the harder distance-7 targets; in seed 1 it did not (96.6\%, against 89.9\% with floor labels). Because the curriculum is gated, labels could change when distances enter training. They barely did: in seed 1 both label versions opened distances 6--11 at exactly the same steps (distance 5 1,000 steps later with ceiling labels), and in seed 0 the ceiling labels opened distances 6--11 1,500 steps later than the floor labels. Ceiling labels also change how many valid targets a pair has, which we did not control, and the test was run only at width 256.
+
+\begin{table}[t]
+\centering
+\caption{Valid midpoints (\%) on unseen displacements by the depth of the trained answer from each end, width-256 any-path models. Rows 2 and 3 share the distance (7) and its shortest-path structure; only the training labels differ.}
+\label{tab:graded}
+\small
+\begin{tabular}{llrr}
+\toprule
+Moves from $A$, from $B$ & Distance and labels & Seed 0 & Seed 1\\
+\midrule
+3, 3 & D6 & 98.8 & 89.9\\
+3, 4 & D7, $\lfloor D/2\rfloor$ labels & 46.4 & 22.7\\
+4, 3 & D7, $\lceil D/2\rceil$ labels & 5.3 & 9.8\\
+4, 4 & D8 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:graded} gives the resulting picture. In both seeds one more move from $A$ costs more than one more move from $B$, and answers four moves from both ends are rare at this width (0 valid at distance 8 in these runs, against 84.5\% at width 1024; the model given extra distance-8 training has 4 valid answers of 800, all at $(4,4)$); the distance itself does not decide the outcome. The size of the effect differs between seeds (a factor of about 9 in seed 0 and 2.3 in seed 1), so we report both pairs rather than a single drop.
+
+\paragraph{A possible reason.} There are 321 positions exactly three moves from a given position and 1,847 exactly four moves away. Selecting among about six times more candidates, each of which must also satisfy a distance condition with respect to the other end, may exceed what a two-layer block of width 512 or less, applied eight times, learns to do within this budget. The account does not carry over to width 1024, whose distance-9 training labels lie at the same depth from $A$ as its distance-8 labels but which solves 1.7\% of distance-9 pairs. The label test fits this account, but we have no derivation of it.
+
+\paragraph{Removing the copy of $A$ did not remove the wall.} Two design choices anchor the computation at $A$: the output slots start as a copy of $A$, and step supervision trains each pass toward a state on a shortest path from $A$. To test the first, we trained the width-256 any-path model (seed 0) with the output slots starting as an unused token instead of a copy of $A$, everything else unchanged. The wall stays at 8: 0 of 1,821 unseen distance-8 pairs (0 of 870,072 on the exhaustive slice), with no legal output at distance 8 among 800 pairs. The answers still sit $\lfloor D/2\rfloor$ moves from $A$: 781 of 782 legal outputs at distance 6 lie three moves from both ends, and 71 of 72 at distance 7 three from $A$ and four from $B$. The pass-by-pass pattern is unchanged, with no legal output for two passes and then the answer in a jump. The copy does help near the wall: distance 7 falls to 7.9\% (exhaustive slice 11.7\%), below both copy-start seeds (46.4\% and 22.7\%), while distance 6 stays at 96.8\%. So in this run the depth pattern did not depend on the output starting at $A$. The model still receives $A$ as input and is supervised along paths from $A$, so this control removes the explicit copy, not every source of asymmetry; whether the limit comes from the labels or from step supervision, which both run from $A$, we have not separated.
+
+\paragraph{Moving the distance-8 answer closer to $A$ did not help at width 256.} If depth from $A$ alone held the wall at 8, an answer three moves from $A$ and five from $B$ should be easier to learn than a midpoint four moves from each. We trained the width-256 any-path model (seed 0) with distances 1--7 unchanged and, at distances 8--11, the final and later-pass targets three moves from $A$ on a shortest path (pass $t$ trained toward $\min(t,3)$ moves); an output counts only if it is legal, three moves from $A$ and $D-3$ from $B$, and we call it a waypoint, not a midpoint. Before training we checked that this target is not rarer than the midpoint (a distance-8 pair has a median of one valid midpoint and one valid waypoint) and scored the four ordinary width-256 and width-512 models by the same rule on a fixed sample: 0 of 800 at every distance from 8 to 11. The waypoint model learns distances 1--6 (99.0--100\%) and reaches 54.5\% at distance 7, whose task is unchanged. At distance 8 it gets 0.5\% (10 of 1,821; exhaustive slice 1.0\%), and 0.05\% (1 pair each) at distances 9 and 10; distance 8 entered training at step 23,000, against 24,000 for the ordinary seed-0 run. It scores 6.9\% at distance 11, but a distance-11 pair has a median of 38 valid waypoints and few distinct displacements, so we do not read that as progress. This exploratory test changes the final and the later pass targets together, in one seed, with the curriculum free to unlock at different times. Moving the target closer did not restore useful distance-8 accuracy in this run. That challenges the simple claim that depth three from $A$ would be enough, but it does not isolate the role of the remaining distance to $B$, the number of valid targets, optimisation or the changed objective, and it does not show that depth from $A$ plays no role.
+
+\section{Discussion}
+
+\paragraph{What the boundary is.} A looped Transformer of this kind produces exactly valid midpoints on held-out examples, without search, up to a sharp boundary, and width moves the boundary: the wall is 4--8 below width 256, 8 in all four ordinary runs at widths 256 and 512, and 9 in the one width-1024 run. Below it, accuracy can still vary widely between runs (22.7--93.3\% at distance 7 across the four width-256 and width-512 any-path runs). Where a curriculum-trained model fails, it fails completely. The failure does not track how far the model can linearly read the distance once the auxiliary loss is accounted for. In the ordinary floor-label models the answers almost all sit $\lfloor D/2\rfloor$ moves from $A$, including in the runs without the curriculum or the distance loss and with a blank output start; at width 256, training the distance-7 answer one move deeper cuts distance 7 by a factor of 2--9 (two seeds), while moving the distance-8 answer one move closer to $A$ did not help (one seed). The evidence points to a cost that rises steeply with distance and that, in our runs, a wider model overcame at distance 8. Because the width-1024 run also opened distance 8 earlier, at a higher learning rate, and used about four times the compute per update, we cannot separate width from these factors. At widths 256--512 the depth of the answer from $A$ contributes to the cost; at width 1024 it does not mark the frontier, since its distance-9 labels lie at the same depth from $A$ as the distance-8 labels it learned. The cube's own structure also changes with distance: 27\% of distance-7 and 42\% of distance-8 displacements have more than one shortest path, and the share of positions with more than one neighbour one move closer to the start rises from 26\% at distance 8 to 59\% at 9 and 99\% at 10. Distance 9, where the width-1024 model stops, is thus the first distance at which most positions have several ways back; whether this contributes to the boundary we have not tested.
+
+\paragraph{How our explanation changed.} We began with the hypothesis that the wall is where the model can no longer read the distance; it fitted every model up to width 256 and made the width-512 run the decisive test. That run (seed 0) read distance 8 well and still failed, which moved the explanation from reading to construction and led to the analysis of where answers lie. The runs without the distance loss and without the curriculum then showed that the readability pattern itself came from the training recipe, so we no longer treat linear readability as part of the explanation. The label test, designed before its result was known, then supported the depth-from-$A$ account; its second seed confirmed the direction but not the size we had written down beforehand (distance 7 near 0--5\%; it reached 9.8\%), and removing the copy of $A$ from the output's start did not remove the wall. The targeted-training runs changed our wording from ``cannot'' to ``does not learn within these budgets'', and the independent check of our numbers reversed one earlier conclusion (step supervision does move the wall by one). Finally, we expected the width-1024 run to confirm a cap at 8 and it moved the wall to 9, so we now describe a boundary that width moves and read the depth-from-$A$ results as properties of models at widths 256--512. We report the experiments by the question they answer rather than in the order they were run.
+
+\paragraph{Why this matters beyond the cube.} The setting turns ``how far can a model reason without search'' into a number with an exact answer key. The same protocol (an exact distance table, held-out displacements, per-distance accuracy, the position of answers, probes and interventions) applies to any finite group or puzzle small enough to enumerate. Because the frontier moves with model size, the same protocol can also measure what added capacity buys under a fixed recipe.
+
+\section{Limitations}
+\label{sec:limits}
+
+\begin{itemize}
+\item \textbf{Recipe.} Distance 8 remained extremely difficult for every model up to width 512, and width 1024 solved it; distance 9 remained extremely difficult for every model. The ordinary width-sweep runs, and the width-256 variants in Table~\ref{tab:runs} run from the packaged code, share one recipe: the gated curriculum with 8,000-step patience, timer-forced unlocks, cosine schedule and 60,000 updates. The exceptions are the early notebook runs (the 5-pass short-patience model: 30,000 updates, patience 3,000), the targeted runs (20,000 and 30,000 further updates from a trained model), the memorisation test (4,000 steps), the controls (30,000 updates, linear curriculum) and the run without the curriculum, which did worse. Targeted training broke the 5-pass model's wall at distance 7, so the wall at 8 at widths up to 512 may depend on budget or on orderings we did not try, as it depends on width; we did not run a longer distance-8 schedule.
+\item \textbf{Learning rate and gate timing across widths.} Every width in the ordinary sweep uses the same learning rate ($5\times10^{-4}$), schedule and 60,000-update budget, none tuned per width. At width 1024 the gate opened distance 8 by learning at step 10,500, at about 94\% of the peak learning rate, while in every narrower model the timer opened it at step 17,500 or later, at 82\% of the peak or less; part of the width effect may act through this timing.
+\item \textbf{Pass count.} Moving from 5 to 8 passes moved the wall; moving from 8 to 12 did not, in one seed. We did not test more than 12 passes, or a schedule that adds passes during training.
+\item \textbf{Seeds and width.} Widths 64--512 have two seeds each; width 1024 has one, and the claim that width moves the wall to 9 rests on it. Below width 256 the wall differs by one distance between seeds, and at width 512 distance-7 accuracy differs by 70 points between two runs that also differ in hardware history. Most tests of explanations use width 256 and one seed (the label test has two); none was repeated at width 512 or 1024, so we do not know which of their effects would change there. We did not train beyond width 1024, and the width trend (Section~\ref{sec:wall}) both predicted width 1024 and missed width 512.
+\item \textbf{Scale.} One main puzzle with 3.7M states and models up to 25.3M parameters. We make no claim about large language models.
+\item \textbf{No derivation of the wall.} Section~\ref{sec:where} gives a measured regularity, a label intervention (two seeds, with effects of different size) and a blank-start control (one seed), not a derivation. We do not know why four moves from $A$ is hard for models up to width 512, or what width 1024 changes, and we have not separated the labels from step supervision, which both run from $A$; a model supervised along paths from $B$ would.
+\item \textbf{Probes and the auxiliary head.} Probes are linear and read the position where an auxiliary head is trained to predict distance. The run without that head shows that this readability is largely demanded by the loss (Section~\ref{sec:mech}); our probe-based findings (Table~\ref{tab:read}, the distance subspace and the interventions) therefore describe models trained with it. Nonlinear or other-position codes may exist.
+\item \textbf{Interventions} are applied at one pass and only at the probed positions.
+\item \textbf{Controls differ in more than the distance function}: encoding, move set, curriculum, steps, test-set size, and (for adjacent swaps) the use of the direct model only.
+\item \textbf{Test-set reuse.} We looked at the unseen test sets after each run. Re-scoring seven models (widths 128 and 256) on a fresh sample reproduces every per-distance score within about 2 points, and distance 8 stays at 0\%. The waypoint and width-1024 runs were not in that check; the width-1024 distance-8 score is reproduced on three further samples (83.5\%, 84.8\% and 85.4\%).
+\end{itemize}
+
+\section{Conclusion}
+
+We asked whether a network can learn to move along shortest paths in a discrete state space without search, and where that breaks down. On the \cube{} cube, a looped Transformer can output exact geodesic midpoints in one forward pass, on move patterns held out of training, up to a sharp distance-dependent frontier. Under our recipe the frontier advances unevenly across the tested widths: both width-512 runs score zero on the held-out distance-8 test, and one width-1024 run solves 84.5\% of it, so the apparent plateau at 8 is not a fixed limit. At width 256, label ambiguity, per-pass supervision, extra passes (5 to 8, which moved the wall from 7 to 8, and 8 to 12) and targeted training change accuracy near the frontier without carrying the model past distance 8; training on all distances from the start lowers the wall to 7, and removing the auxiliary distance loss leaves it at 8. Models read distances they do not produce, so readability does not explain the frontier. In the ordinary models answers almost always sit $\lfloor D/2\rfloor$ moves from $A$, and at width 256 the depth of the trained answer matters: moving the distance-7 answer to four moves from $A$ cuts distance-7 accuracy from 46\% to 5\% and from 23\% to 10\% in two seeds, while moving the distance-8 answer to three moves from $A$ did not restore useful accuracy (one seed). At width 1024 depth from $A$ no longer marks the frontier. What sets the frontier, and how much of the width effect comes from width itself rather than from the earlier curriculum and greater compute that came with it, remain open; a second width-1024 seed and a width-512 run that replays the width-1024 schedule are the most direct next tests.
+
+\section*{Reproducibility, compute and use of AI assistance}
+
+\paragraph{Code and results.} Source code for data generation, models, training and analysis, archived numerical results, and reported trained checkpoints are organized by run, code version and seed, with checkpoint hashes.
+\ifdefined\PREPRINT
+The code, results and analyses are at \url{https://github.com/patel-uday/midcube2x2}. The 36 trained checkpoints are archived on Zenodo, \url{https://doi.org/10.5281/zenodo.25025578} (all versions; the current version, 1.1.0, is DOI 10.5281/zenodo.25026270), and are also attached to the repository's v0.2.2 release; both list a checksum for every file.
+\else
+Links will be added after review.
+\fi
+A re-evaluation of the saved checkpoints on a different GPU (fp16, smaller inference batch), made by the audit described under AI assistance, gave 1,537 of 1,821 at distance 8 for width 1024, against the archived 1,538; both width-512 checkpoints again gave 0, and the waypoint checkpoint again gave 10 waypoints and 0 midpoints. We report the archived evaluation; the one-pair difference is plausibly due to fp16 arithmetic with a different batch size, which we did not isolate.
+
+\paragraph{Compute.} Most runs used single NVIDIA T4 GPUs on Google Colab (the no-distance-loss run on Kaggle), 1.5--47 GPU hours per run. The width-1024 run used Colab T4s over about eight sessions with one restart (about 125--130 hours), and the waypoint test used Kaggle T4s (20 hours, resumed once). The blank-start control ran on one NVIDIA L4 on Modal (12.5 hours), and the second width-512 seed ran on Kaggle T4s and a Modal L4 in turn (32 hours: 15 on T4, 17 on L4), resuming from checkpoints. Code, settings and fp16 mixed precision were the same on every GPU; we did not repeat these runs on T4s only. Interrupted runs resumed from their last checkpoint, restoring weights, optimizer state, step count and curriculum state; the data stream was re-seeded and the fp16 loss scaler restarted, so a resumed run is not an exact replay. In total roughly 540 GPU hours (estimated from compute-credit use and session logs). Probes, interventions and figures ran on CPU.
+
+\paragraph{Use of AI assistance.} Claude (Anthropic) was used to write and test code, run analyses, search and verify the literature, and draft text. The author designed and ran the experiments, checked the results and is responsible for every claim. Three AI-assisted checks were run, each reported to the author, who decided every change. (i) A separate Claude instance, given only a draft and the raw results files, re-derived the paper's numbers; it reversed one earlier conclusion (step supervision does move the wall). (ii) Within the main working session, Claude reread the manuscript as a sceptical reviewer, which led to narrower wording. (iii) A separate AI-assisted audit, run in a different session on the author's computer, inspected the code, rebuilt the distance table, re-evaluated four checkpoints on a different GPU and measured the sampler; it found the sampler mixture and the held-out-position description corrected here, and each of its findings was checked against the code and raw results before the text was changed. None of these checks is an independent human review.
+
+\section*{Broader impact statement}
+This is a study of what small Transformers compute on a puzzle with an exact answer key. It uses no personal data and creates no system that could be deployed. We see no direct negative societal impact.
+
+\ifdefined\PREPRINT
+\section*{Acknowledgements}
+This work was done independently and received no external funding; compute was paid for by the author.
+\fi
+
+\bibliography{refs}
+\bibliographystyle{tmlr}
+
+\appendix
+\section{Training settings}
+\label{app:settings}
+
+\begin{table}[H]
+\centering
+\caption{Settings shared by the looped cube runs made with the packaged code (code v2--v11 in Table~\ref{tab:runs}). The early notebook runs, the targeted runs and the controls differ (Section~\ref{sec:limits}).}
+\small
+\begin{tabular}{l>{\raggedright\arraybackslash}p{11.5cm}}
+\toprule
+Setting & Value\\
+\midrule
+Optimiser & AdamW, learning rate $5\times10^{-4}$, weight decay 0.01, betas (0.9, 0.98)\\
+Schedule & 1,000 warm-up steps, then cosine decay; 60,000 steps\\
+Batch & 1,024 pairs (width 512: 2 accumulation steps of 512; width 1024: 4 of 256); nominally half uniform over allowed distances and half natural; in our re-measurement of the sampler with all distances unlocked, about two thirds uniform (Section~\ref{sec:models})\\
+Curriculum & gated: start with distances $\le2$; unlock next at 95\% valid on 512 pairs, or after 8,000 steps\\
+Losses & per-sticker cross-entropy at every pass (any-path: $-\log\sum_k p(y_k)$, $K=4$); distance head weight 0.1\\
+Architecture & 2 encoder layers looped $T$ times; feed-forward $4\times$ width; learned pass embedding\\
+Checkpoint & best in-distribution validation score\\
+Precision & fp16 mixed precision (autocast with gradient scaling)\\
+Hardware & one NVIDIA T4 per run (Google Colab; one run on Kaggle); blank-start control: one NVIDIA L4 (Modal); width-512 seed 1: Kaggle T4 and Modal L4 in turn; width 1024: Colab T4s; waypoint test: Kaggle T4s\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Runs}
+\label{app:runs}
+
+\begin{table}[H]
+\centering
+\caption{Every training run in the paper. ``Settings name'' is the preset in the released code; ``code'' is the code version that ran it.}
+\label{tab:runs}
+\small
+\begin{tabular}{llllll}
+\toprule
+Run & Settings name & Width & Passes & Seeds & Code\\
+\midrule
+Direct baseline & notebook run 1 & 256 & 1 (6 layers) & 0 & notebook\\
+5 passes, short patience & notebook run 2 & 256 & 5 & 0 & notebook\\
+5 passes & frontier5 & 256 & 5 & 0 & v2\\
+8 passes, canonical labels & frontier8 & 256 & 8 & 0, 1 & v2\\
+Targeted at distance 7 & long\_d7 (from run 2) & 256 & 5 & 0 & notebook\\
+Targeted at distance 8 & long\_d8 (from frontier8 seed 0) & 256 & 8 & 0 & v2\\
+Last pass supervised only & frontier8\_nosteps & 256 & 8 & 0 & v4\\
+Any-path, width 256 & frontier8\_anypath & 256 & 8 & 0, 1 & v4\\
+Any-path, width 128 & frontier8\_small\_anypath & 128 & 8 & 0, 1 & v4\\
+Any-path, width 64 & frontier8\_tiny\_anypath & 64 & 8 & 0, 1 & v6\\
+Any-path, width 192 & frontier8\_mid\_anypath & 192 & 8 & 0, 1 & v6\\
+Any-path, width 512 & frontier8\_wide\_anypath & 512 & 8 & 0, 1 & v5, v8\\
+Any-path, 12 passes & frontier12\_anypath & 256 & 12 & 0 & v7\\
+No curriculum & frontier8\_anypath\_nocurr & 256 & 8 & 0 & v8\\
+No distance loss & frontier8\_anypath\_nodist & 256 & 8 & 0 & v8\\
+Label test, $\lceil D/2\rceil$ labels & frontier8\_anypath\_ceil & 256 & 8 & 0, 1 & v8\\
+Blank output start & frontier8\_anypath\_blank & 256 & 8 & 0 & v9\\
+Any-path, width 1024 & frontier8\_xwide\_anypath & 1024 & 8 & 0 & v10\\
+Waypoint test & frontier8\_anypath\_waypoint3 & 256 & 8 & 0 & v11\\
+Pancake, direct & control\_pancake & 256 & 1 (6 layers) & 0 & v5\\
+Pancake, looped & control\_pancake\_looped & 256 & 8 & 0 & v6\\
+Adjacent swaps & control\_sn & 256 & 1 (6 layers) & 0 & notebook\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section{Evaluation samples}
+\label{app:samples}
+
+Numbers in the paper come from seven samples (Table~\ref{tab:samples}), always scored on the run's best validation checkpoint (Appendix~\ref{app:runs}); the waypoint and width-1024 runs were also scored at their final checkpoint, which agrees within 0.2 points. Because the samples differ, one model's score at a distance can differ by a few points between them; for example, the blank-start model solves 7.9\%, 8.9\% and 5.2\% of distance-7 pairs on the test set, the answer-depth sample and the interval sample.
+
+\begin{table}[H]
+\centering
+\caption{Evaluation samples and where each is used.}
+\label{tab:samples}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{4.6cm}}
+\toprule
+Sample & Pairs & Drawn with & Used for\\
+\midrule
+Test sets & 20,000 per split; the uniform part has about 1,800 per distance & seed 12345, the same for every run & Tables~\ref{tab:width}, \ref{tab:edge} and \ref{tab:graded}; $W$, $F$; Figures~\ref{fig:acc} and~\ref{fig:wall}\\
+Exhaustive slice & all 3,674,160 pairs with $A$ solved & complete & every ``exhaustive slice'' number\\
+Answer-depth sample & 800 unseen-displacement pairs per distance & seed 777 & Table~\ref{tab:where}; answer depths and pass-by-pass legality\\
+Interval sample & 800 unseen-displacement pairs per distance & seed 2026 & Wilson intervals; per-pair probe-versus-answer numbers\\
+Probe sets & training-split pairs to fit, unseen displacements to score & per probe run & Table~\ref{tab:read}; per-pass probe numbers\\
+Fresh re-score & new unseen-displacement sample for seven models & seed 20261121 & the test-set-reuse check (Section~\ref{sec:limits})\\
+Waypoint sample & 800 unseen-displacement pairs per distance, distances 6--11 & seed 4242 & waypoint scores of ordinary models; best and final checkpoints of the waypoint and width-1024 runs\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

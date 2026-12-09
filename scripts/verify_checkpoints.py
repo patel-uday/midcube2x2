@@ -13,8 +13,9 @@ if __name__ == '__main__':
     checked = 0
     for rec in records:
         path = args.directory / rec['asset_name']
-        if not path.exists() and rec.get('original_asset_name'):
-            path = args.directory / rec['original_asset_name']
+        if not path.exists() and rec.get('source_path', '').startswith('drive_'):
+            historical_name = rec['source_path'].replace('/', '__').replace('=', '.')
+            path = args.directory / historical_name
         if not path.exists():
             continue
         checksum = hashlib.sha256()

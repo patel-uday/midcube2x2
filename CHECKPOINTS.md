@@ -8,13 +8,15 @@ Checkpoint binaries are published as assets of the [v0.2.2 checkpoint snapshot](
 
 All 36 original `.pt` assets are published, not draft-only. The current manifest uses v0.2.2 filenames. The historical v0.1.0 release is retained unchanged, so previously shared download URLs still work. The original result/checkpoint artifacts are now [CC BY 4.0](LICENSE-RESULTS-CHECKPOINTS.md), as approved by the author, while the software is MIT-licensed. No model bytes or hashes were changed by licensing or metadata updates.
 
-The ordinary paper runs use `<run>_best.pt`. The 1024 and waypoint final checkpoints are also included for their documented best/final comparisons. Early notebook/control/memorisation checkpoints use the author-supplied descriptive names; original filenames and source paths remain in the manifest for provenance. The intermediate width-512 handoff checkpoint is omitted because it is not a final reported model.
+The ordinary paper runs use `<run>_best.pt`. The 1024 and waypoint final checkpoints are also included for their documented best/final comparisons. Early notebook/control/memorisation checkpoints use the author-supplied descriptive names; original source paths remain in the manifest for provenance. The intermediate width-512 handoff checkpoint is omitted because it is not a final reported model.
 
 Download only the files you need. For example:
 
 ```bash
 gh release download v0.2.2 --repo patel-uday/midcube2x2 --pattern frontier8_xwide_anypath_seed0_best.pt --dir checkpoints
 ```
+
+`SHA256SUMS.txt` uses exactly the current 36 filenames. Run `python scripts/verify_artifact_naming.py --zenodo` to check the public archive metadata.
 
 Use `python scripts/verify_checkpoints.py checkpoints` to check downloaded assets. These are PyTorch research checkpoints, including training metadata and usually optimizer state; load only trusted checkpoint files. Metadata was inspected without executing pickle payloads during release preparation. Existing checkpoint bytes have not been rewritten.
 

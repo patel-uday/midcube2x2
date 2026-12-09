@@ -17,3 +17,19 @@ The author-approved CC BY 4.0 notice applies to the original model assets; the l
 ## Current filenames (v0.2.2)
 
 The current v0.2.2 release contains the same 36 model artifacts, with nine author-supplied descriptive filenames. All 36 server SHA-256 digests and sizes were checked against the originals. The current manifest and experiment catalog link to v0.2.2. Historical v0.1.0 downloads remain unchanged and available.
+
+## Naming audit and v4.5 availability links
+
+The current Zenodo version 1.1.0 checksum file was downloaded and compared with
+all 36 model names and hashes. It matches exactly. Its manifest no longer includes
+obsolete compatibility-name fields. All five current Zenodo support files and
+the current repository text files were checked for obsolete flattened download
+filenames. Historical run-directory paths remain factual provenance.
+
+The original Zenodo version 1.0.0 preserves its original filenames and matching
+checksum file. Use the current archive or stable all-versions link for downloads.
+The current v4.5 PDF/source in this repository link to the stable archive DOI,
+checkpoint version 1.1.0 and GitHub model release v0.2.2. Previous manuscript and
+source snapshots are historical, not current download instructions.
+
+Run `python scripts/verify_artifact_naming.py --zenodo` to repeat the metadata checks.

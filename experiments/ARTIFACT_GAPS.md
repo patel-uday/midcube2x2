@@ -35,4 +35,8 @@ A checked tracker row establishes author-reported completion, not that every ori
 - Original literature/review working notes are not published; current manuscript is linked as a later work product, not as the original review record.
 - This was an AI-assisted review, not independent human peer review.
 
+## [T058: No distance head: width 256 any-path with dist_loss_weight 0](entries/T058.md)
+
+- The later retained n25_run2.sh driver references a strong_probe.py helper not located in the retained release-folder inventory. Preserve the historical reported stronger-probe finding, but do not claim that driver is independently runnable from this snapshot.
+
 The exact release-folder audit also found an unreadable old `paper_v3_latex_source.zip`. The current v4.4 source archive is readable and included. Compiled caches, private operational/session logs, duplicate backups and working conversations are intentionally excluded. Not all historical one-off analysis scripts are portable one-command reproductions; see REPRODUCE.md.

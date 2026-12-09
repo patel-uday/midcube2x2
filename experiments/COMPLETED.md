@@ -75,7 +75,7 @@ Checked in the source tracker. Includes training, analysis and writing activitie
 | [T031](entries/T031.md) | Run 3d: 12 passes, any-path, width 256 (~1.6M) | completed | Linked files |
 | [T052](entries/T052.md) | No-curriculum baseline: width 256, 8 passes, any-path, all distances mixed from step 0 | completed | Linked files |
 | [T057](entries/T057.md) | Label-depth test: width 256 any-path, odd-D labels ceil(D/2) moves from A (D7 label 4 moves from A instead of 3) | completed | Linked files |
-| [T058](entries/T058.md) | No distance head: width 256 any-path with dist_loss_weight 0 | completed | Linked files |
+| [T058](entries/T058.md) | No distance head: width 256 any-path with dist_loss_weight 0 | completed | Linked files; scope notes |
 | [T065](entries/T065.md) | Label test, second seed (seed 1) | completed | Linked files |
 | [T066](entries/T066.md) | Blank-start control: output slots start empty instead of as a copy of A (floor labels, width 256, any-path) | completed | Linked files |
 | [T068](entries/T068.md) | Waypoint test (Stage 1, exploratory): answer 3 moves from A at distances 8-11 (width 256, any-path, gated; D8 target 3 from A, 5 from B; D1-7 unchanged) | completed | Linked files |

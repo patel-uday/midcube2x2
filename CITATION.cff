@@ -6,4 +6,16 @@ authors:
   - family-names: Patel
     given-names: Uday Kiranbhai
 repository-code: "https://github.com/patel-uday/midcube2x2"
-version: "0.2.0"
+version: "0.2.1"
+date-released: "2026-12-09"
+license: MIT
+url: "https://github.com/patel-uday/midcube2x2"
+preferred-citation:
+  type: unpublished
+  title: "Geodesic Midpoints Without Search: Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube"
+  authors:
+    - family-names: Patel
+      given-names: Uday Kiranbhai
+  year: 2026
+  url: "https://github.com/patel-uday/midcube2x2/blob/main/paper/midcube2x2_paper_v4.4.pdf"
+  notes: "Working draft v4.4; no arXiv identifier or publication DOI assigned."

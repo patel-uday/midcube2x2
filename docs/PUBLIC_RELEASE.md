@@ -10,7 +10,7 @@ Prepared from the author's local release folder; originals were not moved or del
 - The model manifest links to release assets; checkpoint bytes and their hashes are preserved. Intermediate handoff checkpoints and redundant exports are omitted.
 - Selected scientific analysis workspace paths made repository-relative. Old one-off scripts may still require layout adjustments; see REPRODUCE.md.
 - No new training or scientific outcome was generated in preparing the repository. A code/privacy review is not peer review or a guarantee that no possible sensitive string exists.
-- A new project-wide reuse license was not assigned without the author's choice; see LICENSING.md.
+- After the author's explicit choice, author-owned software/software documentation is MIT-licensed and original results/checkpoints are CC BY 4.0. The paper's licensing status is unchanged; third-party notices remain in force. See LICENSING.md.
 
 `PUBLICATION_MANIFEST.csv` records source-relative provenance and hashes of prepared inputs. Source changes made to improve public presentation are documented separately rather than silently attributed to historical runs. `scripts/verify_results.py` checks the main reported counts. `checkpoints_manifest.json` records the release binaries.
 

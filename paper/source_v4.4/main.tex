@@ -418,7 +418,13 @@ We asked whether a network can learn to move along shortest paths in a discrete 
 
 \section*{Reproducibility, compute and use of AI assistance}
 
-\paragraph{Code and results.} We will release the code (data generation, models, training, analysis), every results file and the trained checkpoints, with a table mapping each run to its settings name, code version and seed. \ifdefined\PREPRINT \todo{GitHub and Zenodo links: pending.}\else Links will be added after review.\fi\ A re-evaluation of the saved checkpoints on a different GPU (fp16, smaller inference batch), made by the audit described under AI assistance, gave 1,537 of 1,821 at distance 8 for width 1024, against the archived 1,538; both width-512 checkpoints again gave 0, and the waypoint checkpoint again gave 10 waypoints and 0 midpoints. We report the archived evaluation; the one-pair difference is plausibly due to fp16 arithmetic with a different batch size, which we did not isolate.
+\paragraph{Code and results.} Source code for data generation, models, training and analysis, archived numerical results, and reported trained checkpoints are organized by run, code version and seed, with checkpoint hashes.
+\ifdefined\PREPRINT
+The repository is available at \url{https://github.com/patel-uday/midcube2x2}; checkpoint downloads are provided in its v0.1.0 model release. A Zenodo DOI has not yet been assigned.
+\else
+Links will be added after review.
+\fi
+A re-evaluation of the saved checkpoints on a different GPU (fp16, smaller inference batch), made by the audit described under AI assistance, gave 1,537 of 1,821 at distance 8 for width 1024, against the archived 1,538; both width-512 checkpoints again gave 0, and the waypoint checkpoint again gave 10 waypoints and 0 midpoints. We report the archived evaluation; the one-pair difference is plausibly due to fp16 arithmetic with a different batch size, which we did not isolate.
 
 \paragraph{Compute.} Most runs used single NVIDIA T4 GPUs on Google Colab (the no-distance-loss run on Kaggle), 1.5--47 GPU hours per run. The width-1024 run used Colab T4s over about eight sessions with one restart (about 125--130 hours), and the waypoint test used Kaggle T4s (20 hours, resumed once). The blank-start control ran on one NVIDIA L4 on Modal (12.5 hours), and the second width-512 seed ran on Kaggle T4s and a Modal L4 in turn (32 hours: 15 on T4, 17 on L4), resuming from checkpoints. Code, settings and fp16 mixed precision were the same on every GPU; we did not repeat these runs on T4s only. Interrupted runs resumed from their last checkpoint, restoring weights, optimizer state, step count and curriculum state; the data stream was re-seeded and the fp16 loss scaler restarted, so a resumed run is not an exact replay. In total roughly 540 GPU hours (estimated from compute-credit use and session logs). Probes, interventions and figures ran on CPU.
 

@@ -2,6 +2,8 @@
 
 Checkpoint binaries are published as assets of the [v0.1.0 research snapshot](https://github.com/patel-uday/midcube2x2/releases/tag/v0.1.0), rather than in Git history. `checkpoints_manifest.json` lists sizes, SHA-256 checksums, original relative locations, and direct download links.
 
+All 36 original `.pt` assets are published, not draft-only. Source/documentation releases use later version tags; that does not move or invalidate the v0.1.0 model URLs. The original result/checkpoint artifacts are now [CC BY 4.0](LICENSE-RESULTS-CHECKPOINTS.md), as approved by the author, while the software is MIT-licensed. No model bytes or hashes were changed by licensing or metadata updates.
+
 The ordinary paper runs use `<run>_best.pt`. The 1024 and waypoint final checkpoints are also included for their documented best/final comparisons. Early notebook/control/memorisation checkpoints use flattened legacy filenames to avoid collisions. The intermediate width-512 handoff checkpoint is omitted because it is not a final reported model.
 
 Download only the files you need. For example:

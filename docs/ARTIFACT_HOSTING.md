@@ -4,14 +4,14 @@
 
 - **GitHub:** source, notebook history, experiment catalog, results and analysis outputs.
 - **GitHub v0.1.0 release:** 36 original `.pt` checkpoint assets, with direct URLs and SHA-256 hashes in `checkpoints_manifest.json`.
-- **Zenodo:** no record or DOI has been created by this repository update.
+- **Zenodo:** [36-checkpoint archive](https://doi.org/10.5281/zenodo.25025579), version 1.0.0, published 9 December 2026 under CC BY 4.0. E1/E2 are not included. This DOI does not identify the paper or a complete source-code archive.
 - **Hugging Face:** no mirror has been created by this repository update.
 
 Source/documentation release numbers can differ from the model-asset release number. A model URL explicitly pointing to v0.1.0 remains correct when the latest source release is newer. Do not rename or remove those assets without updating the manifest and experiment catalog.
 
 ## Recommendation for this study
 
-Keep GitHub as the active, readable research repository. After E1/E2 and the final manuscript updates, preserve a versioned research snapshot on **Zenodo**, including the relevant model artifacts and exact manifests. Use a Hugging Face mirror only if convenient model distribution/discovery becomes useful; it is not necessary to complete this paper.
+Keep GitHub as the active, readable research repository. The current checkpoints are already preserved in the Zenodo record above. After E1/E2 and the final manuscript updates, publish a new linked version of that checkpoint record and preserve a versioned source snapshot with its exact manifests. Use a Hugging Face mirror only if convenient model distribution/discovery becomes useful; it is not necessary to complete this paper.
 
 One clear archival arrangement is:
 
@@ -30,7 +30,7 @@ Zenodo's current standard record limit is 50 GB and 100 files, comfortably above
 
 The software/archive DOI is not the paper DOI. Cite the appropriate object and version. Do not put a software DOI into metadata as if it identified the article. Zenodo permits reserving a DOI for a draft record; add it to manuscript/citation metadata only when its status and target are clear. See [new upload guidance](https://help.zenodo.org/docs/deposit/create-new-upload/).
 
-To enable integration, link your account and enable the repository **in Zenodo**, then create a new GitHub release and inspect the resulting record: [enable a repository](https://help.zenodo.org/docs/vcs/enable-repository/) and [archive a release](https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/). Existing releases should not be assumed to have been ingested retroactively. No account linking, DOI reservation or external archival publication was performed here.
+To enable integration, link your account and enable the repository **in Zenodo**, then create a new GitHub release and inspect the resulting record: [enable a repository](https://help.zenodo.org/docs/vcs/enable-repository/) and [archive a release](https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/). Existing releases should not be assumed to have been ingested retroactively. The author enabled the GitHub integration. The checkpoint record above was uploaded and published separately using the author-authorized API access; verify any automatically generated source archive independently.
 
 ## Hugging Face's role
 

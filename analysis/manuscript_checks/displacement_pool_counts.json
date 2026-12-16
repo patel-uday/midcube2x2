@@ -1,0 +1,61 @@
+{
+  "scope": "Exact hash-pool sizes, not observed unique test pairs",
+  "table_sha256": "b4237bd4236024a078def0b0a5645c6833579fca20df62e33a7ad46e63fcc8ce",
+  "counts": [
+    {
+      "distance": 1,
+      "all_displacements": 9,
+      "bucket9_displacements": 1
+    },
+    {
+      "distance": 2,
+      "all_displacements": 54,
+      "bucket9_displacements": 3
+    },
+    {
+      "distance": 3,
+      "all_displacements": 321,
+      "bucket9_displacements": 37
+    },
+    {
+      "distance": 4,
+      "all_displacements": 1847,
+      "bucket9_displacements": 166
+    },
+    {
+      "distance": 5,
+      "all_displacements": 9992,
+      "bucket9_displacements": 1017
+    },
+    {
+      "distance": 6,
+      "all_displacements": 50136,
+      "bucket9_displacements": 5039
+    },
+    {
+      "distance": 7,
+      "all_displacements": 227536,
+      "bucket9_displacements": 22595
+    },
+    {
+      "distance": 8,
+      "all_displacements": 870072,
+      "bucket9_displacements": 86777
+    },
+    {
+      "distance": 9,
+      "all_displacements": 1887748,
+      "bucket9_displacements": 188507
+    },
+    {
+      "distance": 10,
+      "all_displacements": 623800,
+      "bucket9_displacements": 62718
+    },
+    {
+      "distance": 11,
+      "all_displacements": 2644,
+      "bucket9_displacements": 253
+    }
+  ]
+}

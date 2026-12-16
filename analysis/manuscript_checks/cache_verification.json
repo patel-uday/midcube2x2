@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "model_inference": false,
+  "training": false,
+  "sample_sha256": "b538c69cb1d5fe820b5d14a13fbea16e3e5144e0823f64e8b4a048889e8b195f",
+  "cache_sha256": {
+    "frontier8_anypath_seed0_fresh_n512.npz": "1e764ad5aaab0bfbfa7a2b20253fa4d9c98393b3c163dfc2e72825f8e6a89ad4",
+    "frontier8_wide_anypath_seed0_fresh_n512.npz": "2fc229a0f11c27fc0118c0737709f1b26f6d47290802a9d1fc609104f4da9374",
+    "frontier8_wide_anypath_seed1_fresh_n512.npz": "e250f6117e7bcb9875e95ce7a584faf64319bb508ae6cfaae905baa56b55e1b6",
+    "frontier8_wide_anypath_sched1024_seed0_fresh_n512.npz": "2d4ed761b42ce8a1460b53d267eb3e96b782be12ea9c7f75846e5f2b0b624770",
+    "frontier8_xwide_anypath_seed0_fresh_n512.npz": "c45e2c3f3769cb618166aac8e6f13ac009b4c2809b8918ae3f518caec157a516",
+    "frontier8_xwide_anypath_seed1_fresh_n512.npz": "6b5484845a92866a0c59709c83831ca4052a967353c35a68440e6aa789ac1169"
+  },
+  "distances": [
+    7,
+    8,
+    9
+  ],
+  "all_saved_strata_reproduced": true
+}

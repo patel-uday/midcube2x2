@@ -1,0 +1,235 @@
+{
+  "scope": "Post-hoc stratification of the existing shared 512-pair D8 diagnostic; no retraining or new model inference",
+  "source": "analysis/checkpoint_diagnostics/reversal_split_audit.json",
+  "source_sha256": "e403f2a2ab1b7550a5e763eac852adf30cf520f91c7d4ac39f1346309c613a1d",
+  "D8": {
+    "frontier8_anypath_seed0": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.00935022193651268
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.06313883485297894
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          6.938893903907228e-18,
+          0.07410012966611748
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.035294076929109894
+        ]
+      }
+    },
+    "frontier8_wide_anypath_seed0": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.00935022193651268
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.06313883485297894
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          6.938893903907228e-18,
+          0.07410012966611748
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.035294076929109894
+        ]
+      }
+    },
+    "frontier8_wide_anypath_seed1": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.00935022193651268
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.06313883485297894
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          6.938893903907228e-18,
+          0.07410012966611748
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.035294076929109894
+        ]
+      }
+    },
+    "frontier8_wide_anypath_sched1024_seed0": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 9,
+        "accuracy": 0.022113022113022112,
+        "wilson95": [
+          0.011676483470705023,
+          0.041486259362964344
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.06313883485297894
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 1,
+        "accuracy": 0.020833333333333332,
+        "wilson95": [
+          0.003687110977510649,
+          0.10899217995251861
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 1,
+        "accuracy": 0.009523809523809525,
+        "wilson95": [
+          0.0016831692328561944,
+          0.0519862586118897
+        ]
+      }
+    },
+    "frontier8_xwide_anypath_seed0": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 357,
+        "accuracy": 0.8771498771498771,
+        "wilson95": [
+          0.8416860552159687,
+          0.9055608289744258
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 48,
+        "accuracy": 0.8421052631578947,
+        "wilson95": [
+          0.7263682305936197,
+          0.9146420402964472
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 36,
+        "accuracy": 0.75,
+        "wilson95": [
+          0.6121562719049204,
+          0.8507936632620209
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 84,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.7135226289709666,
+          0.8653009248715675
+        ]
+      }
+    },
+    "frontier8_xwide_anypath_seed1": {
+      "inverse_training_bucket": {
+        "n": 407,
+        "forward_correct": 315,
+        "accuracy": 0.773955773955774,
+        "wilson95": [
+          0.7308681074486272,
+          0.8119203458883697
+        ]
+      },
+      "inverse_bucket8": {
+        "n": 57,
+        "forward_correct": 39,
+        "accuracy": 0.6842105263157895,
+        "wilson95": [
+          0.5552022530213656,
+          0.7899571236117475
+        ]
+      },
+      "both_displacements_heldout": {
+        "n": 48,
+        "forward_correct": 32,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.5254010970594798,
+          0.7832321930518142
+        ]
+      },
+      "inverse_excluded_from_training": {
+        "n": 105,
+        "forward_correct": 71,
+        "accuracy": 0.6761904761904762,
+        "wilson95": [
+          0.5818439542505351,
+          0.758100037688731
+        ]
+      }
+    }
+  }
+}

@@ -2,16 +2,16 @@ public_path,source,sha256,bytes,notes
 .gitattributes,public release preparation,bbecbde721fb7ef76f0f83d8eeab8f1af4dd3437c0425e7cc0bf9b75924cfad8,102,
 .gitignore,release preparation,848d50577d8683e0530c8f5f10c45fe3deef714d0143cc5f03d8722313676f91,167,
 CHECKPOINTS.md,release preparation,2a218faea9bbcc4ff0d7de228bd64e0a28741ecfff8386a16de1882fa3a6ac08,2463,
-CITATION.cff,Manuscript-only v4.10.3 patch,682a53b1f4badc68ad3021019917d640c25ff4b79e1fe06ae9c28e2d9b79a1a3,872,"No numerical results, model weights or data-release changes"
+CITATION.cff,Manuscript v4.11 presentation and saved-result summaries,b118e0a172964d5399be070e7eec902e597fc95fa100a82a486af57d8b02646b,868,"Prepared, not submitted; no new model inference or training"
 LICENSE,public release preparation,32e858f9e1521e3984924a91b7a997ea0661ee5a8fca0ada570395e25ff606eb,1077,
 LICENSE-RESULTS-CHECKPOINTS.md,public release preparation,5f616e16037b4e5b9a38ef0d0b549f0065ad078648517942352ad2b01356c25c,1277,
 LICENSES/CC-BY-4.0.txt,public release preparation,9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411,18657,
 LICENSING.md,release preparation,3360268d0a89e6e022adf20fe374a16ade44ad7bb14d7736d92456ad439e7032,2026,
 MANIFEST_runs.csv,MANIFEST_runs.csv,2ff8d8ae5c0b17826854b084a10114a1b997d49d4ec12b4be634c762ad140160,8700,
-README.md,Manuscript-only v4.10.3 patch,5224290d448c3b6f2072fd4fa5c85753ad2074f065e7c4429ceb57972ab803d8,10909,"No numerical results, model weights or data-release changes"
-REPRODUCE.md,Manuscript-only v4.10.3 patch,6fddd0a7686f2838ae275be3c0576072894d2e950d3a6344ceb4a841ef684146,5827,"No numerical results, model weights or data-release changes"
+README.md,Manuscript v4.11 presentation and saved-result summaries,84d2baabdf19657e2fe0a1e3d781254a9653838bd9a79d73be20e35c28c5101b,10861,"Prepared, not submitted; no new model inference or training"
+REPRODUCE.md,Manuscript v4.11 presentation and saved-result summaries,2cb0069222cc4bf49b5346ba299596596612c4a57ca01c7bf072949b6d728f9b,5825,"Prepared, not submitted; no new model inference or training"
 SHA256SUMS.txt,public release preparation,946b3e4c25fc1e656bd813a9fb10e4ca020a84a2eb5f2ea60085d1dfad76178c,4046,
-START_HERE.md,Manuscript-only v4.10.3 patch,f8ad7857e8b2a188e6b7a008de5e0a25ff14eae9566d63c07bcdc4d6dd46d967,3499,"No numerical results, model weights or data-release changes"
+START_HERE.md,Manuscript v4.11 presentation and saved-result summaries,799b37484c0a2185170960aad545cedebf97e5765fed89c422cde7efc737f6f6,3497,"Prepared, not submitted; no new model inference or training"
 analysis/analysis_decomposable/decomposable.json,analysis\analysis_decomposable\decomposable.json,1be3215abdb7290e51ebb657bdb32573f5bc4c0653c6c520970ff706edf8e4b6,3214,
 analysis/analysis_frontier5/correlate_3c.json,analysis\analysis_frontier5\correlate_3c.json,9067bf95ea1fd5e126e2fb8de9bd7d60b4e6cc1aa182d7d48c55411a419254d6,856,
 analysis/analysis_frontier5/results.json,analysis\analysis_frontier5\results.json,b33ce092e5a83e9a20bb1f9c89388c6b3a714385d98bc1b66222cd0648ef5614,5346,
@@ -39,7 +39,7 @@ analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check.py,public rele
 analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check_output.txt,public release preparation,68872469b32a25c6153e490e8be90e291954b9683bc014a246b9749939d5c740,1328,
 analysis/analyze_checkpoint.py,analysis/analyze_checkpoint.py,e87c53b2bcdeef0c64674d641d30c7f71c95b300593ba49c409bd5d94648b9f1,6065,
 analysis/analyze_passes.py,analysis/analyze_passes.py,4172b97524cc559dfc0af58b54d6bba4a166651c787c3e1b5eb5668cfd96663c,6862,
-analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md,v0.4.0 manuscript and diagnostic release,635e761579e767fddd338e11023caf1ca00706d6e2ccaf081f969d0919f91bc8,2415,Original model bytes unchanged
+analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md,Manuscript v4.11 presentation and saved-result summaries,3fe8ca303619cdc6f4df659d824bdc4535dbf90881d5da97ea69acc51411569b,3088,"Prepared, not submitted; no new model inference or training"
 analysis/checkpoint_diagnostics/PACKAGING_CHANGES.json,v0.4.0 manuscript and diagnostic release,be62942ba0aaf3345e1f47e9fa60912c5ebf105e352552146514f7698c44c1d2,1596,Original model bytes unchanged
 analysis/checkpoint_diagnostics/README.md,v0.4.0 manuscript and diagnostic release,be0b1fb8fb5a34e739e141257a621de76a52105c6339dd3e91b9dac3fd1234fc,929,Original model bytes unchanged
 analysis/checkpoint_diagnostics/SUPPLEMENT_README.md,v0.4.0 manuscript and diagnostic release,bc3be461232e4939ce273157071d83d448f1388ace021e8e78801ca125bf8706,4202,Original model bytes unchanged
@@ -208,6 +208,11 @@ analysis/legacy_scripts/coverage.py,public release preparation,262bcb70f73faa153
 analysis/legacy_scripts/midcount.py,public release preparation,baea33be01a6707f7693b3b86c32e6274c94d5e852893109719163ac780c077a,1445,
 analysis/legacy_scripts/structure.py,public release preparation,fd38b1c3f0c1d892d53792ca04ea36db769cbd841a18596486ab02471562d3cf,2025,
 analysis/legacy_scripts/test_anypath.py,public release preparation,0985df27504fa9220096d178b46f0adf596ec77f52ea6bff363fd047876b2a29,1338,
+analysis/manuscript_checks/D8_inverse_stratification.json,Manuscript v4.11 presentation and saved-result summaries,6de6e93d16cff6209caf43765b028091447cbe041c83f00f14fa891a79374394,5832,"Prepared, not submitted; no new model inference or training"
+analysis/manuscript_checks/README.md,Manuscript v4.11 presentation and saved-result summaries,f3494897dc8e12e4c309e90ee776fdcd11ac86e67f66dbbc506b6994772385ee,2301,"Prepared, not submitted; no new model inference or training"
+analysis/manuscript_checks/cache_verification.json,Manuscript v4.11 presentation and saved-result summaries,df7d2c4bbbbafa36cbbdb8ac33299f8a13caaae46f6fcdf644b6b65c46686108,1005,"Prepared, not submitted; no new model inference or training"
+analysis/manuscript_checks/displacement_pool_counts.json,Manuscript v4.11 presentation and saved-result summaries,bbfde95bae453be0085dfb5b4b7f0a57319eb857b08ad71ad6e6377f26f3f30e,1370,"Prepared, not submitted; no new model inference or training"
+analysis/manuscript_checks/summarize_existing_evidence.py,Manuscript v4.11 presentation and saved-result summaries,2ecf1c0160a1e2403805c5dab5136efda85f6ebc263ad66ebe107711bca7fe9f,4943,"Prepared, not submitted; no new model inference or training"
 analysis/passes_frontier5/results.json,analysis\passes_frontier5\results.json,18022a28b49c3b73f7f56c0ba9ce8d575d16bcd4daa750340803c237d99c78d4,7960,
 analysis/passes_frontier8/results.json,analysis\passes_frontier8\results.json,951683a036c0fb1b36e5bee07a17bdd7b6f25ad39e7fb1df6e09a6a11536cf0c,9861,
 analysis/passes_frontier8_anypath/results.json,analysis\passes_frontier8_anypath\results.json,98b618754d3d51927b95ce20281dd9db243d48a7a88a3d480f669497b0da56ae,10055,
@@ -644,6 +649,10 @@ figures/fig6_task.pdf,figures\fig6_task.pdf,8ee8c309dc866f17e616908c37099a14805f
 figures/fig6_task.png,figures\fig6_task.png,20ff17374a1af51210233e1394f37e081123fae37606e8089e8905cc0c780fc3,143477,
 figures/figure_data.csv,figures\figure_data.csv,a2d3d4ff5748286cdd890f8cc2ce82f5677f9d7e61acdbcc706cbfaca3be2964,764,
 figures/figure_data_v4.10.json,v0.4.0 manuscript and diagnostic release,a16de0df82995f2a5a1ffb474835e142d618dedd79f4a93f223fc740e84daa57,2088,Original model bytes unchanged
+figures/generated/fig_probe_matched_recipe.pdf,Manuscript v4.11 presentation and saved-result summaries,0a7ec25f827e520ab9dafa4ad972b68c78a96c18e35a278370ebd3007c557f30,16467,"Prepared, not submitted; no new model inference or training"
+figures/generated/fig_probe_matched_recipe.png,Manuscript v4.11 presentation and saved-result summaries,75ba526f5656384da6c50e265fb6260e80f5192183aca5cd1bb716c43bbc0ade,78262,"Prepared, not submitted; no new model inference or training"
+figures/generated/fig_training_dynamics.pdf,Manuscript v4.11 presentation and saved-result summaries,32a7b6f49031737c821f3f02a6478811ecf405bb1d5700c9f4caacdb09d1c4e6,15248,"Prepared, not submitted; no new model inference or training"
+figures/generated/fig_training_dynamics.png,Manuscript v4.11 presentation and saved-result summaries,85914a46044516f262b4ce490e0e5c3aa83789933fa4713c5d946940c6c4b476,116307,"Prepared, not submitted; no new model inference or training"
 figures/legacy/fig1_v40.py,public release preparation,dcc4338fdc92789f5f017652e452329d439a17e3fb71cbb0384c5a53c61fc66e,3026,
 figures/legacy/fig2_v40.py,public release preparation,bf8ba151acb8fb59b9d199056c99008e882d9f9a46aa3d6179551bd28f35a8e5,1890,
 figures/legacy/fig2_wall_vs_width_before_width_replication.pdf,public release preparation,2b87772211135668e5557d4d9128b668e9dd5dbda40c097f1dd4ec90910c07fc,13399,
@@ -651,9 +660,11 @@ figures/legacy/fig2_wall_vs_width_before_width_replication.png,public release pr
 figures/legacy/figure_data_before_width_replication.csv,public release preparation,f5d19c068d316465e9462bcf5111db16e68cdf1a11661e9c3fe490ac850e2d75,591,
 figures/legacy/make_figures.py,public release preparation,dc3e4bc88fb174747e74c6523acfd370450802337ab9dc99bc6061cf066dc9ae,10717,
 figures/make_revision_figures.py,v0.4.0 manuscript and diagnostic release,ad3d1e1b012c7e6640e514480c2a811ce9b776304fb8b1f4ba88fe6c0b91e8e8,3935,Original model bytes unchanged
+figures/manuscript_evidence_data.json,Manuscript v4.11 presentation and saved-result summaries,65dff21ec7c8df44da86a9b1f0d2241f67a7b8ed6a35272f646c7dedc0af786a,56512,"Prepared, not submitted; no new model inference or training"
 figures/older_fig_scripts/README.md,public release preparation,bbe21eaaef2a69ab0896a1f148a6725f4c83615e2fc03e76935f5ec50f4fb625,647,
 figures/older_fig_scripts/fig2_wall_frontier.py,public release preparation,dcb0c191f92471e050253eea846bb57556daac45d942b7b979a065b5e525455e,1836,
 figures/older_fig_scripts/mf_v38.py,public release preparation,29b57b2e2f0308858e67e3907fe52aa24b2ded446b841d11a3dea7ed72282d5b,10741,
+figures/plot_manuscript_evidence.py,Manuscript v4.11 presentation and saved-result summaries,404ac35ad42c67690648e81e6062cf2f71d39cfa25bfc231d91137d402ce2d89,5236,"Prepared, not submitted; no new model inference or training"
 figures/plot_width_sweep.py,public release preparation,4c319f51fab4d1034a0d26a505fa5e2d5a4c4737e974413ce094284b959c80be,1443,
 notebooks/README.md,public release preparation,660e8a90b4740d25311df68e1484db1e73c8f0f70d7596faed7fb55b6334d5fe,2631,
 notebooks/archived_revisions/from_v2/cube2_midpoint_colab.ipynb,public release preparation,07540349d15a60a2eda46200e649553b9d50027d714a0ae34500c60ff8b5023e,69513,
@@ -664,18 +675,21 @@ notebooks/midcube2x2_explain_colab(2ndversion).ipynb,notebooks\midcube2x2_explai
 notebooks/midcube2x2_explain_colab.ipynb,notebooks\midcube2x2_explain_colab.ipynb,f4fb9708d40809b861c9d71562768c6a35155197e0c3922dd641cb017598aacb,92552,Outputs/metadata cleared; historical banner and documented text corrections
 notebooks/midcube2x2_run2_colab.ipynb,notebooks\midcube2x2_run2_colab.ipynb,b131b6b1cedb89f18885912975406e14ad6f30ab7b548e7b9b1a2510d8175fbd,75449,Outputs/metadata cleared; historical banner and documented text corrections
 notebooks/midcube2x2_run3_colab.ipynb,public release preparation,7b08f19238504785455ed4c8ca5809dad1ae37cc82f171d43b089a0ce1b751c7,126759,
-paper/README.md,Manuscript-only v4.10.3 patch,555355fec5747d0ead59d99d91ed14f000f1edacda14f88e9b6a38b1d8f7a4d3,588,"No numerical results, model weights or data-release changes"
+paper/README.md,Manuscript v4.11 presentation and saved-result summaries,482a2c7671fd2be5627240cd1ea23a6d6bbd2731d7cb68bb797f1a533aa8e49e,580,"Prepared, not submitted; no new model inference or training"
 paper/arxiv_source_v4.10.1.zip,v0.4.0 manuscript and diagnostic release,62db09a45775c3ef8b1ded9a4177de8e6751d0d6aa3629448cbeb05b2acd8a3a,431462,Original model bytes unchanged
 paper/arxiv_source_v4.10.2.zip,Manuscript-only v4.10.2 patch,58136556e6450b503ce92fae91b56393aee84ecd6e86a75dfe889a0d4541fca5,430988,"No numerical results, model weights or data-release changes"
 paper/arxiv_source_v4.10.3.zip,Manuscript-only v4.10.3 patch,b4c33b09161cc4d348ac0a03c8419b5a53fe37ee02f859a2ec52cd7cdcb0ba42,431223,"No numerical results, model weights or data-release changes"
+paper/arxiv_source_v4.11.zip,Manuscript v4.11 presentation and saved-result summaries,36326d8de5708b85c6e655f757b757768d7f0adcb630d6a34aafcc210e8acba9,461464,"Prepared, not submitted; no new model inference or training"
 paper/midcube2x2_paper_v4.10.1.pdf,v0.4.0 manuscript and diagnostic release,089295b71b02d6203364a4d0fe242a7e428d0cc9b128f170c542b4ca309302ce,283206,Original model bytes unchanged
 paper/midcube2x2_paper_v4.10.2.pdf,Manuscript-only v4.10.2 patch,7b0d5c2b35686e199bbe2837319ba8dca290e4c9362b1306f4173033a64a24ff,284897,"No numerical results, model weights or data-release changes"
 paper/midcube2x2_paper_v4.10.3.pdf,Manuscript-only v4.10.3 patch,234f960ff61451bf5ea36916ad3822cff52f3dd9e404cbc94ad269e143920395,283055,"No numerical results, model weights or data-release changes"
+paper/midcube2x2_paper_v4.11.pdf,Manuscript v4.11 presentation and saved-result summaries,01bb2d67f960aef6214386a2944343c6e83636ce36856ec55772bc011aeb1da2,305693,"Prepared, not submitted; no new model inference or training"
 paper/midcube2x2_paper_v4.4.pdf,paper\midcube2x2_paper_v4.4.pdf,5158fe9d4fde0031200c6c3f0ba29f1ed0c28ab671af664155c3ce6fe11a05e2,229750,
 paper/midcube2x2_paper_v4.5.pdf,public release preparation,8680403695d3734e67e6afcb868f77861a8594d549d09ae02d7bc1d7c52dd07d,451655,
 paper/source_v4.10.1.zip,v0.4.0 manuscript and diagnostic release,241445520d07c241647d63b9828b64b49d4b5fcfbde1db7d906862ec38e371f4,428264,Original model bytes unchanged
 paper/source_v4.10.2.zip,Manuscript-only v4.10.2 patch,8aa68cd43cd1ca8628775135b02901030b6ed8615699cf085e13366b39f02255,427840,"No numerical results, model weights or data-release changes"
 paper/source_v4.10.3.zip,Manuscript-only v4.10.3 patch,026ddb221cf51346a448d677d0e3af71cf9f93e7bf9fd0449815deb3e64d2e99,428081,"No numerical results, model weights or data-release changes"
+paper/source_v4.11.zip,Manuscript v4.11 presentation and saved-result summaries,c6da5dcd92a03c9f2079f7077ef4e4658007153e03bece58d569a9b0b4b6dcd6,457906,"Prepared, not submitted; no new model inference or training"
 paper/source_v4.4/fancyhdr.sty,paper/source_v4.4.zip::src44/fancyhdr.sty,3d2922548e0e5f1a6c5676eda6ebb6dc20d7d305b4d8c2be5f1c833fb1084e6d,17086,
 paper/source_v4.4/figs/fig1_accuracy_by_distance_width.pdf,paper/source_v4.4.zip::src44/figs/fig1_accuracy_by_distance_width.pdf,7e116fdda3d9a64079f9a7375d9b10b8394c533518033aa5a4aec96679eb6d07,17102,
 paper/source_v4.4/figs/fig2_wall_frontier.pdf,paper/source_v4.4.zip::src44/figs/fig2_wall_frontier.pdf,ab55155c94962a49a4bdf54b08b13744439b5f664e8a9d83c7e5412d881ba6e6,16509,
@@ -706,6 +720,7 @@ requirements-dev.txt,release preparation,2f391cb690e7d7cacf0ed436335c6bf64f7dcd3
 requirements.txt,release preparation,05147362bca12962b63de379dee440e8614e4a4626a1da4cbb624c8d39759162,57,
 research_log/checkpoint_diagnostics_2026-12-16.md,v0.4.0 manuscript and diagnostic release,85f33fab925d6d190321470c1029344e2126febb3fc759d30b0b66c36918ce80,1708,Original model bytes unchanged
 research_log/manuscript_text_patch_2026-12-16.md,Manuscript-only v4.10.3 patch,efbc77fd81ee2c9ad8c26063b1e120579d030f36c6fc428235510e01bf3ae68c,738,"No numerical results, model weights or data-release changes"
+research_log/manuscript_v4.11.md,Manuscript v4.11 presentation and saved-result summaries,17f25d332672efcfd07fb835061695d3591eea9368fb741681ad579cfd49fa80,2424,"Prepared, not submitted; no new model inference or training"
 results/control_pancake_looped_seed0/history.json,results\control_pancake_looped_seed0\history.json,acca198db1b313fbadc5567cb913187382e4fbab67be001e48336dad2e5929c7,1164,
 results/control_pancake_looped_seed0/results.json,results\control_pancake_looped_seed0\results.json,ee709216e819d8b511c34ef441600f7058fd3adb1467313bf1270c69a067b63b,16944,
 results/control_pancake_seed0/history.json,results\control_pancake_seed0\history.json,1ef50a50162603cb23825a41db237cf6afb2371ba6ace8f7ca8b2277d67e5da4,1171,

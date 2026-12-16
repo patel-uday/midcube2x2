@@ -1,8 +1,8 @@
-# Manuscript v4.10.3
+# Manuscript v4.11
 
-- [Named working paper](midcube2x2_paper_v4.10.3.pdf)
-- [Editable source](source_v4.10.3.zip)
-- [Single-entry-point arXiv source](arxiv_source_v4.10.3.zip)
+- [Named working paper](midcube2x2_paper_v4.11.pdf)
+- [Editable source](source_v4.11.zip)
+- [Single-entry-point arXiv source](arxiv_source_v4.11.zip)
 - [Supporting evidence](../analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md)
 
 The anonymous TMLR copy is retained locally and is not published in this named

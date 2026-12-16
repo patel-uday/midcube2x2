@@ -10,7 +10,7 @@ The repository is organized around the author's experiment tracker. Each entry l
 
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
-**Status:** manuscript v4.10.2 and saved-checkpoint diagnostic source release v0.4.0. Original training results and all 40 checkpoint weights are unchanged. This is a working paper, not an arXiv submission or journal acceptance.
+**Status:** manuscript v4.10.3 and saved-checkpoint diagnostic source release v0.4.0. Original training results and all 40 checkpoint weights are unchanged. This is a working paper, not an arXiv submission or journal acceptance.
 
 ## Main observation
 
@@ -82,8 +82,8 @@ The author's AI-assistance disclosure is in the working draft. Public-release ch
 
 ## Current manuscript and diagnostic evidence
 
-- [Working paper v4.10.2](paper/midcube2x2_paper_v4.10.2.pdf)
-- [Editable source](paper/source_v4.10.2.zip) and [arXiv source](paper/arxiv_source_v4.10.2.zip)
+- [Working paper v4.10.3](paper/midcube2x2_paper_v4.10.3.pdf)
+- [Editable source](paper/source_v4.10.3.zip) and [arXiv source](paper/arxiv_source_v4.10.3.zip)
 - [Methods and claim-to-file index](analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md)
 - [Full diagnostic cache/BFS supplement](https://github.com/patel-uday/midcube2x2/releases/download/v0.4.0/diagnostic_supplement_v4.10.1.zip)
 - [Release v0.4.0](https://github.com/patel-uday/midcube2x2/releases/tag/v0.4.0)
@@ -108,3 +108,6 @@ corrects the follow-up wording and references, and moves the probe plot to
 Appendix F. The numerical results and diagnostic supplement remain exactly those
 of source/data release v0.4.0. That immutable release retains its original paper
 snapshot; the links above point to the current manuscript text.
+
+
+Manuscript text patch v4.10.3 corrects cross-references and places a short AI assistance disclosure at the end. Scientific results and release v0.4.0 remain unchanged. Prepared for submission; not submitted.

@@ -1,16 +1,16 @@
 # Geodesic Midpoints Without Search
 
-Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2Ã—2Ã—2 Rubik's Cube**, by Uday Kiranbhai Patel, an undergraduate student at Arizona State University.
+Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2Ãƒâ€”2Ãƒâ€”2 Rubik's Cube**, by Uday Kiranbhai Patel, an undergraduate student at Arizona State University.
 
 **Independent research:** The author conducted this work independently and paid for the compute. ASU is listed as the author's student affiliation; it did not fund or sponsor this project, and this repository does not represent an official ASU publication or endorsement.
 
-**Find the work:** [Start here](START_HERE.md) Â· [Completed experiments and activities](experiments/COMPLETED.md) Â· [All tracker entries](experiments/README.md) Â· [Code-version guide](code/README.md) Â· [Notebook history](notebooks/README.md)
+**Find the work:** [Start here](START_HERE.md) Ã‚Â· [Completed experiments and activities](experiments/COMPLETED.md) Ã‚Â· [All tracker entries](experiments/README.md) Ã‚Â· [Code-version guide](code/README.md) Ã‚Â· [Notebook history](notebooks/README.md)
 
 The repository is organized around the author's experiment tracker. Each entry links its question to the retained code/notebook, results, analyses, and model downloads. **frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0 are complete, and their results and artifacts are included. No training follow-ups remain for this paper.** Other unchecked ideas are historical or not pursued, not a future-work checklist.
 
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
-**Status:** manuscript v4.10.1 and saved-checkpoint diagnostic source release v0.4.0. Original training results and all 40 checkpoint weights are unchanged. This is a working paper, not an arXiv submission or journal acceptance.
+**Status:** manuscript v4.10.2 and saved-checkpoint diagnostic source release v0.4.0. Original training results and all 40 checkpoint weights are unchanged. This is a working paper, not an arXiv submission or journal acceptance.
 
 ## Main observation
 
@@ -47,7 +47,7 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 | `code/cube2mid_v11/` | Main completed-paper training and evaluation presets |
 | `code/cube2mid_v12/` | v11 plus the completed fixed-unlock-schedule intervention for frontier8_wide_anypath_sched1024_seed0 |
 | `code/README.md` | Version-by-version history and expanded source from the code archives |
-| `code/cube2mid_v2/` â€¦ `v10/` | Earlier research modules, notebook builders and historical support files |
+| `code/cube2mid_v2/` Ã¢â‚¬Â¦ `v10/` | Earlier research modules, notebook builders and historical support files |
 | `notebooks/` | Five top-level historical notebooks, plus three additional archived source revisions; outputs and nonessential runtime metadata removed |
 | `experiments/` | All 85 tracker entries, separated by completion/activity type, with linked evidence and models |
 | `results/` | Archived results, curriculum histories, and compact per-pair arrays |
@@ -82,8 +82,8 @@ The author's AI-assistance disclosure is in the working draft. Public-release ch
 
 ## Current manuscript and diagnostic evidence
 
-- [Working paper v4.10.1](paper/midcube2x2_paper_v4.10.1.pdf)
-- [Editable source](paper/source_v4.10.1.zip) and [arXiv source](paper/arxiv_source_v4.10.1.zip)
+- [Working paper v4.10.2](paper/midcube2x2_paper_v4.10.2.pdf)
+- [Editable source](paper/source_v4.10.2.zip) and [arXiv source](paper/arxiv_source_v4.10.2.zip)
 - [Methods and claim-to-file index](analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md)
 - [Full diagnostic cache/BFS supplement](https://github.com/patel-uday/midcube2x2/releases/download/v0.4.0/diagnostic_supplement_v4.10.1.zip)
 - [Release v0.4.0](https://github.com/patel-uday/midcube2x2/releases/tag/v0.4.0)
@@ -101,3 +101,10 @@ preserves the repository snapshot. It contains the named manuscript, code and
 small results. The large cached-logit/BFS supplement is the separately checksummed
 GitHub release asset linked above; it is not inside the Zenodo source ZIP. The
 existing checkpoint dataset and its DOI are separate and unchanged.
+
+
+Manuscript text patch v4.10.2 shortens AI disclosure to a first-page footnote,
+corrects the follow-up wording and references, and moves the probe plot to
+Appendix F. The numerical results and diagnostic supplement remain exactly those
+of source/data release v0.4.0. That immutable release retains its original paper
+snapshot; the links above point to the current manuscript text.

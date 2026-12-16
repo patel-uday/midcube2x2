@@ -31,4 +31,4 @@ Use [REPRODUCE.md](REPRODUCE.md) and [CHECKPOINTS.md](CHECKPOINTS.md). The [orig
 
 **[frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0 are complete](experiments/FOLLOWUPS.md).** Their results, analyses, histories and four new checkpoints are included. No training follow-ups remain for this paper. Manuscript revisions can continue. Other unchecked tracker entries are [historical, abandoned, superseded or not pursued](experiments/NOT_PURSUED.md).
 
-Historical tracker interpretations can differ from the [current working manuscript](paper/midcube2x2_paper_v4.10.1.pdf). Read the exact result JSONs and the [availability notes](experiments/ARTIFACT_GAPS.md), rather than treating old notes as established current claims.
+Historical tracker interpretations can differ from the [current working manuscript](paper/midcube2x2_paper_v4.10.2.pdf). Read the exact result JSONs and the [availability notes](experiments/ARTIFACT_GAPS.md), rather than treating old notes as established current claims.

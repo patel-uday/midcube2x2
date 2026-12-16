@@ -37,7 +37,13 @@ if __name__=='__main__':
         try:text=p.read_text(encoding='utf-8')
         except (UnicodeError,OSError):continue
         assert not OLD_NAME.search(text),('obsolete flattened checkpoint name',str(p.relative_to(ROOT)))
-        assert not SHORT_LABEL.search(text),('use full run identifiers',str(p.relative_to(ROOT)))
+        # One historical comment is preserved byte-for-byte in the original training module.
+        # Pin the complete module hash so this cannot hide unrelated naming changes.
+        if p.relative_to(ROOT).as_posix() == 'code/cube2mid_v12/run_experiment.py':
+            import hashlib
+            assert hashlib.sha256(p.read_bytes()).hexdigest() == '0d453e1c08030dfad0738404d12a85f04e551256e8e965fa345287ed1dc74e3a'
+        else:
+            assert not SHORT_LABEL.search(text),('use full run identifiers',str(p.relative_to(ROOT)))
         assert not SHORT_LABEL.search(p.name),('use descriptive public filenames',p.name)
         scanned+=1
     print(f'Checked {scanned} current text files; all {len(expected)} checksum names match the manifest; no obsolete flattened download names.')

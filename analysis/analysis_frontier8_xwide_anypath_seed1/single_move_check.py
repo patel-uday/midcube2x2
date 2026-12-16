@@ -22,12 +22,10 @@ for ck_path in sys.argv[1:]:
             x = torch.from_numpy(mm.encode_inputs(cube2.perms_to_color_ids(A), cube2.perms_to_color_ids(B)))
             logits, _ = m(x)
         P, ok = mm.colors_to_perms(logits.argmax(-1).numpy().astype(np.uint8))
-        okm = np.asarray(ok, bool)
-        valid = np.zeros(len(A), bool)
-        if okm.any():
-            v = cube2.verify_midpoints(T, A[okm], B[okm], P[okm])["midpoint"]
-            valid[okm] = np.asarray(v, bool)
+        parse_ok = np.asarray(ok, bool)
+        checked = cube2.verify_midpoints(T, A, B, P)
+        okm = parse_ok & checked["legal"]
+        valid = okm & checked["midpoint"]
         cA = (P == A).all(1) & okm; cB = (P == B).all(1) & okm
-        dA = np.full(len(A), -1); 
-        if okm.any(): dA[okm] = T.pair_distance(A[okm], P[okm])
-        print(f"  move idx {gi} bucket {S.bucket[gi]}: valid {valid.mean():.3f} legal {okm.mean():.3f} =A {cA.mean():.3f} =B {cB.mean():.3f}  dist(A,out) counts {np.bincount(dA+1).tolist()}")
+        dA = np.where(okm, checked["dAC"], -1)
+        print(f"  move idx {gi} bucket {S.bucket[gi]}: valid {valid.mean():.3f} parse_ok {parse_ok.mean():.3f} legal {okm.mean():.3f} =A {cA.mean():.3f} =B {cB.mean():.3f}  dist(A,out) counts {np.bincount(dA+1).tolist()}")

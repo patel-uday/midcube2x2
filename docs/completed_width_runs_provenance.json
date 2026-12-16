@@ -34,8 +34,8 @@
     {
       "path": "analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check.py",
       "input_sha256": "5a850546ff29fa2b08855a699db50b34e3014b53db7b2c1e201b6f3213840b38",
-      "published_sha256": "cdd6ecaf5e0b422556a6436409e6a5e783a0b9362825078bb13f8cb6292a471d",
-      "change": "Workspace paths made portable in the retained support script; numerical artifacts unchanged."
+      "published_sha256": "fcbc5a0e7a25ce0165bf63c3baee39c651c0cc4980b41f9d45d240a75efd6656",
+      "change": "Portable import path; diagnostic now distinguishes parsing success from exact group legality. Original supplied transcript retained separately; no new inference."
     },
     {
       "path": "figures/fig1_accuracy_by_distance_width.pdf",
@@ -87,12 +87,21 @@
       "path": "results/frontier8_xwide_anypath_seed1/results.json",
       "input_sha256": "b4f36cfbd64ead7fd73e3d0d6bd0f24b71a2cfe4f3df50b31270eff0dc128153",
       "published_sha256": "b4f36cfbd64ead7fd73e3d0d6bd0f24b71a2cfe4f3df50b31270eff0dc128153"
+    },
+    {
+      "path": "analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check_output.txt",
+      "input_sha256": "68872469b32a25c6153e490e8be90e291954b9683bc014a246b9749939d5c740",
+      "published_sha256": "68872469b32a25c6153e490e8be90e291954b9683bc014a246b9749939d5c740"
     }
-  ],
-  "comment_only_training_module_updates": [
-    "code/cube2mid_v12/run_experiment.py"
   ],
   "training_module_ast_unchanged": true,
   "public_naming": "Full run identifiers are used in public documentation and metadata.",
-  "manuscript_update": "Held outside the public release at the author request; previously published paper files unchanged."
+  "manuscript_update": "Held outside the public release at the author request; previously published paper files unchanged.",
+  "original_training_module": {
+    "path": "code/cube2mid_v12/run_experiment.py",
+    "source_archive": "midcube2x2_v12.zip",
+    "source_member": "cube2mid_v12/run_experiment.py",
+    "sha256": "0d453e1c08030dfad0738404d12a85f04e551256e8e965fa345287ed1dc74e3a",
+    "byte_identical": true
+  }
 }

@@ -23,3 +23,5 @@ results that did not exist at their release time.
 The stable checkpoint DOI https://doi.org/10.5281/zenodo.25025578 follows the latest
 dataset version. The separate GitHub-integrated Zenodo record archives source ZIPs.
 Neither artifact DOI is a DOI for the paper.
+
+Source patch v0.3.1 restores the original v12 training module byte-for-byte, adds the author-supplied single-move diagnostic transcript and distinguishes parsing success from exact legality in the standalone diagnostic script. Checkpoint downloads remain in v0.2.2/v0.3.0 and Zenodo dataset version 1.2.0; no checkpoint binary or manuscript file is changed by this patch.

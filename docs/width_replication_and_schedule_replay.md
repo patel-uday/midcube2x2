@@ -18,8 +18,7 @@ optimization differences remain. Two seeds do not estimate a precise success rat
 
 The frontier8_xwide_anypath_seed1 model also scores 706 / 1792 at D1 on the shared held-out sample; this must
 not be hidden by reporting only D8. The supplied draft discusses the single held-out
-move involved. A retained diagnostic script is available, but its original stdout
-was not supplied. See the complete result files and current figures for all distances.
+move involved. The author-supplied [diagnostic output](../analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check_output.txt) is now retained beside the script. Its historical `legal` field measures parsing success, not full group membership; see the diagnostic README for the distinction and the corrected script. See the complete result files and current figures for all distances.
 
 Exact metrics and configs: [completed_width_runs.json](completed_width_runs.json).
 Experiment entries: [T076](../experiments/entries/T076.md),

@@ -1,0 +1,15 @@
+Output of single_move_check.py (Dec 16, 2026), 200 random training-bucket start positions A per single move,
+B = A followed by the move; final-pass output scored. "dist(A,out) counts" = [illegal outputs, outputs equal to A].
+D1 elements: 9 buckets: [9, 5, 2, 0, 1, 0, 8, 5, 1]
+== frontier8_xwide_anypath_seed1_best.pt
+  move idx 12528 bucket 9: valid 0.410 legal 0.415 =A 0.410 =B 0.000  dist(A,out) counts [118, 82]
+  move idx 177072 bucket 5: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 371466 bucket 2: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 1064898 bucket 0: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 2005080 bucket 1: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 2117268 bucket 0: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 2569488 bucket 8: valid 0.990 legal 0.990 =A 0.990 =B 0.000  dist(A,out) counts [2, 198]
+  move idx 2809878 bucket 5: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+  move idx 3316578 bucket 1: valid 1.000 legal 1.000 =A 1.000 =B 0.000  dist(A,out) counts [0, 200]
+== frontier8_wide_anypath_sched1024_seed0_best.pt
+  all 9 moves: valid 1.000 legal 1.000 =A 1.000 (200/200 each)

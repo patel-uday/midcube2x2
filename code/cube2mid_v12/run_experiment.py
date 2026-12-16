@@ -88,7 +88,7 @@ PRESETS = {
     "frontier8_anypath_waypoint3": (dict(d_model=256, n_layers=2, n_heads=8, d_ff=1024, n_loops=8, deep_supervision=True),
                                     dict(curriculum="gated", min_train_d=0, gate_patience=8000, steps=60000,
                                          path_samples=4, waypoint=3)),
-    # v12 (Dec 9): frontier8_wide_anypath_sched1024_seed0. Width 512 (= frontier8_wide_anypath) but distances unlock at the steps where the
+    # v12 (Dec 9): E2. Width 512 (= frontier8_wide_anypath) but distances unlock at the steps where the
     # width-1024 seed-0 run unlocked them (its history.json): D3 1,000 ... D8 10,500, D9 18,500, D10 26,500,
     # D11 34,500. Asks whether width 1024's earlier, higher-learning-rate D8 unlock explains part of its D8 result.
     "frontier8_wide_anypath_sched1024": (dict(d_model=512, n_layers=2, n_heads=8, d_ff=2048, n_loops=8, deep_supervision=True),

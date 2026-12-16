@@ -27,3 +27,5 @@ python scripts/verify_checkpoints.py checkpoints
 
 The publication manifest records hashes for all prepared repository files.
 Metadata consistency checks and AI-assisted audits are not independent human peer review.
+
+Patch release: restored the original v12 training module byte-for-byte from the supplied ZIP, added the author-supplied single-move transcript, and corrected only the standalone diagnostic legality field. Historical numerical JSON and all checkpoint bytes remain unchanged. The transcript contains a summary and is not presented as raw stdout. No new training or inference was run.

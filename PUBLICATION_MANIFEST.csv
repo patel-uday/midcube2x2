@@ -2,13 +2,13 @@ public_path,source,sha256,bytes,notes
 .gitattributes,public release preparation,bbecbde721fb7ef76f0f83d8eeab8f1af4dd3437c0425e7cc0bf9b75924cfad8,102,
 .gitignore,release preparation,848d50577d8683e0530c8f5f10c45fe3deef714d0143cc5f03d8722313676f91,167,
 CHECKPOINTS.md,release preparation,2a218faea9bbcc4ff0d7de228bd64e0a28741ecfff8386a16de1882fa3a6ac08,2463,
-CITATION.cff,v0.4.0 manuscript and diagnostic release,a146754138d00589f6ee8369017c5bcf88332a3e5fe835560282439fc26a8b6b,841,Original model bytes unchanged
+CITATION.cff,Published v0.4.0 Zenodo source-archive metadata,045568d4411844264d0f82174cc805274e53a1f9207788b873d5c6310d30c53a,872,"Source DOI identifies source, not paper or checkpoint data"
 LICENSE,public release preparation,32e858f9e1521e3984924a91b7a997ea0661ee5a8fca0ada570395e25ff606eb,1077,
 LICENSE-RESULTS-CHECKPOINTS.md,public release preparation,5f616e16037b4e5b9a38ef0d0b549f0065ad078648517942352ad2b01356c25c,1277,
 LICENSES/CC-BY-4.0.txt,public release preparation,9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411,18657,
 LICENSING.md,release preparation,3360268d0a89e6e022adf20fe374a16ade44ad7bb14d7736d92456ad439e7032,2026,
 MANIFEST_runs.csv,MANIFEST_runs.csv,2ff8d8ae5c0b17826854b084a10114a1b997d49d4ec12b4be634c762ad140160,8700,
-README.md,v0.4.0 manuscript and diagnostic release,95bb8c6bc12c79a067862f9b95109be81fdb3cee52b7ddd46737e600e4dcdbcc,9967,Original model bytes unchanged
+README.md,Published v0.4.0 Zenodo source-archive metadata,fd37e2a4dff2437078171e012e084b374a30edc9c24f4df69d8e9a6f50365d57,10275,"Source DOI identifies source, not paper or checkpoint data"
 REPRODUCE.md,v0.4.0 manuscript and diagnostic release,77bdd11ad2089ffc7415c0840f86e8f957886b116733c68567ec9b7743d56292,5827,Original model bytes unchanged
 SHA256SUMS.txt,public release preparation,946b3e4c25fc1e656bd813a9fb10e4ca020a84a2eb5f2ea60085d1dfad76178c,4046,
 START_HERE.md,v0.4.0 manuscript and diagnostic release,4b67a4e741c2196aeb6676f41d5317fc913cc0d36b4a05f28263866fb10dcfed,3499,Original model bytes unchanged
@@ -529,6 +529,7 @@ docs/NOTEBOOK_ARCHIVE_PROVENANCE.json,public release preparation,9f61d3d95ce36cf
 docs/NOTEBOOK_CLEANUP.json,release preparation,632d0b7105f5082cd935449199d953bc2a2343f55b1ae77e41a8b7a6eadc587b,1990,
 docs/PUBLIC_RELEASE.md,public release preparation,86215d1c4775d4a76de6d0ecf24b877d2a96f0b7c2257c483efd92068547b2c8,4333,
 docs/RELEASE_VERIFICATION.md,public release preparation,09bc4e4fe0459591c38b831738b65edf94a46050a90e0326f0f4a9f61f5cfdbc,1974,
+docs/SAVED_CHECKPOINT_SOURCE_ARCHIVE.json,Published v0.4.0 Zenodo source-archive metadata,5314a71e004584579f2df9d3fd69725d9a3315da3d658c2e1b7fc58c338f59b3,581,"Source DOI identifies source, not paper or checkpoint data"
 docs/VALIDATION.md,public release preparation,c29ea1170421e1fac5f387ca71f5ae65b9f74d3924417950bab42ca842a98136,2176,
 docs/ZENODO_CHECKPOINT_ARCHIVE.json,public release preparation,33dd161c30f665496ce85a15d6f85f55394db22d24f7edbba30644c6ff7875fa,7222,
 docs/completed_width_runs.json,public release preparation,34465440a23a6432708b60a0fd59728cbe8161f9487360e10cc4fadeffaa9d7a,6766,

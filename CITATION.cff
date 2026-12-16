@@ -7,6 +7,7 @@ authors:
     given-names: Uday Kiranbhai
 repository-code: "https://github.com/patel-uday/midcube2x2"
 version: "0.4.0"
+doi: "10.5281/zenodo.25307596"
 date-released: "2026-12-16"
 license: MIT
 url: "https://github.com/patel-uday/midcube2x2"

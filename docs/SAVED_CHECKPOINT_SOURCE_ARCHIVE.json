@@ -1,0 +1,10 @@
+{
+  "source_version": "v0.4.0",
+  "source_commit": "34ca70db2e5b284815743bfcf6ba44c8a98ecc8b",
+  "source_doi": "10.5281/zenodo.25307596",
+  "source_record": "https://zenodo.org/records/25307596",
+  "source_archive_contents": "Repository snapshot; no large cached-logit supplement or checkpoint weights",
+  "diagnostic_cache_asset": "https://github.com/patel-uday/midcube2x2/releases/download/v0.4.0/diagnostic_supplement_v4.10.1.zip",
+  "diagnostic_cache_sha256": "e7651b20790e291c55c30cb15bb094486c6634bfc77e7e9952229f47a35e7146",
+  "checkpoint_dataset_unchanged": true
+}

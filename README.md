@@ -1,10 +1,10 @@
 # Geodesic Midpoints Without Search
 
-Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube**, by Uday Kiranbhai Patel, an undergraduate student at Arizona State University.
+Research code and archived results for **Width-Dependent Frontiers of Looped Transformers on the 2Ã—2Ã—2 Rubik's Cube**, by Uday Kiranbhai Patel, an undergraduate student at Arizona State University.
 
 **Independent research:** The author conducted this work independently and paid for the compute. ASU is listed as the author's student affiliation; it did not fund or sponsor this project, and this repository does not represent an official ASU publication or endorsement.
 
-**Find the work:** [Start here](START_HERE.md) · [Completed experiments and activities](experiments/COMPLETED.md) · [All tracker entries](experiments/README.md) · [Code-version guide](code/README.md) · [Notebook history](notebooks/README.md)
+**Find the work:** [Start here](START_HERE.md) Â· [Completed experiments and activities](experiments/COMPLETED.md) Â· [All tracker entries](experiments/README.md) Â· [Code-version guide](code/README.md) Â· [Notebook history](notebooks/README.md)
 
 The repository is organized around the author's experiment tracker. Each entry links its question to the retained code/notebook, results, analyses, and model downloads. **frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0 are complete, and their results and artifacts are included. No training follow-ups remain for this paper.** Other unchecked ideas are historical or not pursued, not a future-work checklist.
 
@@ -47,7 +47,7 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 | `code/cube2mid_v11/` | Main completed-paper training and evaluation presets |
 | `code/cube2mid_v12/` | v11 plus the completed fixed-unlock-schedule intervention for frontier8_wide_anypath_sched1024_seed0 |
 | `code/README.md` | Version-by-version history and expanded source from the code archives |
-| `code/cube2mid_v2/` … `v10/` | Earlier research modules, notebook builders and historical support files |
+| `code/cube2mid_v2/` â€¦ `v10/` | Earlier research modules, notebook builders and historical support files |
 | `notebooks/` | Five top-level historical notebooks, plus three additional archived source revisions; outputs and nonessential runtime metadata removed |
 | `experiments/` | All 85 tracker entries, separated by completion/activity type, with linked evidence and models |
 | `results/` | Archived results, curriculum histories, and compact per-pair arrays |
@@ -94,3 +94,10 @@ decoder validation, copy-A controls, Hamming/MAP overlap and individual rescue
 geometry. It is a release asset because the full caches/BFS data do not belong
 in Git history. It contains no new trained weights. External constrained decoding
 is separated from direct search-free network accuracy throughout the paper.
+
+
+The [Zenodo v0.4.0 source archive](https://doi.org/10.5281/zenodo.25307596)
+preserves the repository snapshot. It contains the named manuscript, code and
+small results. The large cached-logit/BFS supplement is the separately checksummed
+GitHub release asset linked above; it is not inside the Zenodo source ZIP. The
+existing checkpoint dataset and its DOI are separate and unchanged.

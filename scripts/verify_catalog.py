@@ -12,13 +12,17 @@ if __name__=='__main__':
     assert len(entries)==85
     assert len({r['tracker_id'] for r in entries})==85
     assert sum(r['tracker_done'] for r in entries)==68
+    assert sum(r['completion_confirmed'] for r in entries)==70
     expected_models={m['download_url'] for m in json.loads((ROOT/'checkpoints_manifest.json').read_text())}
     for row in entries:
         assert row['tracker_done']==(row['tracker_done_original'].strip().lower() in {'true','done'})
-        if not row['tracker_done']:
+        assert row['completion_confirmed']==(row['tracker_done'] or row['tracker_id'] in {76,81})
+        if not row['completion_confirmed']:
             assert row['status']!='completed'
-        if row['status'].startswith('follow-up'):
-            assert row['tracker_id'] in {76,81}
+        assert not row['status'].startswith('follow-up'),row['id']
+        if row['tracker_id'] in {76,81}:
+            assert row['status']=='completed' and row['run_id'] and row['checkpoint_assets']
+            assert '2026-12-16' in row['completion_evidence']
         for name in row['artifact_paths']:
             assert (ROOT/name).exists(),(row['id'],name)
         for model in row['checkpoint_assets']:
@@ -42,4 +46,4 @@ if __name__=='__main__':
             assert (p.parent/target).exists(),(str(p.relative_to(ROOT)),target)
             links+=1
     print(f'Verified {len(entries)} tracker records, all {len(principal)} principal run mappings, exact linked counts, model URLs and {links} internal navigation links.')
-    print('Only tracker IDs 76 and 81 (E1/E2) are remaining experimental follow-ups. No training was performed.')
+    print('frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 completion is artifact-confirmed; 70 complete activities, original 68 tracker checkboxes preserved. No training follow-ups remain. No training was performed.')

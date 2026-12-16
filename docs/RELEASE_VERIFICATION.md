@@ -1,35 +1,25 @@
-# Checkpoint-release verification
+# Current artifact release
 
-Checked on 9 December 2026 using the GitHub API and an anonymous checkpoint download:
+The v0.3.0 update adds the four completed frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 checkpoint artifacts plus their
+results, histories, analyses and updated figures. The previously published paper files are unchanged.
+The current checkpoint manifest contains 40 files: 36 unchanged v0.2.2 assets and
+four new v0.3.0 assets. The new checkpoint archive is Zenodo version 1.2.0,
+[10.5281/zenodo.25300387](https://doi.org/10.5281/zenodo.25300387). No checkpoint binary was rewritten during packaging.
 
-- `v0.1.0` is a **published, non-draft release** containing **36 `.pt` files**.
-- All 36 checkpoint sizes and GitHub-provided SHA-256 digests matched the local original files and `checkpoints_manifest.json`.
-- An anonymous download of a checkpoint succeeded and matched its expected SHA-256.
-- `v0.2.0` is a separate published source/catalog correction release. Its lack of checkpoint assets is intentional; model URLs continue to point to v0.1.0.
-- `v0.2.1` contains licensing/metadata/availability updates. It does not introduce new experimental outcomes or change the model bytes.
+All canonical model names, byte counts and SHA-256 values are recorded in
+`checkpoints_manifest.json` and `SHA256SUMS.txt`. The publication workflow checks
+GitHub asset digests, Zenodo file checksums and an anonymous download before completion.
+Run `python scripts/verify_artifact_naming.py --zenodo` to repeat metadata checks.
 
-Links: [all releases](https://github.com/patel-uday/midcube2x2/releases), [model assets](https://github.com/patel-uday/midcube2x2/releases/tag/v0.1.0), [manifest](../checkpoints_manifest.json).
+## Historical snapshots
 
-Some page summaries omit release details. Use the actual release/API and a checksum rather than inferring a broken download from the absence of sidebar text.
+v0.1.0 is the original 36-model GitHub release; v0.2.2 publishes those same model
+bytes with descriptive early-experiment filenames. Source/catalog releases
+v0.2.0–v0.2.3 explain the earlier organization/licensing/paper-link updates.
+The initial Zenodo versions 1.0.0 and 1.1.0 contain the preceding 36-model snapshot.
+Those versions remain historical rather than being silently rewritten to include
+results that did not exist at their release time.
 
-The author-approved CC BY 4.0 notice applies to the original model assets; the license notice may appear alongside the 36 model files without changing the model count. The original hashes are preserved.
-
-## Current filenames (v0.2.2)
-
-The current v0.2.2 release contains the same 36 model artifacts, with nine author-supplied descriptive filenames. All 36 server SHA-256 digests and sizes were checked against the originals. The current manifest and experiment catalog link to v0.2.2. Historical v0.1.0 downloads remain unchanged and available.
-
-## Naming audit and v4.5 availability links
-
-The current Zenodo version 1.1.0 checksum file was downloaded and compared with
-all 36 model names and hashes. It matches exactly. Its manifest no longer includes
-obsolete compatibility-name fields. All five current Zenodo support files and
-the current repository text files were checked for obsolete flattened download
-filenames. Historical run-directory paths remain factual provenance.
-
-The original Zenodo version 1.0.0 preserves its original filenames and matching
-checksum file. Use the current archive or stable all-versions link for downloads.
-The current v4.5 PDF/source in this repository link to the stable archive DOI,
-checkpoint version 1.1.0 and GitHub model release v0.2.2. Previous manuscript and
-source snapshots are historical, not current download instructions.
-
-Run `python scripts/verify_artifact_naming.py --zenodo` to repeat the metadata checks.
+The stable checkpoint DOI https://doi.org/10.5281/zenodo.25025578 follows the latest
+dataset version. The separate GitHub-integrated Zenodo record archives source ZIPs.
+Neither artifact DOI is a DOI for the paper.

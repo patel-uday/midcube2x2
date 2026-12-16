@@ -1,8 +1,8 @@
-# Remaining follow-ups: E1 and E2 only
+# Completed final experiments: frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0
 
-The author intends to conclude this paper after these two follow-ups and manuscript/release updates. Neither is counted as completed in the supplied tracker; no outcome is included here. This catalog does not infer whether a cloud run has since started.
+Both experiments are complete and their results, histories, analyses and checkpoints are included. No training follow-ups remain for this paper. Manuscript revisions can continue. The original tracker checkboxes predate these outcomes and are preserved as historical data.
 
 | ID | Experiment / activity | Status | Evidence |
 |---|---|---|---|
-| [T076](entries/T076.md) | E1: Width 1024, second seed (seed 1) - repeatability of the headline | follow-up; results not included | Linked files |
-| [T081](entries/T081.md) | E2: Width 512 replaying the width-1024 unlock schedule | follow-up; results not included | Linked files |
+| [T076](entries/T076.md) | frontier8_xwide_anypath_seed1: Width 1024, second seed (seed 1) - repeatability of the headline | completed | Linked files |
+| [T081](entries/T081.md) | frontier8_wide_anypath_sched1024_seed0: Width 512 replaying the width-1024 unlock schedule | completed | Linked files |

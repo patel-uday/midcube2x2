@@ -10,7 +10,7 @@ The first publication reviewed four loose notebook files and failed to inventory
 - Thirty-nine `.pt` files in the folder: pickle metadata strings inspected without executing pickle payloads; large tensor payloads were not interpreted as text.
 - Text/source/log files scanned for common credential patterns and private home paths. Detected webhook URL matches were example placeholders. Private paths and operational logs remain excluded/generalized in the public copy.
 - PDF text and metadata extracted/scanned; DOCX XML scanned; NumPy archive array names/shapes/dtypes inspected with pickle disabled; safetensors headers inspected; PNG readability checked. This is not visual certification of every page/image or a proof against every possible sensitive string.
-- One old file named `paper_v3_latex_source.zip` is not a readable ZIP. This exception is recorded; it is not silently counted as successfully inspected. The current v4.4 source ZIP is readable and published.
+- One old file named `paper_v3_latex_source.zip` is not a readable ZIP. This exception is recorded; it is not silently counted as successfully inspected. The v4.4 source ZIP was readable at the initial audit; the previously published source folders remain available and the next manuscript revision is pending.
 
 The exact folder includes backups, duplicated code/workspaces, private conversations, compiled caches and operational/session logs. They were inventoried but are not all appropriate public research artifacts. Publication is therefore a curated, documented selection rather than an indiscriminate upload of every local file.
 
@@ -20,4 +20,4 @@ The [notebook provenance](NOTEBOOK_ARCHIVE_PROVENANCE.json) records every retain
 
 The [tracker catalog](../experiments/README.md) links completed work to available code, results, analyses and models. [Availability notes](../experiments/ARTIFACT_GAPS.md) distinguish exact original evidence from related later checks, missing generated arrays and private historical notes. A tracker completion flag is never used to fabricate an absent artifact.
 
-No claim is made that every file ever present on a remote cloud machine survives in this local snapshot. No new training was performed. The author intends to finish the current study after E1/E2 and final manuscript/release updates, not to perform every unchecked historical idea.
+No claim is made that every file ever present on a remote cloud machine survives in this local snapshot. No new training was performed. frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 are now complete; final manuscript revisions may continue. Unchecked historical ideas are not an additional experiment agenda.

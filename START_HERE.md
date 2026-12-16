@@ -12,7 +12,7 @@ The [full catalog](experiments/README.md) preserves all 85 tracker entries. The 
 
 ## Find a particular scientific question
 
-- **Does larger width move the boundary?** [First 512 run, T015](experiments/entries/T015.md), [second 512 run, T061](experiments/entries/T061.md), [1024 run, T067](experiments/entries/T067.md).
+- **Does larger width move the boundary?** [First 512 run, T015](experiments/entries/T015.md), [second 512 run, T061](experiments/entries/T061.md), [1024 seed 0, T067](experiments/entries/T067.md), [1024 seed 1, T076](experiments/entries/T076.md), [512 schedule replay, T081](experiments/entries/T081.md).
 - **Do more passes help?** [Five-pass comparison, T016](experiments/entries/T016.md), [12 passes, T031](experiments/entries/T031.md).
 - **Does supervision or the loss matter?** [Last-pass-only supervision, T022](experiments/entries/T022.md), [any-path labels, T034](experiments/entries/T034.md), [no distance loss, T058](experiments/entries/T058.md).
 - **Is the answer's position relative to A important?** [Ceiling labels, T057](experiments/entries/T057.md), [replication, T065](experiments/entries/T065.md), [blank start, T066](experiments/entries/T066.md), [waypoints, T068](experiments/entries/T068.md).
@@ -29,6 +29,6 @@ Use [REPRODUCE.md](REPRODUCE.md) and [CHECKPOINTS.md](CHECKPOINTS.md). The [orig
 
 ## Remaining work versus old ideas
 
-**Only [E1 and E2](experiments/FOLLOWUPS.md) remain as experimental follow-ups for this paper.** The author intends to conclude this study after those results and final manuscript/release updates. Other unchecked tracker entries are [historical, abandoned, superseded or not pursued](experiments/NOT_PURSUED.md), not instructions or promises to conduct them.
+**[frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0 are complete](experiments/FOLLOWUPS.md).** Their results, analyses, histories and four new checkpoints are included. No training follow-ups remain for this paper. Manuscript revisions can continue. Other unchecked tracker entries are [historical, abandoned, superseded or not pursued](experiments/NOT_PURSUED.md).
 
-Historical tracker interpretations can differ from the [current working draft](paper/midcube2x2_paper_v4.4.pdf). Read the exact result JSONs and the [availability notes](experiments/ARTIFACT_GAPS.md), rather than treating old notes as established current claims.
+Historical tracker interpretations can differ from the [previously published working draft, pending revision](paper/midcube2x2_paper_v4.5.pdf). Read the exact result JSONs and the [availability notes](experiments/ARTIFACT_GAPS.md), rather than treating old notes as established current claims.

@@ -1,0 +1,70 @@
+{
+ "frontier8_wide_anypath_sched1024_seed0_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 799,
+   "true_midpoint": 799,
+   "waypoint3": 799,
+   "top_ab": [
+    [
+     "3,3",
+     799
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 746,
+   "true_midpoint": 746,
+   "waypoint3": 746,
+   "top_ab": [
+    [
+     "3,4",
+     746
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 14,
+   "true_midpoint": 14,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "4,4",
+     14
+    ]
+   ]
+  },
+  "9": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "10": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "11": {
+   "n": 800,
+   "legal": 34,
+   "true_midpoint": 33,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "5,6",
+     33
+    ],
+    [
+     "6,8",
+     1
+    ]
+   ]
+  }
+ }
+}

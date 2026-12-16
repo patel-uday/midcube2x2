@@ -1,11 +1,11 @@
 # Experiment and research-activity index
 
-This is a navigation map derived from the author's experiment tracker, not a new list of work to perform. **Only E1 and E2 remain as follow-ups for this paper.** Other unchecked ideas are historical, abandoned, superseded or not pursued. No training is launched by this index.
+This is a navigation map derived from the author's experiment tracker, not a new list of work to perform. **frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0 are complete and their artifacts are included. No training follow-ups remain for this paper.** Other unchecked ideas are historical, abandoned, superseded or not pursued. No training is launched by this index.
 
-The supplied tracker has 85 rows: 68 checked and 17 unchecked. Checked rows include training runs, analyses, literature checks and manuscript work; **68 does not mean 68 independently trained models**. Checkbox completion and public artifact availability are recorded separately. Historical notes are not necessarily current scientific conclusions.
+The supplied tracker has 85 rows: 68 checked and 17 unchecked. frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 were completed after that tracker snapshot, giving 70 activities with confirmed completion while preserving the original checkbox values. These include training, analyses, literature checks and manuscript work, not 70 independently trained models. Historical notes are not necessarily current scientific conclusions.
 
 - [Completed entries only](COMPLETED.md)
-- [E1 and E2 only](FOLLOWUPS.md)
+- [Completed final experiments: frontier8_xwide_anypath_seed1 and frontier8_wide_anypath_sched1024_seed0](FOLLOWUPS.md)
 - [Not pursued / superseded history](NOT_PURSUED.md)
 - [Artifact gaps and private-note exclusions](ARTIFACT_GAPS.md)
 - [Code-version history](../code/README.md)
@@ -77,6 +77,7 @@ Open an entry to see its question, original tracker ID/status, code or notebook,
 | [T051](entries/T051.md) | Width 192, second seed (seed 1) | completed | Linked files |
 | [T061](entries/T061.md) | Second width-512 seed, or width 1024 | completed | Linked files |
 | [T067](entries/T067.md) | Width 1024: any-path, 8 passes, ~25M parameters (seed 0) | completed | Linked files |
+| [T076](entries/T076.md) | frontier8_xwide_anypath_seed1: Width 1024, second seed (seed 1) - repeatability of the headline | completed | Linked files |
 
 ## Not pursued in this paper
 
@@ -106,6 +107,7 @@ Open an entry to see its question, original tracker ID/status, code or notebook,
 | [T065](entries/T065.md) | Label test, second seed (seed 1) | completed | Linked files |
 | [T066](entries/T066.md) | Blank-start control: output slots start empty instead of as a copy of A (floor labels, width 256, any-path) | completed | Linked files |
 | [T068](entries/T068.md) | Waypoint test (Stage 1, exploratory): answer 3 moves from A at distances 8-11 (width 256, any-path, gated; D8 target 3 from A, 5 from B; D1-7 unchanged) | completed | Linked files |
+| [T081](entries/T081.md) | frontier8_wide_anypath_sched1024_seed0: Width 512 replaying the width-1024 unlock schedule | completed | Linked files |
 
 ## Writing, review and release history
 
@@ -128,13 +130,6 @@ Open an entry to see its question, original tracker ID/status, code or notebook,
 | [T077](entries/T077.md) | Paper v4.0: rewrite around a width-dependent wall | completed | Linked files |
 | [T078](entries/T078.md) | Paper v4.1-v4.2: review pass | completed | Linked files |
 | [T079](entries/T079.md) | Paper v4.3: external audit handoff (C1-C14, W1-W5) | completed | Linked files |
-| [T080](entries/T080.md) | Release folder for GitHub and Zenodo | historical release task; GitHub published, Zenodo not claimed | Linked files |
+| [T080](entries/T080.md) | Release folder for GitHub and Zenodo | historical release-planning entry; current artifacts are published | Linked files |
 | [T085](entries/T085.md) | Paper v4.4: 13-point wording checklist | completed | Linked files |
-
-## Remaining follow-ups: E1 and E2 only
-
-| ID | Experiment / activity | Status | Evidence |
-|---|---|---|---|
-| [T076](entries/T076.md) | E1: Width 1024, second seed (seed 1) - repeatability of the headline | follow-up; results not included | Linked files |
-| [T081](entries/T081.md) | E2: Width 512 replaying the width-1024 unlock schedule | follow-up; results not included | Linked files |
 

@@ -13,9 +13,9 @@ Most later experiments were launched as Python presets rather than separate note
 | [v7](cube2mid_v7/) | Twelve-pass comparison |
 | [v8](cube2mid_v8/) | No curriculum, no distance loss, ceiling labels, and subsequent seed runs |
 | [v9](cube2mid_v9/) | Blank-output-start control |
-| [v10](cube2mid_v10/) | Width-1024 run and E1 replication recipe |
+| [v10](cube2mid_v10/) | Width-1024 run and frontier8_xwide_anypath_seed1 replication recipe |
 | [v11](cube2mid_v11/) | Three-move waypoint intervention |
-| [v12](cube2mid_v12/) | Fixed unlock schedule for E2; completed result not included |
+| [v12](cube2mid_v12/) | Fixed unlock schedule for frontier8_wide_anypath_sched1024_seed0; completed results linked in T081 |
 
 The table summarizes use, not a proof that every file in one archive was first introduced in that version. The supplied tracker reports provenance; numerical result files and checkpoint metadata remain the evidence for actual configurations. Check the experiment entry's availability notes where the original script/version is not retained exactly.
 

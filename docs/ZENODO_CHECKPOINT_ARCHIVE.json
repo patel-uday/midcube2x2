@@ -1,19 +1,44 @@
 {
-  "doi": "10.5281/zenodo.25026270",
+  "doi": "10.5281/zenodo.25300387",
   "concept_doi": "10.5281/zenodo.25025578",
-  "url": "https://doi.org/10.5281/zenodo.25026270",
-  "record_url": "https://zenodo.org/records/25026270",
+  "url": "https://doi.org/10.5281/zenodo.25300387",
+  "record_url": "https://zenodo.org/records/25300387",
   "record_type": "checkpoint dataset",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "CC-BY-4.0",
-  "checkpoint_count": 36,
-  "excludes": [
-    "E1 second width-1024 seed",
-    "E2 width-512 curriculum replay"
+  "checkpoint_count": 40,
+  "includes_completed_runs": [
+    "frontier8_xwide_anypath_seed1",
+    "frontier8_wide_anypath_sched1024_seed0"
   ],
   "files_verified_against_original_hashes": true,
-  "previous_version_doi": "10.5281/zenodo.25025579",
+  "previous_version_doi": "10.5281/zenodo.25026270",
   "files": [
+    {
+      "name": "README.md",
+      "bytes": 2165,
+      "checksum": "0a9f293aa91089cf044038baa9585580"
+    },
+    {
+      "name": "frontier8_xwide_anypath_seed1_last.pt",
+      "bytes": 303142447,
+      "checksum": "7180a8d50a4be4c01796caffbc01def5"
+    },
+    {
+      "name": "frontier8_xwide_anypath_seed1_best.pt",
+      "bytes": 303142447,
+      "checksum": "68c451c2cfa20655d31227eeeb14ac4e"
+    },
+    {
+      "name": "checkpoints_manifest.json",
+      "bytes": 20090,
+      "checksum": "6493cb1ad4f29284bb1b61f9cc35dba4"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 4046,
+      "checksum": "987df1738fd815a59fa3111ddcbc140d"
+    },
     {
       "name": "memorize_d7_K1000_seed0_last.pt",
       "bytes": 19184713,
@@ -23,11 +48,6 @@
       "name": "control_sn_seed0_last.pt",
       "bytes": 57218355,
       "checksum": "246553a185ffd29f45664fd9a5c7c42b"
-    },
-    {
-      "name": "distance_only_seed0_last.pt",
-      "bytes": 19170883,
-      "checksum": "200d0dea9c971386540c9a62e465181e"
     },
     {
       "name": "baseline_seed0_best.pt",
@@ -50,21 +70,6 @@
       "checksum": "4b916a3083217b0d193a74bf111346a1"
     },
     {
-      "name": "frontier8_wide_anypath_seed1_best.pt",
-      "bytes": 76096303,
-      "checksum": "ba0ec970c476cb41f00f4f10b88f85a3"
-    },
-    {
-      "name": "frontier8_anypath_blank_seed0_best.pt",
-      "bytes": 19196271,
-      "checksum": "4d5045a97c867e5003ea4f92f807cb2a"
-    },
-    {
-      "name": "frontier5_seed0_best.pt",
-      "bytes": 19187311,
-      "checksum": "205f7be9a4b2a5d63c8c9fcd7690c420"
-    },
-    {
       "name": "frontier8_anypath_waypoint3_seed0_last.pt",
       "bytes": 19196783,
       "checksum": "01c5721cb7afd034f985c7ebf7fe9632"
@@ -80,26 +85,6 @@
       "checksum": "3911051458c422d61125c2bdb84446fd"
     },
     {
-      "name": "frontier8_mid_anypath_seed1_best.pt",
-      "bytes": 10869039,
-      "checksum": "9f79e460e2cbb4251a32e76b3a7cb6aa"
-    },
-    {
-      "name": "frontier12_anypath_seed0_best.pt",
-      "bytes": 19208751,
-      "checksum": "10059f1c78574465d46ce2f33efeb5e6"
-    },
-    {
-      "name": "frontier8_anypath_seed1_best.pt",
-      "bytes": 19196207,
-      "checksum": "4e3e0db2010ec5b1e987f0705ff91a31"
-    },
-    {
-      "name": "frontier8_anypath_seed0_best.pt",
-      "bytes": 19196207,
-      "checksum": "5f44f446dacd75ec1807340f66540cc9"
-    },
-    {
       "name": "long_d8_seed0_best.pt",
       "bytes": 6399869,
       "checksum": "c03bb3d1220092c6f106807699b59fe0"
@@ -108,16 +93,6 @@
       "name": "frontier8_anypath_nocurr_seed0_best.pt",
       "bytes": 19195631,
       "checksum": "f2e3db92b07929997c37e0cab8ca4ea0"
-    },
-    {
-      "name": "frontier8_small_anypath_seed0_best.pt",
-      "bytes": 4901807,
-      "checksum": "d55d4cc9c72a2010b9019560e5141c09"
-    },
-    {
-      "name": "frontier8_seed0_best.pt",
-      "bytes": 19196591,
-      "checksum": "9000b5471027bec362f3dedd19031be3"
     },
     {
       "name": "frontier8_tiny_anypath_seed1_best.pt",
@@ -140,49 +115,14 @@
       "checksum": "a716b1351a058bdcb38e04782dee3571"
     },
     {
-      "name": "control_pancake_seed0_best.pt",
-      "bytes": 57110967,
-      "checksum": "f0012e3210dc8078d07267da749129df"
-    },
-    {
-      "name": "frontier8_anypath_ceil_seed1_best.pt",
-      "bytes": 19196143,
-      "checksum": "84fe990d49e5ea1df2ab11aff38524c9"
-    },
-    {
-      "name": "frontier8_tiny_anypath_seed0_best.pt",
-      "bytes": 1293551,
-      "checksum": "2d3cb4378a23f04ba7502b8e7f72cb30"
-    },
-    {
       "name": "frontier8_small_anypath_seed1_best.pt",
       "bytes": 4901807,
       "checksum": "0ea868db2f1b493cae0824ef9eedcea2"
     },
     {
-      "name": "frontier8_seed1_best.pt",
-      "bytes": 19196143,
-      "checksum": "6f1162a933dbb164d486f74e578596bf"
-    },
-    {
-      "name": "frontier8_wide_anypath_seed0_best.pt",
-      "bytes": 76095983,
-      "checksum": "8e96d9f2dbd211c23e776218df65ccf4"
-    },
-    {
-      "name": "LICENSE-RESULTS-CHECKPOINTS.md",
-      "bytes": 1210,
-      "checksum": "b3c84ab070277eb7df0778fa94809265"
-    },
-    {
       "name": "CC-BY-4.0.txt",
       "bytes": 18657,
       "checksum": "2ab724713fdaf49e4523c4503bfd068d"
-    },
-    {
-      "name": "frontier8_xwide_anypath_seed0_best.pt",
-      "bytes": 303141999,
-      "checksum": "b8be50ddfd781abb38e8342417d6e92f"
     },
     {
       "name": "long_d7_seed0_last.pt",
@@ -195,6 +135,26 @@
       "checksum": "3f22a432940431b1cddff009782da255"
     },
     {
+      "name": "distance_only_seed0_last.pt",
+      "bytes": 19170883,
+      "checksum": "200d0dea9c971386540c9a62e465181e"
+    },
+    {
+      "name": "frontier8_wide_anypath_seed1_best.pt",
+      "bytes": 76096303,
+      "checksum": "ba0ec970c476cb41f00f4f10b88f85a3"
+    },
+    {
+      "name": "frontier8_anypath_seed1_best.pt",
+      "bytes": 19196207,
+      "checksum": "4e3e0db2010ec5b1e987f0705ff91a31"
+    },
+    {
+      "name": "frontier8_xwide_anypath_seed0_best.pt",
+      "bytes": 303141999,
+      "checksum": "b8be50ddfd781abb38e8342417d6e92f"
+    },
+    {
       "name": "memorize_d7_K10000_seed0_last.pt",
       "bytes": 19184855,
       "checksum": "5427875836c9fd0ac9171029b853d297"
@@ -205,19 +165,84 @@
       "checksum": "205fd0a042ea966a3f6f36f3fb822e74"
     },
     {
-      "name": "checkpoints_manifest.json",
-      "bytes": 17570,
-      "checksum": "ba112f942abdb144b67959a4436ba9a4"
+      "name": "frontier8_anypath_blank_seed0_best.pt",
+      "bytes": 19196271,
+      "checksum": "4d5045a97c867e5003ea4f92f807cb2a"
     },
     {
-      "name": "README.md",
-      "bytes": 1326,
-      "checksum": "012cef5029cfed40bab77dc840b6dfef"
+      "name": "frontier5_seed0_best.pt",
+      "bytes": 19187311,
+      "checksum": "205f7be9a4b2a5d63c8c9fcd7690c420"
     },
     {
-      "name": "SHA256SUMS.txt",
-      "bytes": 3608,
-      "checksum": "96330e6e6057832cca0b26b76944a358"
+      "name": "frontier8_mid_anypath_seed1_best.pt",
+      "bytes": 10869039,
+      "checksum": "9f79e460e2cbb4251a32e76b3a7cb6aa"
+    },
+    {
+      "name": "frontier12_anypath_seed0_best.pt",
+      "bytes": 19208751,
+      "checksum": "10059f1c78574465d46ce2f33efeb5e6"
+    },
+    {
+      "name": "frontier8_anypath_seed0_best.pt",
+      "bytes": 19196207,
+      "checksum": "5f44f446dacd75ec1807340f66540cc9"
+    },
+    {
+      "name": "frontier8_small_anypath_seed0_best.pt",
+      "bytes": 4901807,
+      "checksum": "d55d4cc9c72a2010b9019560e5141c09"
+    },
+    {
+      "name": "frontier8_seed0_best.pt",
+      "bytes": 19196591,
+      "checksum": "9000b5471027bec362f3dedd19031be3"
+    },
+    {
+      "name": "control_pancake_seed0_best.pt",
+      "bytes": 57110967,
+      "checksum": "f0012e3210dc8078d07267da749129df"
+    },
+    {
+      "name": "frontier8_tiny_anypath_seed0_best.pt",
+      "bytes": 1293551,
+      "checksum": "2d3cb4378a23f04ba7502b8e7f72cb30"
+    },
+    {
+      "name": "frontier8_anypath_ceil_seed1_best.pt",
+      "bytes": 19196143,
+      "checksum": "84fe990d49e5ea1df2ab11aff38524c9"
+    },
+    {
+      "name": "frontier8_seed1_best.pt",
+      "bytes": 19196143,
+      "checksum": "6f1162a933dbb164d486f74e578596bf"
+    },
+    {
+      "name": "frontier8_wide_anypath_seed0_best.pt",
+      "bytes": 76095983,
+      "checksum": "8e96d9f2dbd211c23e776218df65ccf4"
+    },
+    {
+      "name": "frontier8_wide_anypath_sched1024_seed0_last.pt",
+      "bytes": 76096495,
+      "checksum": "03f53a2b2a5abd1fd0fd71a98c17beef"
+    },
+    {
+      "name": "frontier8_wide_anypath_sched1024_seed0_best.pt",
+      "bytes": 76096495,
+      "checksum": "a0f49c63f5426776fb7c14e0e6a7ce32"
+    },
+    {
+      "name": "LICENSE-RESULTS-CHECKPOINTS.md",
+      "bytes": 1330,
+      "checksum": "90b1a291b7521c26b648f09b4e622abf"
+    },
+    {
+      "name": "completed_width_runs.json",
+      "bytes": 6766,
+      "checksum": "b52cac7ff2039686787693e45031f09b"
     }
   ]
 }

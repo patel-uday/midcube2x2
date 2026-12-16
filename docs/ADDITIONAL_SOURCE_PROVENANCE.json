@@ -644,11 +644,11 @@
     "content": "Original text"
   },
   {
-    "public_path": "code/cube2mid_v12/RUN_E1_E2.md",
+    "public_path": "code/cube2mid_v12/RUN_COMPLETED_WIDTH_RUNS.md",
     "archive": "midcube2x2_v12.zip",
-    "member": "cube2mid_v12/RUN_E1_E2.md",
     "original_sha256": "eb40ce8ecf37e5fb717e15d4666925a27862ebe3f3906d09a80a4185d846b5c4",
-    "content": "Private paths/example webhook URLs generalized; historical documentation labelled"
+    "content": "Private paths/example webhook URLs generalized; historical documentation labelled",
+    "member_lookup": "Identify the original archive member by original_sha256; the public documentation file was renamed to describe its runs."
   },
   {
     "public_path": "code/cube2mid_v12/midpoint_model.py",

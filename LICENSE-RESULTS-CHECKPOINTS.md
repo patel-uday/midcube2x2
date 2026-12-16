@@ -12,6 +12,6 @@ For attribution, identify the author and project, retain supplied notices, link 
 
 > Uday Kiranbhai Patel, midcube2x2 research results/checkpoints, https://github.com/patel-uday/midcube2x2, CC BY 4.0. [Describe changes, if any.]
 
-This includes the original checkpoint files distributed as assets of the v0.1.0 release, including their retained training metadata/optimizer state where present. It does not change their bytes or checksums.
+This includes the original checkpoint files distributed in v0.1.0 and later reported checkpoint artifacts listed in the current manifest, including their retained training metadata/optimizer state where present. Applying the license does not change their bytes or checksums.
 
 Software is separately MIT-licensed. The paper/manuscript's licensing status is unchanged. Third-party material retains its own notices. See [LICENSING.md](LICENSING.md) for scope and exceptions.

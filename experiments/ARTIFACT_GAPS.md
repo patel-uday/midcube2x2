@@ -39,4 +39,4 @@ A checked tracker row establishes author-reported completion, not that every ori
 
 - The later retained n25_run2.sh driver references a strong_probe.py helper not located in the retained release-folder inventory. Preserve the historical reported stronger-probe finding, but do not claim that driver is independently runnable from this snapshot.
 
-The exact release-folder audit also found an unreadable old `paper_v3_latex_source.zip`. The current v4.4 source archive is readable and included. Compiled caches, private operational/session logs, duplicate backups and working conversations are intentionally excluded. Not all historical one-off analysis scripts are portable one-command reproductions; see REPRODUCE.md.
+The exact release-folder audit also found an unreadable old `paper_v3_latex_source.zip`. Previously published source folders remain available; the author will provide the next manuscript revision separately. Compiled caches, private operational/session logs, duplicate backups and working conversations are intentionally excluded. Not all historical one-off analysis scripts are portable one-command reproductions; see REPRODUCE.md.

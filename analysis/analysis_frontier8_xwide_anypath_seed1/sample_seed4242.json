@@ -1,0 +1,91 @@
+{
+ "frontier8_xwide_anypath_seed1_best.pt": {
+  "6": {
+   "n": 800,
+   "legal": 800,
+   "true_midpoint": 800,
+   "waypoint3": 800,
+   "top_ab": [
+    [
+     "3,3",
+     800
+    ]
+   ]
+  },
+  "7": {
+   "n": 800,
+   "legal": 786,
+   "true_midpoint": 786,
+   "waypoint3": 786,
+   "top_ab": [
+    [
+     "3,4",
+     786
+    ]
+   ]
+  },
+  "8": {
+   "n": 800,
+   "legal": 611,
+   "true_midpoint": 608,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "4,4",
+     608
+    ],
+    [
+     "10,9",
+     2
+    ],
+    [
+     "10,10",
+     1
+    ]
+   ]
+  },
+  "9": {
+   "n": 800,
+   "legal": 6,
+   "true_midpoint": 6,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "4,5",
+     6
+    ]
+   ]
+  },
+  "10": {
+   "n": 800,
+   "legal": 0,
+   "true_midpoint": 0,
+   "waypoint3": 0,
+   "top_ab": []
+  },
+  "11": {
+   "n": 800,
+   "legal": 49,
+   "true_midpoint": 45,
+   "waypoint3": 0,
+   "top_ab": [
+    [
+     "5,6",
+     45
+    ],
+    [
+     "9,9",
+     2
+    ],
+    [
+     "7,9",
+     1
+    ],
+    [
+     "8,9",
+     1
+    ]
+   ]
+  }
+ }
+}

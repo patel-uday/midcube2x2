@@ -1,6 +1,6 @@
-# Completed tracker entries
+# Completed research activities
 
-Checked in the source tracker. Includes training, analysis and writing activities; availability of original evidence is listed per entry.
+Includes the 68 checked source-tracker rows and frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0, whose completion is confirmed by artifacts released on 16 December 2026. Original checkbox values are preserved. Includes training, analysis and writing activities; evidence is listed per entry.
 
 ## Baselines and early training
 
@@ -66,6 +66,7 @@ Checked in the source tracker. Includes training, analysis and writing activitie
 | [T051](entries/T051.md) | Width 192, second seed (seed 1) | completed | Linked files |
 | [T061](entries/T061.md) | Second width-512 seed, or width 1024 | completed | Linked files |
 | [T067](entries/T067.md) | Width 1024: any-path, 8 passes, ~25M parameters (seed 0) | completed | Linked files |
+| [T076](entries/T076.md) | frontier8_xwide_anypath_seed1: Width 1024, second seed (seed 1) - repeatability of the headline | completed | Linked files |
 
 ## Training ablations and target interventions
 
@@ -79,6 +80,7 @@ Checked in the source tracker. Includes training, analysis and writing activitie
 | [T065](entries/T065.md) | Label test, second seed (seed 1) | completed | Linked files |
 | [T066](entries/T066.md) | Blank-start control: output slots start empty instead of as a copy of A (floor labels, width 256, any-path) | completed | Linked files |
 | [T068](entries/T068.md) | Waypoint test (Stage 1, exploratory): answer 3 moves from A at distances 8-11 (width 256, any-path, gated; D8 target 3 from A, 5 from B; D1-7 unchanged) | completed | Linked files |
+| [T081](entries/T081.md) | frontier8_wide_anypath_sched1024_seed0: Width 512 replaying the width-1024 unlock schedule | completed | Linked files |
 
 ## Writing, review and release history
 

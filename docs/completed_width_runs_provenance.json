@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-16",
+  "files": [
+    {
+      "path": "analysis/analysis_frontier8_wide_anypath_sched1024_seed0/answer_depth_seed777.json",
+      "input_sha256": "762e74079c67d9f6941ce3312ee504affd9523c5d14d07926c3bd362714367e0",
+      "published_sha256": "762e74079c67d9f6941ce3312ee504affd9523c5d14d07926c3bd362714367e0"
+    },
+    {
+      "path": "analysis/analysis_frontier8_wide_anypath_sched1024_seed0/interval_probe_seed2026.json",
+      "input_sha256": "a7493df9e6f7b8e2090b4d4520931887b2863170184b24834b602494c38f4532",
+      "published_sha256": "a7493df9e6f7b8e2090b4d4520931887b2863170184b24834b602494c38f4532"
+    },
+    {
+      "path": "analysis/analysis_frontier8_wide_anypath_sched1024_seed0/sample_seed4242.json",
+      "input_sha256": "ff31dde1eeecbb1af15fd30f24ba3d19c63c2e932e51e9e0072d6e6ed6063bfb",
+      "published_sha256": "ff31dde1eeecbb1af15fd30f24ba3d19c63c2e932e51e9e0072d6e6ed6063bfb"
+    },
+    {
+      "path": "analysis/analysis_frontier8_xwide_anypath_seed1/answer_depth_seed777.json",
+      "input_sha256": "285a7868a6d1c14276cc7dd271ad8d04bf97e610b0d33960471aa46a8a8ecb88",
+      "published_sha256": "285a7868a6d1c14276cc7dd271ad8d04bf97e610b0d33960471aa46a8a8ecb88"
+    },
+    {
+      "path": "analysis/analysis_frontier8_xwide_anypath_seed1/interval_probe_seed2026.json",
+      "input_sha256": "8e0e155bca7bff87eb368be4c712e9a34672806ca5220c5c3df44de582e7983a",
+      "published_sha256": "8e0e155bca7bff87eb368be4c712e9a34672806ca5220c5c3df44de582e7983a"
+    },
+    {
+      "path": "analysis/analysis_frontier8_xwide_anypath_seed1/sample_seed4242.json",
+      "input_sha256": "1e921d5083125feb51cfeab628f6681fc8863184f9ccf58f1b409274fec9271e",
+      "published_sha256": "1e921d5083125feb51cfeab628f6681fc8863184f9ccf58f1b409274fec9271e"
+    },
+    {
+      "path": "analysis/analysis_frontier8_xwide_anypath_seed1/single_move_check.py",
+      "input_sha256": "5a850546ff29fa2b08855a699db50b34e3014b53db7b2c1e201b6f3213840b38",
+      "published_sha256": "cdd6ecaf5e0b422556a6436409e6a5e783a0b9362825078bb13f8cb6292a471d",
+      "change": "Workspace paths made portable in the retained support script; numerical artifacts unchanged."
+    },
+    {
+      "path": "figures/fig1_accuracy_by_distance_width.pdf",
+      "input_sha256": "fbb74e4cb7177682a80c17a04bb80a293c516c8493862ab8b5458dcbc338fa7f",
+      "published_sha256": "fbb74e4cb7177682a80c17a04bb80a293c516c8493862ab8b5458dcbc338fa7f"
+    },
+    {
+      "path": "figures/fig1_accuracy_by_distance_width.png",
+      "input_sha256": "44daaed948446873da2bdab6e0980570130448c5c033864227eab56467fbcfac",
+      "published_sha256": "44daaed948446873da2bdab6e0980570130448c5c033864227eab56467fbcfac"
+    },
+    {
+      "path": "figures/fig1_v47.py",
+      "input_sha256": "0e0763bd7bf6eff33b6dd6eab9c79829d4b5d0b5a88db3d3da424e4ab8cbf5a1",
+      "published_sha256": "a84af93cdcc6aba86d02becfc61b884dd3623d274c2ead89a750054f8c69034d",
+      "change": "Workspace paths made portable in the retained support script; numerical artifacts unchanged."
+    },
+    {
+      "path": "figures/fig2_v47.py",
+      "input_sha256": "b65d4d9aceab5256041026bcc12645f418902fe6622911198e6b54b06a47d1d9",
+      "published_sha256": "b65d4d9aceab5256041026bcc12645f418902fe6622911198e6b54b06a47d1d9"
+    },
+    {
+      "path": "figures/fig2_wall_frontier.pdf",
+      "input_sha256": "8628559cc9b7de68946eb59ac1bb3e633faeb8c3f1f8402af83724fb85363b1a",
+      "published_sha256": "8628559cc9b7de68946eb59ac1bb3e633faeb8c3f1f8402af83724fb85363b1a"
+    },
+    {
+      "path": "figures/fig2_wall_frontier.png",
+      "input_sha256": "290c362296743f8868a0ed5e357999ab306cb1fb48f64ec5e4b277eb7632b24a",
+      "published_sha256": "290c362296743f8868a0ed5e357999ab306cb1fb48f64ec5e4b277eb7632b24a"
+    },
+    {
+      "path": "results/frontier8_wide_anypath_sched1024_seed0/history.json",
+      "input_sha256": "d05071aad61eb977b19674fbcd82035afcd6b69cd5e2e0dfaf8482d0a3dc1300",
+      "published_sha256": "d05071aad61eb977b19674fbcd82035afcd6b69cd5e2e0dfaf8482d0a3dc1300"
+    },
+    {
+      "path": "results/frontier8_wide_anypath_sched1024_seed0/results.json",
+      "input_sha256": "0c3b5635b6208dedc94eea4986726cce2e35c63e1b09f178460cbac7766d7324",
+      "published_sha256": "0c3b5635b6208dedc94eea4986726cce2e35c63e1b09f178460cbac7766d7324"
+    },
+    {
+      "path": "results/frontier8_xwide_anypath_seed1/history.json",
+      "input_sha256": "319ad26cd4bf027d06631728634b5faabaf9a6dfc3a04ea53c4ee51024cd4003",
+      "published_sha256": "319ad26cd4bf027d06631728634b5faabaf9a6dfc3a04ea53c4ee51024cd4003"
+    },
+    {
+      "path": "results/frontier8_xwide_anypath_seed1/results.json",
+      "input_sha256": "b4f36cfbd64ead7fd73e3d0d6bd0f24b71a2cfe4f3df50b31270eff0dc128153",
+      "published_sha256": "b4f36cfbd64ead7fd73e3d0d6bd0f24b71a2cfe4f3df50b31270eff0dc128153"
+    }
+  ],
+  "comment_only_training_module_updates": [
+    "code/cube2mid_v12/run_experiment.py"
+  ],
+  "training_module_ast_unchanged": true,
+  "public_naming": "Full run identifiers are used in public documentation and metadata.",
+  "manuscript_update": "Held outside the public release at the author request; previously published paper files unchanged."
+}

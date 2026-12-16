@@ -1,23 +1,36 @@
 # Trained checkpoints
 
-**Zenodo archive:** [10.5281/zenodo.25026270](https://doi.org/10.5281/zenodo.25026270) contains all 36 original checkpoints as individual downloads, with SHA-256 hashes, provenance and CC BY 4.0 license. This archive excludes E1/E2; later checkpoints can be added through a new Zenodo version.
+**Current Zenodo checkpoint archive:** [10.5281/zenodo.25300387](https://doi.org/10.5281/zenodo.25300387), version 1.2.0,
+contains **40 checkpoints**, including all four completed frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 best/last artifacts.
+The stable [all-versions link](https://doi.org/10.5281/zenodo.25025578) follows later versions.
 
-Stable link to the latest checkpoint version: [all versions](https://doi.org/10.5281/zenodo.25025578). Each published version also has its own DOI.
+GitHub model downloads are split by release: the 36 unchanged earlier models remain
+in [v0.2.2](https://github.com/patel-uday/midcube2x2/releases/tag/v0.2.2), and the four
+new frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 models are in [v0.3.0](https://github.com/patel-uday/midcube2x2/releases/tag/v0.3.0).
+`checkpoints_manifest.json` supplies the exact download URL, size and SHA-256 for
+every file. `SHA256SUMS.txt` contains all 40 filenames. Binaries are release assets,
+not files in Git history. Historical release links remain available.
 
-Checkpoint binaries are published as assets of the [v0.2.2 checkpoint snapshot](https://github.com/patel-uday/midcube2x2/releases/tag/v0.2.2), rather than in Git history. `checkpoints_manifest.json` lists sizes, SHA-256 checksums, original relative locations, and direct download links.
+| Experiment | New artifacts |
+|---|---|
+| frontier8_xwide_anypath_seed1: width 1024, seed 1 | `frontier8_xwide_anypath_seed1_best.pt`, `frontier8_xwide_anypath_seed1_last.pt` |
+| frontier8_wide_anypath_sched1024_seed0: width 512, fixed schedule | `frontier8_wide_anypath_sched1024_seed0_best.pt`, `frontier8_wide_anypath_sched1024_seed0_last.pt` |
 
-All 36 original `.pt` assets are published, not draft-only. The current manifest uses v0.2.2 filenames. The historical v0.1.0 release is retained unchanged, so previously shared download URLs still work. The original result/checkpoint artifacts are now [CC BY 4.0](LICENSE-RESULTS-CHECKPOINTS.md), as approved by the author, while the software is MIT-licensed. No model bytes or hashes were changed by licensing or metadata updates.
-
-The ordinary paper runs use `<run>_best.pt`. The 1024 and waypoint final checkpoints are also included for their documented best/final comparisons. Early notebook/control/memorisation checkpoints use the author-supplied descriptive names; original source paths remain in the manifest for provenance. The intermediate width-512 handoff checkpoint is omitted because it is not a final reported model.
-
-Download only the files you need. For example:
+Example:
 
 ```bash
-gh release download v0.2.2 --repo patel-uday/midcube2x2 --pattern frontier8_xwide_anypath_seed0_best.pt --dir checkpoints
+gh release download v0.3.0 --repo patel-uday/midcube2x2 --pattern frontier8_xwide_anypath_seed1_best.pt --dir checkpoints
+python scripts/verify_checkpoints.py checkpoints
+python scripts/verify_artifact_naming.py --zenodo
 ```
 
-`SHA256SUMS.txt` uses exactly the current 36 filenames. Run `python scripts/verify_artifact_naming.py --zenodo` to check the public archive metadata.
+The original results/checkpoints are [CC BY 4.0](LICENSE-RESULTS-CHECKPOINTS.md).
+Checkpoint bytes were not rewritten. Some .pt files include optimizer state;
+load only trusted PyTorch checkpoint files. Best and last are retained as distinct
+original artifacts even when their selected step is the same (60,000 for frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0).
+Original source-directory paths are retained as provenance; early experiments use
+the descriptive public filenames. The verifier also recognizes historical names.
 
-Use `python scripts/verify_checkpoints.py checkpoints` to check downloaded assets. These are PyTorch research checkpoints, including training metadata and usually optimizer state; load only trusted checkpoint files. Metadata was inspected without executing pickle payloads during release preparation. Existing checkpoint bytes have not been rewritten.
-
-E1 (second width-1024 seed) and E2 (fixed-schedule width-512 intervention) results are not included in this initial snapshot. Their configurations are provided; do not interpret absence as failure or as a completed experiment.
+Exact counts and scope: [frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 completion](docs/width_replication_and_schedule_replay.md).
+The paper files are unchanged while the author prepares the next manuscript revision.
+Use the current artifact manifests and completion summary for the final-run results.

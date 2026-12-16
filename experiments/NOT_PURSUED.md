@@ -1,6 +1,6 @@
 # Historical unchecked entries
 
-These are not a research agenda or a commitment to more runs. The author has chosen E1/E2 as the remaining experiments for this paper. Old drafting/release checkboxes are retained as historical administrative records.
+These are not a research agenda or a commitment to more runs. frontier8_xwide_anypath_seed1/frontier8_wide_anypath_sched1024_seed0 are complete and listed separately. Old drafting/release checkboxes are retained as historical administrative records.
 
 | ID | Experiment / activity | Status | Evidence |
 |---|---|---|---|
@@ -15,7 +15,7 @@ These are not a research agenda or a commitment to more runs. The author has cho
 | [T059](entries/T059.md) | Pancake (looped) trained with the cube's gated curriculum and 60k steps | not pursued / abandoned | No completed result claimed |
 | [T060](entries/T060.md) | long_d8 extended: more distance-8 training at constant learning rate, with a learning curve | not pursued / abandoned | No completed result claimed |
 | [T069](entries/T069.md) | Exact-pair diagnostic: can width 256 fit fixed distance-8 training pairs? | not pursued / abandoned | No completed result claimed |
-| [T080](entries/T080.md) | Release folder for GitHub and Zenodo | historical release task; GitHub published, Zenodo not claimed | Linked files |
+| [T080](entries/T080.md) | Release folder for GitHub and Zenodo | historical release-planning entry; current artifacts are published | Linked files |
 | [T082](entries/T082.md) | E3: Matched pancake control | not pursued / abandoned | No completed result claimed |
 | [T083](entries/T083.md) | E4: Small learning-rate study | not pursued / abandoned | No completed result claimed |
 | [T084](entries/T084.md) | E5: Extra seeds for one ablation | not pursued / abandoned | No completed result claimed |

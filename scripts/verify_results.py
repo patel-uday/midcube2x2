@@ -25,4 +25,15 @@ if __name__ == '__main__':
     count('frontier8_xwide_anypath_seed0', 9, 31, 1820)
     # In this run valid_midpoint at D8+ denotes the configured waypoint score.
     count('frontier8_anypath_waypoint3_seed0', 8, 10, 1821)
+    count('frontier8_xwide_anypath_seed1', 1, 706, 1792)
+    count('frontier8_xwide_anypath_seed1', 7, 1815, 1835)
+    count('frontier8_xwide_anypath_seed1', 8, 1336, 1821)
+    count('frontier8_xwide_anypath_seed1', 9, 8, 1820)
+    count('frontier8_wide_anypath_sched1024_seed0', 7, 1729, 1835)
+    count('frontier8_wide_anypath_sched1024_seed0', 8, 38, 1821)
+    count('frontier8_wide_anypath_sched1024_seed0', 9, 0, 1820)
+    scheduled=json.loads((ROOT/'results/frontier8_wide_anypath_sched1024_seed0/results.json').read_text())
+    assert scheduled['train_cfg']['fixed_unlocks']==[1000,1500,2000,3000,5500,10500,18500,26500,34500]
+    assert [r['step'] for r in scheduled['curriculum']['unlocks']]==scheduled['train_cfg']['fixed_unlocks']
+    assert all(r['reason']=='schedule' for r in scheduled['curriculum']['unlocks'])
     print('Archived principal counts verified. No training or inference was performed.')

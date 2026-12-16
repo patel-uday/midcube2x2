@@ -1,0 +1,15 @@
+{
+  "exploratory_followup": "Motivated by raw illegal corner errors and early-pass MAP recovery. Not confirmatory preregistration.",
+  "sample": "Use the already fixed fresh n512 sample; all six models final passes; both1024seeds passes4,5,6,8 at D8.",
+  "conditions": [
+    "raw independent stickers",
+    "proper physical corners decoded independently, fixed DBL frame; piece repeats allowed",
+    "distinct corners and fixed frame, total twist unrestricted",
+    "full legal max-likelihood state",
+    "full legal nearest-Hamming state with deterministic ties",
+    "full legal max-likelihood outputs shuffled across same-distance pairs"
+  ],
+  "target_access": "Only scoring uses midpoint condition; all decoder objectives independent of A/B/D/truth",
+  "hypothesis": "Most recoverable failures are local within-corner inconsistency rather than global orientation parity",
+  "caveat": "External decoders add domain constraints; success is not proof that model internally represents a full midpoint algorithm."
+}

@@ -1,0 +1,26 @@
+{
+  "created": "2026-12-16",
+  "purpose": "Exploratory saved-checkpoint analysis requested by author",
+  "new_training": false,
+  "original_paper_modified": false,
+  "public_repository_modified": false,
+  "public_uploads": false,
+  "local_gpu": "NVIDIA GeForce RTX 2050, 4GB",
+  "precision": "fp16 inference; float64 structured decoding",
+  "completed_reviews": [
+    {
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "executed_model": "gemini-4-neon-high",
+      "report": "antigravity_literature_and_hypotheses.md"
+    },
+    {
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "executed_model": "gemini-4-neon-high",
+      "report": "antigravity_diagnostic_review.md"
+    }
+  ],
+  "provider_correction": "Three initial OpenCode delegates were canceled after the author specified Antigravity; final report uses the two completed Antigravity reviews.",
+  "verification": "Exact decoder versus full state enumeration, backtracked argmax equality, illegal-category fixtures, six fresh result reproductions from caches, four D1 trajectory reproductions and checkpoint-manifest hash agreement passed."
+}

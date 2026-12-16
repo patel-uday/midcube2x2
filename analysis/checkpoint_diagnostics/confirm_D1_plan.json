@@ -1,0 +1,14 @@
+{
+  "exploratory_confirmation": "Initial128-pair U2 diagnostic showed correct pass2 output destroyed by later passes in width1024seed1. Confirm using a fresh512-pair sample before reporting.",
+  "seed": 20261222,
+  "n": 512,
+  "split": "original heldout-G at D1, both endpoints training buckets",
+  "models": [
+    "frontier8_wide_anypath_seed0",
+    "frontier8_wide_anypath_sched1024_seed0",
+    "frontier8_xwide_anypath_seed0",
+    "frontier8_xwide_anypath_seed1"
+  ],
+  "metrics": "Raw validity and auxiliary distance-head accuracy at each existing pass. Forward hook only reads normalized hidden state; it does not alter computation.",
+  "limit": "Stopping pass chosen after observing diagnostic is not an independently validated adaptive policy. No training or checkpoint changes."
+}

@@ -1,0 +1,288 @@
+{
+  "by_distance": {
+    "7": {
+      "n": 512,
+      "raw_valid": 123,
+      "raw_legal": 125,
+      "legal_MAP_valid": 182,
+      "MAP_rescues": 59,
+      "MAP_harms": 0,
+      "reverse_valid": 158,
+      "both_directions_valid": 75,
+      "forward_only_valid": 48,
+      "reverse_only_valid": 83,
+      "raw_failure_categories": {
+        "fixed_corner_wrong": 0,
+        "nonphysical_corner": 341,
+        "reflected_corner": 25,
+        "repeated_or_missing_corner": 20,
+        "twist_constraint": 1,
+        "legal": 125
+      },
+      "mean_proper_corner_fraction": 0.715576171875,
+      "mean_physical_corner_fraction": 0.800048828125,
+      "mean_sticker_entropy_nats": 0.9637776613235474,
+      "median_log_probability_legal": -18.510406633599704,
+      "mean_probability_legal": 0.1511663700887727,
+      "MAP_depth_from_A_histogram": [
+        6,
+        3,
+        1,
+        191,
+        0,
+        4,
+        9,
+        33,
+        73,
+        127,
+        60,
+        5
+      ],
+      "MAP_geodesic_slack_mean": 6.26953125,
+      "mean_stickers_changed_by_MAP": 4.82421875
+    },
+    "8": {
+      "n": 512,
+      "raw_valid": 0,
+      "raw_legal": 0,
+      "legal_MAP_valid": 0,
+      "MAP_rescues": 0,
+      "MAP_harms": 0,
+      "reverse_valid": 0,
+      "both_directions_valid": 0,
+      "forward_only_valid": 0,
+      "reverse_only_valid": 0,
+      "raw_failure_categories": {
+        "fixed_corner_wrong": 0,
+        "nonphysical_corner": 494,
+        "reflected_corner": 18,
+        "repeated_or_missing_corner": 0,
+        "twist_constraint": 0,
+        "legal": 0
+      },
+      "mean_proper_corner_fraction": 0.454345703125,
+      "mean_physical_corner_fraction": 0.619384765625,
+      "mean_sticker_entropy_nats": 1.4995694160461426,
+      "median_log_probability_legal": -21.775424744578025,
+      "mean_probability_legal": 3.0790458018267423e-09,
+      "MAP_depth_from_A_histogram": [
+        13,
+        10,
+        0,
+        4,
+        2,
+        0,
+        8,
+        62,
+        105,
+        201,
+        90,
+        17
+      ],
+      "MAP_geodesic_slack_mean": 8.9140625,
+      "mean_stickers_changed_by_MAP": 8.970703125
+    },
+    "9": {
+      "n": 512,
+      "raw_valid": 0,
+      "raw_legal": 1,
+      "legal_MAP_valid": 0,
+      "MAP_rescues": 0,
+      "MAP_harms": 0,
+      "reverse_valid": 0,
+      "both_directions_valid": 0,
+      "forward_only_valid": 0,
+      "reverse_only_valid": 0,
+      "raw_failure_categories": {
+        "fixed_corner_wrong": 0,
+        "nonphysical_corner": 497,
+        "reflected_corner": 13,
+        "repeated_or_missing_corner": 1,
+        "twist_constraint": 0,
+        "legal": 1
+      },
+      "mean_proper_corner_fraction": 0.4560546875,
+      "mean_physical_corner_fraction": 0.61083984375,
+      "mean_sticker_entropy_nats": 1.4974555969238281,
+      "median_log_probability_legal": -21.797057898351266,
+      "mean_probability_legal": 0.00187942554309803,
+      "MAP_depth_from_A_histogram": [
+        8,
+        8,
+        2,
+        7,
+        0,
+        2,
+        10,
+        45,
+        92,
+        199,
+        131,
+        8
+      ],
+      "MAP_geodesic_slack_mean": 8.119140625,
+      "mean_stickers_changed_by_MAP": 8.783203125
+    }
+  },
+  "pass_trajectories": {
+    "7": [
+      {
+        "pass": 1,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 2,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 3,
+        "raw_valid": 0,
+        "MAP_valid": 9,
+        "n": 512
+      },
+      {
+        "pass": 4,
+        "raw_valid": 33,
+        "MAP_valid": 93,
+        "n": 512
+      },
+      {
+        "pass": 5,
+        "raw_valid": 94,
+        "MAP_valid": 166,
+        "n": 512
+      },
+      {
+        "pass": 6,
+        "raw_valid": 116,
+        "MAP_valid": 179,
+        "n": 512
+      },
+      {
+        "pass": 7,
+        "raw_valid": 122,
+        "MAP_valid": 181,
+        "n": 512
+      },
+      {
+        "pass": 8,
+        "raw_valid": 123,
+        "MAP_valid": 182,
+        "n": 512
+      }
+    ],
+    "8": [
+      {
+        "pass": 1,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 2,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 3,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 4,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 5,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 6,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 7,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 8,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      }
+    ],
+    "9": [
+      {
+        "pass": 1,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 2,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 3,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 4,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 5,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 6,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 7,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      },
+      {
+        "pass": 8,
+        "raw_valid": 0,
+        "MAP_valid": 0,
+        "n": 512
+      }
+    ]
+  },
+  "run": "frontier8_wide_anypath_seed1",
+  "checkpoint_sha256": "9e405a336e5a333bf11261cbcd446db357c0d853fb0ac501da866a99a939c8e7",
+  "step": 58000,
+  "n_per_distance": 512,
+  "sample": "fresh heldout-G sample; RNG 20261217",
+  "precision": "fp16 model evaluation, float64 structured decoder",
+  "exploratory": true,
+  "new_training": false,
+  "decoder_uses_truth": false
+}

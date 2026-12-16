@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "new_training": false,
+  "new_neural_inference_for_verification": false,
+  "models_sha256": {
+    "frontier8_xwide_anypath_seed1": "f44f6752fd0f57f4952cb1529bc9be6df48d896eee3bd6c888b2d19aacfd9168",
+    "frontier8_xwide_anypath_seed0": "17317df4e9f2eba1ea4e5fdd33100ce340705cd717b8dce72529939fcb8f9836"
+  },
+  "RNG": 20261227,
+  "D2_D3_D4_distinct_displacements": {
+    "2": 3,
+    "3": 37,
+    "4": 91
+  },
+  "all_low_distance_rows_recomputed": true,
+  "rescued_pair_histograms_verified": true
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "status": "completed",
+  "kind": "saved-checkpoint analysis; no training",
+  "paper_version": "4.10.1",
+  "source_release": "0.4.0",
+  "original_training_catalog_unchanged": true,
+  "not_a_commitment_to_abandoned_experiments": true,
+  "completed": [
+    "Exact legal MAP and constraint hierarchy",
+    "D1 recurrence and error localisation",
+    "Pass3 intervention screen and disjoint-pair confirmation",
+    "D8 output proximity to A",
+    "D2-D4 normal/ablated readouts in both 1024 checkpoints",
+    "Per-rescue corner/sticker edits and Hamming/MAP overlap",
+    "Directed-inverse split caveat",
+    "Named/anonymous source rebuilding and verification"
+  ],
+  "results_index": "analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md"
+}

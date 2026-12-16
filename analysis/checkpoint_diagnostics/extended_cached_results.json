@@ -1,0 +1,2408 @@
+{
+  "frontier8_anypath_seed0": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 251,
+        "any_reflected_corner": 136,
+        "repeated_identity_among_recognized_proper_corners": 113
+      },
+      "mean_proper_movable_corner_fraction": 0.7684151785714286,
+      "mean_physical_movable_corner_fraction": 0.8272879464285714,
+      "proper_corner_copy_A_fraction": 0.16811909949164852,
+      "proper_corner_copy_B_fraction": 0.12636165577342048,
+      "proper_corner_copy_either_input_fraction": 0.27487291212781406,
+      "free_sticker_entropy_mean_nats": 0.8494036769742805,
+      "groups": {
+        "raw_valid": {
+          "n": 234,
+          "mean_free_entropy": 0.12734366902053684,
+          "median_log_Plegal": -0.2944795663234158,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 46,
+          "mean_free_entropy": 0.5951894632681498,
+          "median_log_Plegal": -5.790322344383101,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 232,
+          "mean_free_entropy": 1.628092882541772,
+          "median_log_Plegal": -21.37569396413837,
+          "mean_MAP_slack": 9.594827586206897
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 35,
+          "MAP_at_trained_depth": 22,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -14.080668698038712
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.797056843150973
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 25,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.039168576583577
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 3,
+          "raw_on_geodesic": 3,
+          "raw_at_trained_depth": 3,
+          "raw_final_midpoint": 3,
+          "MAP_on_geodesic": 76,
+          "MAP_at_trained_depth": 58,
+          "MAP_final_midpoint": 58,
+          "median_log_Plegal": -20.42604489676749
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 86,
+          "raw_on_geodesic": 86,
+          "raw_at_trained_depth": 86,
+          "raw_final_midpoint": 86,
+          "MAP_on_geodesic": 242,
+          "MAP_at_trained_depth": 237,
+          "MAP_final_midpoint": 237,
+          "median_log_Plegal": -13.818348900872023
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 193,
+          "raw_on_geodesic": 191,
+          "raw_at_trained_depth": 191,
+          "raw_final_midpoint": 191,
+          "MAP_on_geodesic": 270,
+          "MAP_at_trained_depth": 269,
+          "MAP_final_midpoint": 269,
+          "median_log_Plegal": -9.28385727437016
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 232,
+          "raw_on_geodesic": 230,
+          "raw_at_trained_depth": 230,
+          "raw_final_midpoint": 230,
+          "MAP_on_geodesic": 278,
+          "MAP_at_trained_depth": 276,
+          "MAP_final_midpoint": 276,
+          "median_log_Plegal": -6.934443293665977
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 237,
+          "raw_on_geodesic": 234,
+          "raw_at_trained_depth": 234,
+          "raw_final_midpoint": 234,
+          "MAP_on_geodesic": 283,
+          "MAP_at_trained_depth": 280,
+          "MAP_final_midpoint": 280,
+          "median_log_Plegal": -5.93827960666807
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 27
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 503,
+        "any_reflected_corner": 358,
+        "repeated_identity_among_recognized_proper_corners": 218
+      },
+      "mean_proper_movable_corner_fraction": 0.3431919642857143,
+      "mean_physical_movable_corner_fraction": 0.5440848214285714,
+      "proper_corner_copy_A_fraction": 0.4585365853658537,
+      "proper_corner_copy_B_fraction": 0.2138211382113821,
+      "proper_corner_copy_either_input_fraction": 0.5967479674796748,
+      "free_sticker_entropy_mean_nats": 1.7204989947908946,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.7204989947908946,
+          "median_log_Plegal": -21.79909944695141,
+          "mean_MAP_slack": 9.248046875
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 34,
+          "MAP_at_trained_depth": 19,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -14.079648677667219
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.72252856653283
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 22,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.175126985141556
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 34,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.721059424549637
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 47,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.80578124835768
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 18,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.796901381178408
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 18,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.802105181752815
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 17,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.79909944695141
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 20
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 501,
+        "any_reflected_corner": 361,
+        "repeated_identity_among_recognized_proper_corners": 218
+      },
+      "mean_proper_movable_corner_fraction": 0.3510044642857143,
+      "mean_physical_movable_corner_fraction": 0.5426897321428571,
+      "proper_corner_copy_A_fraction": 0.4713831478537361,
+      "proper_corner_copy_B_fraction": 0.20906200317965024,
+      "proper_corner_copy_either_input_fraction": 0.6232114467408585,
+      "free_sticker_entropy_mean_nats": 1.7195376213995321,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.7195376213995321,
+          "median_log_Plegal": -21.836864934725824,
+          "mean_MAP_slack": 8.166015625
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 45,
+          "MAP_at_trained_depth": 32,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -14.027555918943289
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.81266707155598
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 30,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.214117462539935
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 43,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.732148898253733
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 33,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.80880495857948
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 21,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.81508331475599
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 19,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.831459138743526
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 19,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.836864934725824
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 32
+    }
+  },
+  "frontier8_wide_anypath_seed0": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 26,
+        "any_reflected_corner": 12,
+        "repeated_identity_among_recognized_proper_corners": 5
+      },
+      "mean_proper_movable_corner_fraction": 0.9818638392857143,
+      "mean_physical_movable_corner_fraction": 0.9868861607142857,
+      "proper_corner_copy_A_fraction": 0.12475134981528843,
+      "proper_corner_copy_B_fraction": 0.09576584256891162,
+      "proper_corner_copy_either_input_fraction": 0.21028701335606706,
+      "free_sticker_entropy_mean_nats": 0.17591489467264937,
+      "groups": {
+        "raw_valid": {
+          "n": 483,
+          "mean_free_entropy": 0.10716564366367197,
+          "median_log_Plegal": -0.25003590831156663,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 11,
+          "mean_free_entropy": 0.8749082555207465,
+          "median_log_Plegal": -6.57411206930076,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 18,
+          "mean_free_entropy": 1.5935238540063728,
+          "median_log_Plegal": -20.583898039954537,
+          "mean_MAP_slack": 7.388888888888889
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 42,
+          "MAP_at_trained_depth": 23,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.947642447975035
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.634115821737637
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 30,
+          "MAP_at_trained_depth": 27,
+          "MAP_final_midpoint": 27,
+          "median_log_Plegal": -18.20359838566508
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 187,
+          "raw_on_geodesic": 187,
+          "raw_at_trained_depth": 187,
+          "raw_final_midpoint": 187,
+          "MAP_on_geodesic": 470,
+          "MAP_at_trained_depth": 468,
+          "MAP_final_midpoint": 468,
+          "median_log_Plegal": -4.000645920262979
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 447,
+          "raw_on_geodesic": 447,
+          "raw_at_trained_depth": 447,
+          "raw_final_midpoint": 447,
+          "MAP_on_geodesic": 494,
+          "MAP_at_trained_depth": 493,
+          "MAP_final_midpoint": 493,
+          "median_log_Plegal": -0.33265492367672733
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 483,
+          "raw_on_geodesic": 483,
+          "raw_at_trained_depth": 483,
+          "raw_final_midpoint": 483,
+          "MAP_on_geodesic": 494,
+          "MAP_at_trained_depth": 493,
+          "MAP_final_midpoint": 493,
+          "median_log_Plegal": -0.21920874003310903
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 484,
+          "raw_on_geodesic": 484,
+          "raw_at_trained_depth": 484,
+          "raw_final_midpoint": 484,
+          "MAP_on_geodesic": 495,
+          "MAP_at_trained_depth": 494,
+          "MAP_final_midpoint": 494,
+          "median_log_Plegal": -0.23019480732115205
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 484,
+          "raw_on_geodesic": 483,
+          "raw_at_trained_depth": 483,
+          "raw_final_midpoint": 483,
+          "MAP_on_geodesic": 495,
+          "MAP_at_trained_depth": 494,
+          "MAP_final_midpoint": 494,
+          "median_log_Plegal": -0.26537681381492073
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 25
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 504,
+        "any_reflected_corner": 350,
+        "repeated_identity_among_recognized_proper_corners": 230
+      },
+      "mean_proper_movable_corner_fraction": 0.39174107142857145,
+      "mean_physical_movable_corner_fraction": 0.5530133928571429,
+      "proper_corner_copy_A_fraction": 0.2955840455840456,
+      "proper_corner_copy_B_fraction": 0.23717948717948717,
+      "proper_corner_copy_either_input_fraction": 0.4829059829059829,
+      "free_sticker_entropy_mean_nats": 1.6905947119799196,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.6905947119799196,
+          "median_log_Plegal": -21.54032551660663,
+          "mean_MAP_slack": 9.119140625
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 38,
+          "MAP_at_trained_depth": 22,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.954745719224746
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 3,
+          "MAP_at_trained_depth": 2,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.605062667599807
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 12,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.244552491039666
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 4,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.641595395250434
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.58765093752801
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 2,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.547977700034266
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 3,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.54604059653259
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 2,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.54032551660663
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 24
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 502,
+        "any_reflected_corner": 350,
+        "repeated_identity_among_recognized_proper_corners": 217
+      },
+      "mean_proper_movable_corner_fraction": 0.39481026785714285,
+      "mean_physical_movable_corner_fraction": 0.5583147321428571,
+      "proper_corner_copy_A_fraction": 0.4120141342756184,
+      "proper_corner_copy_B_fraction": 0.1978798586572438,
+      "proper_corner_copy_either_input_fraction": 0.558303886925795,
+      "free_sticker_entropy_mean_nats": 1.7087570549592117,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.7087570549592117,
+          "median_log_Plegal": -21.67124397140412,
+          "mean_MAP_slack": 8.236328125
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 4,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 58,
+          "MAP_at_trained_depth": 43,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.952184467390289
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.671456859260278
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 8,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.065669646386603
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 12,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.652402475043402
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 4,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.697589936650253
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 4,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.687327696150057
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 3,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.67074054593964
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 2,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.67124397140412
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 43
+    }
+  },
+  "frontier8_wide_anypath_seed1": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 341,
+        "any_reflected_corner": 200,
+        "repeated_identity_among_recognized_proper_corners": 179
+      },
+      "mean_proper_movable_corner_fraction": 0.6749441964285714,
+      "mean_physical_movable_corner_fraction": 0.771484375,
+      "proper_corner_copy_A_fraction": 0.18933443571723854,
+      "proper_corner_copy_B_fraction": 0.12897891690781316,
+      "proper_corner_copy_either_input_fraction": 0.2988838362959901,
+      "free_sticker_entropy_mean_nats": 1.1014533138101994,
+      "groups": {
+        "raw_valid": {
+          "n": 123,
+          "mean_free_entropy": 0.16053171458254992,
+          "median_log_Plegal": -0.3050548251682062,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 59,
+          "mean_free_entropy": 0.5994602098187417,
+          "median_log_Plegal": -7.326665438695696,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 330,
+          "mean_free_entropy": 1.5419107375692809,
+          "median_log_Plegal": -21.319601451248865,
+          "mean_MAP_slack": 9.727272727272727
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 34,
+          "MAP_at_trained_depth": 22,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.931549969498896
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 2,
+          "MAP_at_trained_depth": 2,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.70463575633721
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 3,
+          "raw_on_geodesic": 1,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 18,
+          "MAP_at_trained_depth": 9,
+          "MAP_final_midpoint": 9,
+          "median_log_Plegal": -20.967559386474036
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 33,
+          "raw_on_geodesic": 33,
+          "raw_at_trained_depth": 33,
+          "raw_final_midpoint": 33,
+          "MAP_on_geodesic": 104,
+          "MAP_at_trained_depth": 93,
+          "MAP_final_midpoint": 93,
+          "median_log_Plegal": -21.23677615459623
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 94,
+          "raw_on_geodesic": 94,
+          "raw_at_trained_depth": 94,
+          "raw_final_midpoint": 94,
+          "MAP_on_geodesic": 169,
+          "MAP_at_trained_depth": 166,
+          "MAP_final_midpoint": 166,
+          "median_log_Plegal": -20.701891736160807
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 117,
+          "raw_on_geodesic": 116,
+          "raw_at_trained_depth": 116,
+          "raw_final_midpoint": 116,
+          "MAP_on_geodesic": 186,
+          "MAP_at_trained_depth": 179,
+          "MAP_final_midpoint": 179,
+          "median_log_Plegal": -19.24504117539673
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 124,
+          "raw_on_geodesic": 122,
+          "raw_at_trained_depth": 122,
+          "raw_final_midpoint": 122,
+          "MAP_on_geodesic": 187,
+          "MAP_at_trained_depth": 181,
+          "MAP_final_midpoint": 181,
+          "median_log_Plegal": -18.560351070092743
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 125,
+          "raw_on_geodesic": 123,
+          "raw_at_trained_depth": 123,
+          "raw_final_midpoint": 123,
+          "MAP_on_geodesic": 188,
+          "MAP_at_trained_depth": 182,
+          "MAP_final_midpoint": 182,
+          "median_log_Plegal": -18.510406633599704
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 28
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 494,
+        "any_reflected_corner": 356,
+        "repeated_identity_among_recognized_proper_corners": 231
+      },
+      "mean_proper_movable_corner_fraction": 0.3763950892857143,
+      "mean_physical_movable_corner_fraction": 0.5650111607142857,
+      "proper_corner_copy_A_fraction": 0.3839881393624907,
+      "proper_corner_copy_B_fraction": 0.21052631578947367,
+      "proper_corner_copy_either_input_fraction": 0.5315048183839881,
+      "free_sticker_entropy_mean_nats": 1.7137815714528428,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.7137815714528428,
+          "median_log_Plegal": -21.775424744578025,
+          "mean_MAP_slack": 8.9140625
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 33,
+          "MAP_at_trained_depth": 22,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.933194350791116
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 2,
+          "MAP_at_trained_depth": 2,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.67991477476932
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 14,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.1288115413792
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 7,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.671618538236558
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.756414186464767
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 18,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.78107939163211
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 17,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.78183640287636
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 17,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.775424744578025
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 23
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 497,
+        "any_reflected_corner": 356,
+        "repeated_identity_among_recognized_proper_corners": 219
+      },
+      "mean_proper_movable_corner_fraction": 0.3783482142857143,
+      "mean_physical_movable_corner_fraction": 0.5552455357142857,
+      "proper_corner_copy_A_fraction": 0.4144542772861357,
+      "proper_corner_copy_B_fraction": 0.2013274336283186,
+      "proper_corner_copy_either_input_fraction": 0.5626843657817109,
+      "free_sticker_entropy_mean_nats": 1.7113660171489486,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_failed": {
+          "n": 512,
+          "mean_free_entropy": 1.7113660171489486,
+          "median_log_Plegal": -21.797057898351266,
+          "mean_MAP_slack": 8.119140625
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 45,
+          "MAP_at_trained_depth": 35,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.94691693874789
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.756214493544572
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 2,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 11,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.135963693085507
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 4,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 11,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.628243721656908
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 3,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 7,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.75890076116288
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 11,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.792136994881364
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.799169224486917
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.797057898351266
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 35
+    }
+  },
+  "frontier8_wide_anypath_sched1024_seed0": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 19,
+        "any_reflected_corner": 8,
+        "repeated_identity_among_recognized_proper_corners": 4
+      },
+      "mean_proper_movable_corner_fraction": 0.9891183035714286,
+      "mean_physical_movable_corner_fraction": 0.9921875,
+      "proper_corner_copy_A_fraction": 0.12383638928067701,
+      "proper_corner_copy_B_fraction": 0.092524682651622,
+      "proper_corner_copy_either_input_fraction": 0.2059238363892807,
+      "free_sticker_entropy_mean_nats": 0.12160553344574186,
+      "groups": {
+        "raw_valid": {
+          "n": 486,
+          "mean_free_entropy": 0.09062745517147958,
+          "median_log_Plegal": -0.1557052064531777,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 18,
+          "mean_free_entropy": 0.4927120081189249,
+          "median_log_Plegal": -4.823930101561269,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 8,
+          "mean_free_entropy": 1.168534220592513,
+          "median_log_Plegal": -15.455168505357715,
+          "mean_MAP_slack": 10.375
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 40,
+          "MAP_at_trained_depth": 22,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.986410262285698
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.7401171247666
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 26,
+          "MAP_at_trained_depth": 19,
+          "MAP_final_midpoint": 22,
+          "median_log_Plegal": -18.714752936207894
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 114,
+          "raw_on_geodesic": 114,
+          "raw_at_trained_depth": 114,
+          "raw_final_midpoint": 114,
+          "MAP_on_geodesic": 432,
+          "MAP_at_trained_depth": 431,
+          "MAP_final_midpoint": 432,
+          "median_log_Plegal": -5.509939366025009
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 394,
+          "raw_on_geodesic": 394,
+          "raw_at_trained_depth": 394,
+          "raw_final_midpoint": 394,
+          "MAP_on_geodesic": 501,
+          "MAP_at_trained_depth": 501,
+          "MAP_final_midpoint": 501,
+          "median_log_Plegal": -0.3790070472374436
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 469,
+          "raw_on_geodesic": 469,
+          "raw_at_trained_depth": 469,
+          "raw_final_midpoint": 469,
+          "MAP_on_geodesic": 504,
+          "MAP_at_trained_depth": 504,
+          "MAP_final_midpoint": 504,
+          "median_log_Plegal": -0.18307731884127998
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 488,
+          "raw_on_geodesic": 488,
+          "raw_at_trained_depth": 488,
+          "raw_final_midpoint": 488,
+          "MAP_on_geodesic": 504,
+          "MAP_at_trained_depth": 504,
+          "MAP_final_midpoint": 504,
+          "median_log_Plegal": -0.17284771175634697
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 486,
+          "raw_on_geodesic": 486,
+          "raw_at_trained_depth": 486,
+          "raw_final_midpoint": 486,
+          "MAP_on_geodesic": 504,
+          "MAP_at_trained_depth": 504,
+          "MAP_final_midpoint": 504,
+          "median_log_Plegal": -0.17566024400146685
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 24
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 462,
+        "any_reflected_corner": 257,
+        "repeated_identity_among_recognized_proper_corners": 127
+      },
+      "mean_proper_movable_corner_fraction": 0.5873325892857143,
+      "mean_physical_movable_corner_fraction": 0.6883370535714286,
+      "proper_corner_copy_A_fraction": 0.13729216152019003,
+      "proper_corner_copy_B_fraction": 0.14631828978622327,
+      "proper_corner_copy_either_input_fraction": 0.26318289786223276,
+      "free_sticker_entropy_mean_nats": 1.1214251402655953,
+      "groups": {
+        "raw_valid": {
+          "n": 10,
+          "mean_free_entropy": 0.20543847564190934,
+          "median_log_Plegal": -0.8545256278786253,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 47,
+          "mean_free_entropy": 0.527825856295486,
+          "median_log_Plegal": -8.002899304004037,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 455,
+          "mean_free_entropy": 1.2028735644256658,
+          "median_log_Plegal": -16.37556034570006,
+          "mean_MAP_slack": 9.19120879120879
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 41,
+          "MAP_at_trained_depth": 23,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.916339324035594
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.728105042962838
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 30,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.19743668396994
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 14,
+          "MAP_at_trained_depth": 13,
+          "MAP_final_midpoint": 13,
+          "median_log_Plegal": -19.621590102108332
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 4,
+          "raw_on_geodesic": 4,
+          "raw_at_trained_depth": 4,
+          "raw_final_midpoint": 4,
+          "MAP_on_geodesic": 49,
+          "MAP_at_trained_depth": 48,
+          "MAP_final_midpoint": 48,
+          "median_log_Plegal": -16.70916001177981
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 6,
+          "raw_on_geodesic": 6,
+          "raw_at_trained_depth": 6,
+          "raw_final_midpoint": 6,
+          "MAP_on_geodesic": 57,
+          "MAP_at_trained_depth": 57,
+          "MAP_final_midpoint": 57,
+          "median_log_Plegal": -16.108847169431467
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 8,
+          "raw_on_geodesic": 8,
+          "raw_at_trained_depth": 8,
+          "raw_final_midpoint": 8,
+          "MAP_on_geodesic": 56,
+          "MAP_at_trained_depth": 56,
+          "MAP_final_midpoint": 56,
+          "median_log_Plegal": -16.022278208993203
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 10,
+          "raw_on_geodesic": 10,
+          "raw_at_trained_depth": 10,
+          "raw_final_midpoint": 10,
+          "MAP_on_geodesic": 57,
+          "MAP_at_trained_depth": 57,
+          "MAP_final_midpoint": 57,
+          "median_log_Plegal": -15.899431739040123
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 32
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 503,
+        "any_reflected_corner": 332,
+        "repeated_identity_among_recognized_proper_corners": 169
+      },
+      "mean_proper_movable_corner_fraction": 0.390625,
+      "mean_physical_movable_corner_fraction": 0.5499441964285714,
+      "proper_corner_copy_A_fraction": 0.36428571428571427,
+      "proper_corner_copy_B_fraction": 0.19785714285714287,
+      "proper_corner_copy_either_input_fraction": 0.5242857142857142,
+      "free_sticker_entropy_mean_nats": 1.6510288557930903,
+      "groups": {
+        "raw_valid": {
+          "n": 0,
+          "mean_free_entropy": null,
+          "median_log_Plegal": null,
+          "mean_MAP_slack": null
+        },
+        "MAP_rescued": {
+          "n": 1,
+          "mean_free_entropy": 1.7387470352444776,
+          "median_log_Plegal": -21.999250512597662,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 511,
+          "mean_free_entropy": 1.6508571959507194,
+          "median_log_Plegal": -21.27329091797312,
+          "mean_MAP_slack": 8.068493150684931
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 2,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 49,
+          "MAP_at_trained_depth": 35,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.986839707935442
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.782830837157626
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 23,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.147778359225395
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 8,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.181955227469025
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 12,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.333288250922877
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 6,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.32694653701542
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 8,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 1,
+          "median_log_Plegal": -21.2965452334828
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 1,
+          "median_log_Plegal": -21.27515455542794
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 35
+    }
+  },
+  "frontier8_xwide_anypath_seed0": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 5,
+        "any_reflected_corner": 2,
+        "repeated_identity_among_recognized_proper_corners": 4
+      },
+      "mean_proper_movable_corner_fraction": 0.9972098214285714,
+      "mean_physical_movable_corner_fraction": 0.9977678571428571,
+      "proper_corner_copy_A_fraction": 0.11919418019026301,
+      "proper_corner_copy_B_fraction": 0.08869613878007834,
+      "proper_corner_copy_either_input_fraction": 0.19809736989367654,
+      "free_sticker_entropy_mean_nats": 0.08957081379901036,
+      "groups": {
+        "raw_valid": {
+          "n": 502,
+          "mean_free_entropy": 0.07587239223110857,
+          "median_log_Plegal": -0.0071828581907296485,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 5,
+          "mean_free_entropy": 0.4822533622143908,
+          "median_log_Plegal": -5.335246796829295,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 5,
+          "mean_free_entropy": 1.072209790800968,
+          "median_log_Plegal": -13.377974615032585,
+          "mean_MAP_slack": 11.0
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 1,
+          "raw_at_trained_depth": 1,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 35,
+          "MAP_at_trained_depth": 23,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.900888860972108
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.53243214976128
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 80,
+          "raw_on_geodesic": 80,
+          "raw_at_trained_depth": 80,
+          "raw_final_midpoint": 80,
+          "MAP_on_geodesic": 339,
+          "MAP_at_trained_depth": 337,
+          "MAP_final_midpoint": 339,
+          "median_log_Plegal": -8.75003927832963
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 420,
+          "raw_on_geodesic": 420,
+          "raw_at_trained_depth": 420,
+          "raw_final_midpoint": 420,
+          "MAP_on_geodesic": 503,
+          "MAP_at_trained_depth": 503,
+          "MAP_final_midpoint": 503,
+          "median_log_Plegal": -0.20725870917223746
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 493,
+          "raw_on_geodesic": 492,
+          "raw_at_trained_depth": 492,
+          "raw_final_midpoint": 492,
+          "MAP_on_geodesic": 507,
+          "MAP_at_trained_depth": 507,
+          "MAP_final_midpoint": 507,
+          "median_log_Plegal": -0.030285621655977778
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 499,
+          "raw_on_geodesic": 498,
+          "raw_at_trained_depth": 498,
+          "raw_final_midpoint": 498,
+          "MAP_on_geodesic": 507,
+          "MAP_at_trained_depth": 507,
+          "MAP_final_midpoint": 507,
+          "median_log_Plegal": -0.01286859134946865
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 502,
+          "raw_on_geodesic": 501,
+          "raw_at_trained_depth": 501,
+          "raw_final_midpoint": 501,
+          "MAP_on_geodesic": 507,
+          "MAP_at_trained_depth": 507,
+          "MAP_final_midpoint": 507,
+          "median_log_Plegal": -0.010400532281496538
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 503,
+          "raw_on_geodesic": 502,
+          "raw_at_trained_depth": 502,
+          "raw_final_midpoint": 502,
+          "MAP_on_geodesic": 507,
+          "MAP_at_trained_depth": 507,
+          "MAP_final_midpoint": 507,
+          "median_log_Plegal": -0.007669841341900244
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 23
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 46,
+        "any_reflected_corner": 24,
+        "repeated_identity_among_recognized_proper_corners": 18
+      },
+      "mean_proper_movable_corner_fraction": 0.9740513392857143,
+      "mean_physical_movable_corner_fraction": 0.9815848214285714,
+      "proper_corner_copy_A_fraction": 0.09452878831280435,
+      "proper_corner_copy_B_fraction": 0.09825264967058149,
+      "proper_corner_copy_either_input_fraction": 0.1810369521627041,
+      "free_sticker_entropy_mean_nats": 0.25248778020733176,
+      "groups": {
+        "raw_valid": {
+          "n": 441,
+          "mean_free_entropy": 0.14883887433760512,
+          "median_log_Plegal": -0.34310144010290333,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 31,
+          "mean_free_entropy": 0.5724789719705543,
+          "median_log_Plegal": -6.569222095184359,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 40,
+          "mean_free_entropy": 1.1472237938045708,
+          "median_log_Plegal": -14.15598525229951,
+          "mean_MAP_slack": 9.425
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 37,
+          "MAP_at_trained_depth": 29,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.844409309586794
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.530192510220967
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 6,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 1,
+          "median_log_Plegal": -20.407325204387178
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 146,
+          "raw_on_geodesic": 146,
+          "raw_at_trained_depth": 146,
+          "raw_final_midpoint": 146,
+          "MAP_on_geodesic": 395,
+          "MAP_at_trained_depth": 395,
+          "MAP_final_midpoint": 395,
+          "median_log_Plegal": -5.253003671314292
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 352,
+          "raw_on_geodesic": 352,
+          "raw_at_trained_depth": 352,
+          "raw_final_midpoint": 352,
+          "MAP_on_geodesic": 453,
+          "MAP_at_trained_depth": 453,
+          "MAP_final_midpoint": 453,
+          "median_log_Plegal": -0.6041010513837675
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 424,
+          "raw_on_geodesic": 424,
+          "raw_at_trained_depth": 424,
+          "raw_final_midpoint": 424,
+          "MAP_on_geodesic": 471,
+          "MAP_at_trained_depth": 471,
+          "MAP_final_midpoint": 471,
+          "median_log_Plegal": -0.4364280541759632
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 435,
+          "raw_on_geodesic": 435,
+          "raw_at_trained_depth": 435,
+          "raw_final_midpoint": 435,
+          "MAP_on_geodesic": 472,
+          "MAP_at_trained_depth": 472,
+          "MAP_final_midpoint": 472,
+          "median_log_Plegal": -0.4219479770466664
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 441,
+          "raw_on_geodesic": 441,
+          "raw_at_trained_depth": 441,
+          "raw_final_midpoint": 441,
+          "MAP_on_geodesic": 472,
+          "MAP_at_trained_depth": 472,
+          "MAP_final_midpoint": 472,
+          "median_log_Plegal": -0.43740098517498316
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 37
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 438,
+        "any_reflected_corner": 244,
+        "repeated_identity_among_recognized_proper_corners": 187
+      },
+      "mean_proper_movable_corner_fraction": 0.6238839285714286,
+      "mean_physical_movable_corner_fraction": 0.7223772321428571,
+      "proper_corner_copy_A_fraction": 0.17173524150268335,
+      "proper_corner_copy_B_fraction": 0.1252236135957066,
+      "proper_corner_copy_either_input_fraction": 0.2808586762075134,
+      "free_sticker_entropy_mean_nats": 1.3712712137150767,
+      "groups": {
+        "raw_valid": {
+          "n": 5,
+          "mean_free_entropy": 0.48261567508036307,
+          "median_log_Plegal": -2.789704361095691,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 31,
+          "mean_free_entropy": 0.9104019188919629,
+          "median_log_Plegal": -10.931945534150595,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 476,
+          "mean_free_entropy": 1.4106204276492993,
+          "median_log_Plegal": -18.292946693595248,
+          "mean_MAP_slack": 8.172268907563025
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 56,
+          "MAP_at_trained_depth": 45,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.8627836104804
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.58918627045335
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 6,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -20.994041522208583
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 8,
+          "MAP_at_trained_depth": 6,
+          "MAP_final_midpoint": 8,
+          "median_log_Plegal": -20.35267480676981
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 19,
+          "MAP_at_trained_depth": 13,
+          "MAP_final_midpoint": 18,
+          "median_log_Plegal": -18.843520461019626
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 34,
+          "MAP_at_trained_depth": 25,
+          "MAP_final_midpoint": 34,
+          "median_log_Plegal": -18.226172678469084
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 5,
+          "raw_on_geodesic": 4,
+          "raw_at_trained_depth": 4,
+          "raw_final_midpoint": 4,
+          "MAP_on_geodesic": 35,
+          "MAP_at_trained_depth": 26,
+          "MAP_final_midpoint": 35,
+          "median_log_Plegal": -18.0056373472925
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 6,
+          "raw_on_geodesic": 5,
+          "raw_at_trained_depth": 5,
+          "raw_final_midpoint": 5,
+          "MAP_on_geodesic": 36,
+          "MAP_at_trained_depth": 28,
+          "MAP_final_midpoint": 36,
+          "median_log_Plegal": -17.965537450788986
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 51
+    }
+  },
+  "frontier8_xwide_anypath_seed1": {
+    "7": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 5,
+        "any_reflected_corner": 1,
+        "repeated_identity_among_recognized_proper_corners": 1
+      },
+      "mean_proper_movable_corner_fraction": 0.9983258928571429,
+      "mean_physical_movable_corner_fraction": 0.9986049107142857,
+      "proper_corner_copy_A_fraction": 0.12353269983230855,
+      "proper_corner_copy_B_fraction": 0.08999441028507546,
+      "proper_corner_copy_either_input_fraction": 0.20374510899944104,
+      "free_sticker_entropy_mean_nats": 0.09002227212956534,
+      "groups": {
+        "raw_valid": {
+          "n": 506,
+          "mean_free_entropy": 0.08192645196469232,
+          "median_log_Plegal": -0.014824763255236299,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 5,
+          "mean_free_entropy": 0.6250929542143286,
+          "median_log_Plegal": -4.8656044551649265,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 1,
+          "mean_free_entropy": 1.5111538651315068,
+          "median_log_Plegal": -19.45130456213382,
+          "mean_MAP_slack": 10.0
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 3,
+          "raw_on_geodesic": 1,
+          "raw_at_trained_depth": 1,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 31,
+          "MAP_at_trained_depth": 18,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.88509730594788
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 3,
+          "MAP_at_trained_depth": 3,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.597928740535586
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 67,
+          "raw_on_geodesic": 67,
+          "raw_at_trained_depth": 67,
+          "raw_final_midpoint": 67,
+          "MAP_on_geodesic": 309,
+          "MAP_at_trained_depth": 307,
+          "MAP_final_midpoint": 308,
+          "median_log_Plegal": -9.794593464123045
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 3,
+          "raw_legal": 444,
+          "raw_on_geodesic": 444,
+          "raw_at_trained_depth": 444,
+          "raw_final_midpoint": 444,
+          "MAP_on_geodesic": 507,
+          "MAP_at_trained_depth": 507,
+          "MAP_final_midpoint": 507,
+          "median_log_Plegal": -0.28927375261229754
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 3,
+          "raw_legal": 496,
+          "raw_on_geodesic": 496,
+          "raw_at_trained_depth": 496,
+          "raw_final_midpoint": 496,
+          "MAP_on_geodesic": 511,
+          "MAP_at_trained_depth": 511,
+          "MAP_final_midpoint": 511,
+          "median_log_Plegal": -0.06324019119224818
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 3,
+          "raw_legal": 503,
+          "raw_on_geodesic": 503,
+          "raw_at_trained_depth": 503,
+          "raw_final_midpoint": 503,
+          "MAP_on_geodesic": 511,
+          "MAP_at_trained_depth": 511,
+          "MAP_final_midpoint": 511,
+          "median_log_Plegal": -0.038099905314752464
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 3,
+          "raw_legal": 506,
+          "raw_on_geodesic": 506,
+          "raw_at_trained_depth": 506,
+          "raw_final_midpoint": 506,
+          "MAP_on_geodesic": 511,
+          "MAP_at_trained_depth": 511,
+          "MAP_final_midpoint": 511,
+          "median_log_Plegal": -0.024563761755959646
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 3,
+          "raw_legal": 506,
+          "raw_on_geodesic": 506,
+          "raw_at_trained_depth": 506,
+          "raw_final_midpoint": 506,
+          "MAP_on_geodesic": 511,
+          "MAP_at_trained_depth": 511,
+          "MAP_final_midpoint": 511,
+          "median_log_Plegal": -0.015804350992464557
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 21
+    },
+    "8": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 93,
+        "any_reflected_corner": 36,
+        "repeated_identity_among_recognized_proper_corners": 26
+      },
+      "mean_proper_movable_corner_fraction": 0.9486607142857143,
+      "mean_physical_movable_corner_fraction": 0.9592633928571429,
+      "proper_corner_copy_A_fraction": 0.09117647058823529,
+      "proper_corner_copy_B_fraction": 0.10058823529411764,
+      "proper_corner_copy_either_input_fraction": 0.17911764705882352,
+      "free_sticker_entropy_mean_nats": 0.3224205586061496,
+      "groups": {
+        "raw_valid": {
+          "n": 386,
+          "mean_free_entropy": 0.13796144044311534,
+          "median_log_Plegal": -0.34400388814991034,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 53,
+          "mean_free_entropy": 0.6271266028724908,
+          "median_log_Plegal": -6.669327849569714,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 73,
+          "mean_free_entropy": 1.076554795110467,
+          "median_log_Plegal": -13.0727408983196,
+          "mean_MAP_slack": 9.41095890410959
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 1,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 45,
+          "MAP_at_trained_depth": 30,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.874177884563876
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 1,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.562935492018166
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 11,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -20.970303115971255
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 124,
+          "raw_on_geodesic": 124,
+          "raw_at_trained_depth": 124,
+          "raw_final_midpoint": 124,
+          "MAP_on_geodesic": 348,
+          "MAP_at_trained_depth": 348,
+          "MAP_final_midpoint": 348,
+          "median_log_Plegal": -7.747572603491815
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 313,
+          "raw_on_geodesic": 313,
+          "raw_at_trained_depth": 313,
+          "raw_final_midpoint": 313,
+          "MAP_on_geodesic": 426,
+          "MAP_at_trained_depth": 426,
+          "MAP_final_midpoint": 426,
+          "median_log_Plegal": -1.0615573809047687
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 370,
+          "raw_on_geodesic": 370,
+          "raw_at_trained_depth": 370,
+          "raw_final_midpoint": 370,
+          "MAP_on_geodesic": 437,
+          "MAP_at_trained_depth": 437,
+          "MAP_final_midpoint": 437,
+          "median_log_Plegal": -0.48904914485760065
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 382,
+          "raw_on_geodesic": 382,
+          "raw_at_trained_depth": 382,
+          "raw_final_midpoint": 382,
+          "MAP_on_geodesic": 436,
+          "MAP_at_trained_depth": 436,
+          "MAP_final_midpoint": 436,
+          "median_log_Plegal": -0.4899415323662509
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 386,
+          "raw_on_geodesic": 386,
+          "raw_at_trained_depth": 386,
+          "raw_final_midpoint": 386,
+          "MAP_on_geodesic": 439,
+          "MAP_at_trained_depth": 439,
+          "MAP_final_midpoint": 439,
+          "median_log_Plegal": -0.5084865281500651
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 37
+    },
+    "9": {
+      "n": 512,
+      "independent_flags": {
+        "any_nonphysical_corner": 467,
+        "any_reflected_corner": 273,
+        "repeated_identity_among_recognized_proper_corners": 183
+      },
+      "mean_proper_movable_corner_fraction": 0.5611049107142857,
+      "mean_physical_movable_corner_fraction": 0.671875,
+      "proper_corner_copy_A_fraction": 0.182496270512183,
+      "proper_corner_copy_B_fraction": 0.12232720039781203,
+      "proper_corner_copy_either_input_fraction": 0.28592739930382893,
+      "free_sticker_entropy_mean_nats": 1.4333047424136316,
+      "groups": {
+        "raw_valid": {
+          "n": 2,
+          "mean_free_entropy": 0.6341245995265467,
+          "median_log_Plegal": -4.611818075439778,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_rescued": {
+          "n": 7,
+          "mean_free_entropy": 1.0530181105152447,
+          "median_log_Plegal": -12.539562238195552,
+          "mean_MAP_slack": 0.0
+        },
+        "MAP_failed": {
+          "n": 503,
+          "mean_free_entropy": 1.4417746563481504,
+          "median_log_Plegal": -18.902073575501213,
+          "mean_MAP_slack": 8.1948310139165
+        }
+      },
+      "supervised_depth_trajectory": [
+        {
+          "pass": 1,
+          "trained_depth_from_A": 1,
+          "raw_legal": 4,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 55,
+          "MAP_at_trained_depth": 40,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -13.82362955937866
+        },
+        {
+          "pass": 2,
+          "trained_depth_from_A": 2,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 0,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -19.654342894396017
+        },
+        {
+          "pass": 3,
+          "trained_depth_from_A": 3,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 0,
+          "MAP_final_midpoint": 0,
+          "median_log_Plegal": -21.065197524888585
+        },
+        {
+          "pass": 4,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 4,
+          "MAP_at_trained_depth": 1,
+          "MAP_final_midpoint": 1,
+          "median_log_Plegal": -20.73789925275779
+        },
+        {
+          "pass": 5,
+          "trained_depth_from_A": 4,
+          "raw_legal": 0,
+          "raw_on_geodesic": 0,
+          "raw_at_trained_depth": 0,
+          "raw_final_midpoint": 0,
+          "MAP_on_geodesic": 4,
+          "MAP_at_trained_depth": 4,
+          "MAP_final_midpoint": 4,
+          "median_log_Plegal": -19.425779663020492
+        },
+        {
+          "pass": 6,
+          "trained_depth_from_A": 4,
+          "raw_legal": 1,
+          "raw_on_geodesic": 1,
+          "raw_at_trained_depth": 1,
+          "raw_final_midpoint": 1,
+          "MAP_on_geodesic": 5,
+          "MAP_at_trained_depth": 4,
+          "MAP_final_midpoint": 5,
+          "median_log_Plegal": -19.010912162995346
+        },
+        {
+          "pass": 7,
+          "trained_depth_from_A": 4,
+          "raw_legal": 2,
+          "raw_on_geodesic": 2,
+          "raw_at_trained_depth": 1,
+          "raw_final_midpoint": 2,
+          "MAP_on_geodesic": 7,
+          "MAP_at_trained_depth": 6,
+          "MAP_final_midpoint": 7,
+          "median_log_Plegal": -18.837237736622562
+        },
+        {
+          "pass": 8,
+          "trained_depth_from_A": 4,
+          "raw_legal": 3,
+          "raw_on_geodesic": 2,
+          "raw_at_trained_depth": 1,
+          "raw_final_midpoint": 2,
+          "MAP_on_geodesic": 9,
+          "MAP_at_trained_depth": 6,
+          "MAP_final_midpoint": 9,
+          "median_log_Plegal": -18.846107074922877
+        }
+      ],
+      "pairs_losing_MAP_ontrack_at_a_later_pass": 42
+    }
+  }
+}

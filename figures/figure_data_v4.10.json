@@ -1,0 +1,120 @@
+{
+  "frontier8_xwide_anypath_seed0": {
+    "D8_pass4_8": [
+      {
+        "pass": 4,
+        "raw_valid": 146,
+        "MAP_valid": 395,
+        "n": 512
+      },
+      {
+        "pass": 5,
+        "raw_valid": 352,
+        "MAP_valid": 453,
+        "n": 512
+      },
+      {
+        "pass": 6,
+        "raw_valid": 424,
+        "MAP_valid": 471,
+        "n": 512
+      },
+      {
+        "pass": 7,
+        "raw_valid": 435,
+        "MAP_valid": 472,
+        "n": 512
+      },
+      {
+        "pass": 8,
+        "raw_valid": 441,
+        "MAP_valid": 472,
+        "n": 512
+      }
+    ]
+  },
+  "frontier8_xwide_anypath_seed1": {
+    "D8_pass4_8": [
+      {
+        "pass": 4,
+        "raw_valid": 124,
+        "MAP_valid": 348,
+        "n": 512
+      },
+      {
+        "pass": 5,
+        "raw_valid": 313,
+        "MAP_valid": 426,
+        "n": 512
+      },
+      {
+        "pass": 6,
+        "raw_valid": 370,
+        "MAP_valid": 437,
+        "n": 512
+      },
+      {
+        "pass": 7,
+        "raw_valid": 382,
+        "MAP_valid": 436,
+        "n": 512
+      },
+      {
+        "pass": 8,
+        "raw_valid": 386,
+        "MAP_valid": 439,
+        "n": 512
+      }
+    ]
+  },
+  "D1_seed1": [
+    {
+      "pass": 1,
+      "raw": 16,
+      "MAP": 191,
+      "distance_correct": 0
+    },
+    {
+      "pass": 2,
+      "raw": 508,
+      "MAP": 512,
+      "distance_correct": 512
+    },
+    {
+      "pass": 3,
+      "raw": 98,
+      "MAP": 485,
+      "distance_correct": 512
+    },
+    {
+      "pass": 4,
+      "raw": 88,
+      "MAP": 475,
+      "distance_correct": 512
+    },
+    {
+      "pass": 5,
+      "raw": 139,
+      "MAP": 489,
+      "distance_correct": 512
+    },
+    {
+      "pass": 6,
+      "raw": 168,
+      "MAP": 488,
+      "distance_correct": 512
+    },
+    {
+      "pass": 7,
+      "raw": 174,
+      "MAP": 488,
+      "distance_correct": 512
+    },
+    {
+      "pass": 8,
+      "raw": 182,
+      "MAP": 489,
+      "distance_correct": 512
+    }
+  ]
+}

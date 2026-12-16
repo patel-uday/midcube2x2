@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "precision_comparison": {
+    "fp16_cached_correct": 90,
+    "fp32_normal_correct": 90,
+    "examples_with_any_precision_argmax_difference": 0,
+    "unique_A_confirmation": 256
+  }
+}

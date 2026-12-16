@@ -1,0 +1,8 @@
+{
+  "known_state_recovery": 20,
+  "max_product_matches_exhaustive_3674160": true,
+  "sum_product_matches_exhaustive_3674160": true,
+  "backtracked_state_matches_exhaustive_argmax": true,
+  "illegal_category_cases": 6,
+  "objective_uses_A_B_distance_or_target": false
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "exploratory": true,
+  "purpose": "Distinguish learned pass-marker contribution from attention/feedforward state updates in the pass2-to-pass3 D1 failure.",
+  "models": [
+    "frontier8_xwide_anypath_seed1",
+    "frontier8_xwide_anypath_seed0",
+    "frontier8_wide_anypath_seed0"
+  ],
+  "sample": "64 held-out U2 pairs selected from original confirmation sample, paired familiar half-turn endpoints sharing A and both endpoints training buckets;64 fresh-sample D8 pairs. Selection RNG20261224.",
+  "conditions": [
+    "normal",
+    "zero embedding at pass3",
+    "repeat pass2 embedding at pass3",
+    "use pass4 embedding at pass3",
+    "half/double pass3 embedding",
+    "add pass3 embedding without shared block",
+    "skip entire pass3",
+    "zero each of four attention/FF residual branches at pass3",
+    "norm-matched random perturbation to each branch at pass3",
+    "three random embedding perturbations matched to the removed embedding norm"
+  ],
+  "readouts": "Pass2, pass3, pass8 raw validity, copy-A, distance readout; direct sublayer readout changes only descriptive. Interventions change only pass3; original later passes are resumed.",
+  "controls": "same frozen pass2 state for all conditions, two checkpoint controls, familiar-move and D8 controls, manual full block versus original block validation",
+  "limits": "Off-manifold interventions, multiple exploratory comparisons; no claim of universal model fix or neural algorithm; no training or file modifications to original models."
+}

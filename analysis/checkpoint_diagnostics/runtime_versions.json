@@ -1,0 +1,9 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "torch": "2.5.1+cu121",
+  "matplotlib": "3.9.0",
+  "scipy": "1.13.1",
+  "scikit_learn": "1.5.0",
+  "precision": "fp16 cached outputs; fp32 pass3 interventions; float64 legal decoder"
+}

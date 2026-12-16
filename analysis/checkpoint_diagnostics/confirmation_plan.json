@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "fresh_rng": 20261217,
+  "n_per_distance": 512,
+  "distances": [
+    7,
+    8,
+    9
+  ],
+  "models": "same six as initial plan",
+  "precision": "fp16 model, float64 decoding",
+  "purpose": "Check whether exploratory decoding/reversal patterns repeat on a fresh sample. No training. Fixed plan before fresh results."
+}

@@ -1,14 +1,11 @@
-# Working paper
+# Manuscript v4.10.1
 
-The current named draft is `midcube2x2_paper_v4.5.pdf`, with editable source in
-`source_v4.5/`. Its availability paragraph links to the stable Zenodo all-versions
-DOI and specifies checkpoint version 1.1.0. The checkpoint DOI is not a paper DOI.
-The manuscript has not been submitted or accepted by this repository update.
+- [Named working paper](midcube2x2_paper_v4.10.1.pdf)
+- [Editable source](source_v4.10.1.zip)
+- [Single-entry-point arXiv source](arxiv_source_v4.10.1.zip)
+- [Supporting evidence](../analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md)
 
-The previous v4.4 PDF/source are retained as historical drafts. Their availability
-statements describe the state at that draft and should not be used as current
-download instructions. Use CHECKPOINTS.md and the current manifest for downloads.
-
-The current PDF includes corrected archive availability links. Numerical results
-were not changed by this repository packaging update.
-The paper's existing licensing status remains unchanged.
+The anonymous TMLR copy is retained locally and is not published in this named
+repository. No arXiv ID, paper DOI or journal acceptance is asserted. Older v4.4
+and v4.5 files remain historical snapshots and predate the completed width runs.
+The code/analysis release is v0.4.0; the 40-checkpoint archive is unchanged.

@@ -1,0 +1,10 @@
+{
+  "n_monte_carlo": 20000,
+  "proper_movable_corner_probability_exact": 0.1111111111111111,
+  "physical_movable_corner_probability_exact": 0.2222222222222222,
+  "proper_movable_corner_fraction_monte_carlo": 0.11269285714285714,
+  "physical_movable_corner_fraction_monte_carlo": 0.22412857142857143,
+  "free_sticker_max_entropy_nats": 1.791759469228055,
+  "all24_entropy_if_DBL_fixed_and_other_stickers_uniform": 1.5677895355745481,
+  "log_probability_legal_under_fixed_DBL_uniform_free_stickers": -22.51011376071508
+}

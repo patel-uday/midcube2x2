@@ -1,0 +1,15 @@
+{
+  "seed": 20261218,
+  "groups_per_distance": 64,
+  "endpoints_per_group": 8,
+  "distances": [
+    7,
+    8,
+    9
+  ],
+  "models": "same six checkpoints",
+  "selection": "64 distinct bucket-9 displacements per distance; eight A,B pairs per displacement, both endpoints in training buckets",
+  "analysis": "success within groups, cluster bootstrap, descriptive ICC and exploratory permutation; do not require same valid midpoint across translations",
+  "geometry": "exact number of floor-oriented midpoints for each G from distance-table shell; no use in model decoding",
+  "new_training": false
+}

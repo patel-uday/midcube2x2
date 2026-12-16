@@ -1,0 +1,14 @@
+{
+  "seed": 20261221,
+  "n_per_move": 128,
+  "moves": "all nine U/R/F quarter/half/inverse turns",
+  "endpoints": "A and B both in training buckets; held-out move determined by original displacement hash",
+  "models": "same six checkpoints",
+  "diagnostic": "per-pass validity/copy-A and final auxiliary-distance head predictions",
+  "hypotheses": [
+    "held-out move causes distance misclassification",
+    "copy failure develops only after some otherwise correct early passes",
+    "copy failure already occurs at first pass"
+  ],
+  "scope": "Ancillary analysis of previously disclosed D1 anomaly. No retraining; no claim distance-head association is causal."
+}

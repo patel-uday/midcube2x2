@@ -1,0 +1,30 @@
+[
+  {
+    "path": "analysis\\checkpoint_diagnostics\\additional_inspections\\antigravity_D1_logit_inspection.json",
+    "change": "Metadata paths redacted; numerical values unchanged",
+    "original_sha256": "8ef62ff05d1d1469adae282a90278cb8a0d6d00019b30e67a8a80c04c150699b"
+  },
+  {
+    "path": "analysis\\checkpoint_diagnostics\\additional_inspections\\antigravity_parameter_inspection.json",
+    "change": "Metadata paths redacted; numerical values unchanged",
+    "original_sha256": "97c0538b5bc01ed1ec26e7b793a837397721a1be1bf722f476e0bf026772f6ec"
+  },
+  {
+    "path": "analysis/checkpoint_diagnostics/checkpoint_diagnostics.py",
+    "change": "Only repository, weight, table and original-evaluation locations are configurable; numerical functions unchanged",
+    "original_sha256": "0c9b92a14717c7a68f6147456035ffe1d33660f7aa39fdb5cacd205ef494e509"
+  },
+  {
+    "path": "analysis/checkpoint_diagnostics/additional_inspections/antigravity_parameter_inspection.py",
+    "change": "Checkpoint directory configurable; numerical code unchanged",
+    "original_sha256": "c8c851331c3a7aee1f3694c7cd83d0d9fa1b9f36a6fc92d8442a8d0652f28cf9"
+  },
+  {
+    "path": "analysis/checkpoint_diagnostics/additional_inspections/antigravity_D1_logit_inspection.py",
+    "change": "Cube implementation directory configurable; numerical code unchanged",
+    "original_sha256": "13766204b18987751ad7f415fdf0cebc2da6a914b6a3f263dce28873398f18ff"
+  },
+  {
+    "change": "Removed surplus trailing blank lines from the two copied causal-inspection scripts; numerical code unchanged"
+  }
+]

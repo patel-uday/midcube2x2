@@ -1,0 +1,1231 @@
+{
+  "frontier8_anypath_seed0": {
+    "n": 512,
+    "raw_valid": 0,
+    "MAP_valid": 0,
+    "Hamming_valid": 0,
+    "Hamming_and_MAP_valid": 0,
+    "MAP_rescues": 0,
+    "MAP_rescues_also_Hamming_valid": 0,
+    "Hamming_only_valid": 0,
+    "MAP_only_valid": 0,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [],
+    "rescued_pairs": []
+  },
+  "frontier8_wide_anypath_seed0": {
+    "n": 512,
+    "raw_valid": 0,
+    "MAP_valid": 0,
+    "Hamming_valid": 0,
+    "Hamming_and_MAP_valid": 0,
+    "MAP_rescues": 0,
+    "MAP_rescues_also_Hamming_valid": 0,
+    "Hamming_only_valid": 0,
+    "MAP_only_valid": 0,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [],
+    "rescued_pairs": []
+  },
+  "frontier8_wide_anypath_seed1": {
+    "n": 512,
+    "raw_valid": 0,
+    "MAP_valid": 0,
+    "Hamming_valid": 0,
+    "Hamming_and_MAP_valid": 0,
+    "MAP_rescues": 0,
+    "MAP_rescues_also_Hamming_valid": 0,
+    "Hamming_only_valid": 0,
+    "MAP_only_valid": 0,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [],
+    "rescued_pairs": []
+  },
+  "frontier8_wide_anypath_sched1024_seed0": {
+    "n": 512,
+    "raw_valid": 10,
+    "MAP_valid": 57,
+    "Hamming_valid": 40,
+    "Hamming_and_MAP_valid": 38,
+    "MAP_rescues": 47,
+    "MAP_rescues_also_Hamming_valid": 28,
+    "Hamming_only_valid": 2,
+    "MAP_only_valid": 19,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      25,
+      17,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      3,
+      14,
+      16,
+      9,
+      3,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [
+      15,
+      21,
+      41,
+      48,
+      62,
+      66,
+      83,
+      85,
+      91,
+      106,
+      107,
+      117,
+      138,
+      146,
+      160,
+      172,
+      177,
+      201,
+      211,
+      216,
+      231,
+      233,
+      240,
+      250,
+      276,
+      281,
+      292,
+      295,
+      300,
+      308,
+      325,
+      331,
+      338,
+      343,
+      350,
+      385,
+      390,
+      398,
+      408,
+      434,
+      438,
+      460,
+      469,
+      471,
+      482,
+      504,
+      507
+    ],
+    "rescued_pairs": [
+      {
+        "fresh_D8_index": 15,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 21,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 41,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 48,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 62,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 66,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 83,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 85,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 91,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 106,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 107,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 117,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 138,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 146,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 160,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 172,
+        "corner_changes_to_selected_valid_MAP": 3,
+        "sticker_changes_to_selected_valid_MAP": 7,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 177,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 201,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 211,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 216,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 231,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 233,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 240,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 250,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 276,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 281,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 292,
+        "corner_changes_to_selected_valid_MAP": 3,
+        "sticker_changes_to_selected_valid_MAP": 5,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 295,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 300,
+        "corner_changes_to_selected_valid_MAP": 4,
+        "sticker_changes_to_selected_valid_MAP": 6,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 308,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 325,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 331,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 338,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 343,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 350,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 385,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 390,
+        "corner_changes_to_selected_valid_MAP": 3,
+        "sticker_changes_to_selected_valid_MAP": 5,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 398,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 408,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 434,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 5,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 438,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 460,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 469,
+        "corner_changes_to_selected_valid_MAP": 3,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 471,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 482,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 504,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 507,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      }
+    ]
+  },
+  "frontier8_xwide_anypath_seed0": {
+    "n": 512,
+    "raw_valid": 441,
+    "MAP_valid": 472,
+    "Hamming_valid": 470,
+    "Hamming_and_MAP_valid": 468,
+    "MAP_rescues": 31,
+    "MAP_rescues_also_Hamming_valid": 27,
+    "Hamming_only_valid": 2,
+    "MAP_only_valid": 4,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      28,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      12,
+      9,
+      8,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [
+      1,
+      22,
+      40,
+      137,
+      144,
+      175,
+      182,
+      186,
+      200,
+      208,
+      215,
+      217,
+      221,
+      227,
+      229,
+      261,
+      263,
+      297,
+      303,
+      305,
+      322,
+      357,
+      366,
+      369,
+      389,
+      421,
+      426,
+      432,
+      472,
+      481,
+      501
+    ],
+    "rescued_pairs": [
+      {
+        "fresh_D8_index": 1,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 22,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 40,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 137,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 144,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 175,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 182,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 186,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 200,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 208,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 215,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 217,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 221,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 227,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 229,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 261,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 263,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 297,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 303,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 305,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 322,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 357,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 366,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 369,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 389,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 421,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 426,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 432,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 472,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 481,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 501,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      }
+    ]
+  },
+  "frontier8_xwide_anypath_seed1": {
+    "n": 512,
+    "raw_valid": 386,
+    "MAP_valid": 439,
+    "Hamming_valid": 427,
+    "Hamming_and_MAP_valid": 423,
+    "MAP_rescues": 53,
+    "MAP_rescues_also_Hamming_valid": 37,
+    "Hamming_only_valid": 4,
+    "MAP_only_valid": 16,
+    "MAP_rescued_raw_to_selected_correct_MAP_corner_changes_histogram": [
+      0,
+      43,
+      9,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_raw_to_selected_correct_MAP_sticker_changes_histogram": [
+      0,
+      16,
+      18,
+      12,
+      4,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "MAP_rescued_pair_indices": [
+      1,
+      3,
+      13,
+      25,
+      31,
+      46,
+      62,
+      81,
+      88,
+      106,
+      112,
+      121,
+      144,
+      151,
+      168,
+      169,
+      178,
+      182,
+      186,
+      210,
+      212,
+      239,
+      249,
+      256,
+      260,
+      264,
+      266,
+      270,
+      273,
+      284,
+      299,
+      307,
+      312,
+      321,
+      325,
+      337,
+      363,
+      379,
+      381,
+      382,
+      410,
+      420,
+      422,
+      423,
+      431,
+      448,
+      472,
+      487,
+      491,
+      498,
+      506,
+      510,
+      511
+    ],
+    "rescued_pairs": [
+      {
+        "fresh_D8_index": 1,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 3,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 13,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 25,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 31,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 46,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 62,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 81,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 88,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 106,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 112,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 121,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 144,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 151,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 168,
+        "corner_changes_to_selected_valid_MAP": 3,
+        "sticker_changes_to_selected_valid_MAP": 8,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 169,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 178,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 182,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 186,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 210,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 212,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 239,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 249,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 256,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 260,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 264,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 266,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 270,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 273,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 284,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 299,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 307,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 312,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 321,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 325,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 337,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 363,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 4,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 379,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 5,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 381,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 382,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 410,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 420,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 422,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 423,
+        "corner_changes_to_selected_valid_MAP": 2,
+        "sticker_changes_to_selected_valid_MAP": 5,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 431,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 448,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 472,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": false
+      },
+      {
+        "fresh_D8_index": 487,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 491,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 498,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 506,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 1,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 510,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 3,
+        "also_Hamming_valid": true
+      },
+      {
+        "fresh_D8_index": 511,
+        "corner_changes_to_selected_valid_MAP": 1,
+        "sticker_changes_to_selected_valid_MAP": 2,
+        "also_Hamming_valid": true
+      }
+    ]
+  }
+}

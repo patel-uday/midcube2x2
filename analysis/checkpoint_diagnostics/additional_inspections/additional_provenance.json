@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "new_training": false,
+  "paper_modified": false,
+  "public_uploads": false,
+  "new_inference": "Parent-only bounded fp32 CUDA pass3 intervention screen and disjoint-pair confirmation",
+  "delegates": [
+    {
+      "provider": "antigravity",
+      "requested_model": "gemini-4-neon",
+      "executed_model": "gemini-4-neon-high",
+      "report": "antigravity_parameter_inspection.md"
+    },
+    {
+      "provider": "antigravity",
+      "requested_model": "gemini-4-neon",
+      "executed_model": "gemini-4-neon-high",
+      "report": "antigravity_D1_logit_inspection.md"
+    }
+  ],
+  "verification": [
+    "manual encoder equals native encoder, max error zero for all screen batches",
+    "original full-forward output equals unmodified manual baseline",
+    "all screen counts recomputed against exact table",
+    "confirmation pair indices disjoint from screen; unique A=256",
+    "confirmation counts and paired rescues/harms verified",
+    "original fp16 and new fp32 confirmation predictions identical",
+    "D1 p3/p8 exact legality and corner-error counts independently recomputed"
+  ]
+}

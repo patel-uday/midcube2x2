@@ -1,0 +1,822 @@
+{
+  "frontier8_anypath_seed0": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 234,
+          "legal": 237,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 260,
+          "legal": 264,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 274,
+          "legal": 377,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 280,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 277,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 171,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 1,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 2,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 187,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  },
+  "frontier8_wide_anypath_seed0": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 483,
+          "legal": 484,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 491,
+          "legal": 494,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 493,
+          "legal": 505,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 494,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 494,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 1,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 195,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 180,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  },
+  "frontier8_wide_anypath_seed1": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 123,
+          "legal": 125,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 139,
+          "legal": 143,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 158,
+          "legal": 274,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 182,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 173,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 177,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 1,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 3,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 0,
+          "legal": 165,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  },
+  "frontier8_wide_anypath_sched1024_seed0": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 486,
+          "legal": 486,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 498,
+          "legal": 498,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 502,
+          "legal": 504,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 504,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 504,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 10,
+          "legal": 10,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 16,
+          "legal": 22,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 26,
+          "legal": 186,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 57,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 40,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 0,
+          "legal": 0,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 0,
+          "legal": 2,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 1,
+          "legal": 173,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 1,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  },
+  "frontier8_xwide_anypath_seed0": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 502,
+          "legal": 503,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 504,
+          "legal": 505,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 507,
+          "legal": 509,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 507,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 506,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 441,
+          "legal": 441,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 452,
+          "legal": 454,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 461,
+          "legal": 476,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 472,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 470,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      },
+      "passes": {
+        "4": {
+          "raw": {
+            "valid": 146,
+            "legal": 146,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 233,
+            "legal": 233,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 324,
+            "legal": 371,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 395,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 350,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        },
+        "5": {
+          "raw": {
+            "valid": 352,
+            "legal": 352,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 405,
+            "legal": 407,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 432,
+            "legal": 451,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 453,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 445,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        },
+        "6": {
+          "raw": {
+            "valid": 424,
+            "legal": 424,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 441,
+            "legal": 443,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 456,
+            "legal": 468,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 471,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 463,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 5,
+          "legal": 6,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 8,
+          "legal": 20,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 25,
+          "legal": 179,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 36,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 26,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  },
+  "frontier8_xwide_anypath_seed1": {
+    "7": {
+      "final": {
+        "raw": {
+          "valid": 506,
+          "legal": 506,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 511,
+          "legal": 511,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 511,
+          "legal": 512,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 511,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 511,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    },
+    "8": {
+      "final": {
+        "raw": {
+          "valid": 386,
+          "legal": 386,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 405,
+          "legal": 409,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 413,
+          "legal": 438,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 439,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 427,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      },
+      "passes": {
+        "4": {
+          "raw": {
+            "valid": 124,
+            "legal": 124,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 174,
+            "legal": 174,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 274,
+            "legal": 331,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 348,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 298,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        },
+        "5": {
+          "raw": {
+            "valid": 313,
+            "legal": 313,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 359,
+            "legal": 361,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 395,
+            "legal": 416,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 426,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 418,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        },
+        "6": {
+          "raw": {
+            "valid": 370,
+            "legal": 370,
+            "n": 512
+          },
+          "proper_corners": {
+            "valid": 394,
+            "legal": 399,
+            "n": 512
+          },
+          "distinct_corners": {
+            "valid": 414,
+            "legal": 434,
+            "n": 512
+          },
+          "full_legality": {
+            "valid": 437,
+            "legal": 512,
+            "n": 512
+          },
+          "nearest_Hamming": {
+            "valid": 427,
+            "legal": 512,
+            "n": 512
+          },
+          "shuffled_pair_logits": {
+            "valid": 0,
+            "legal": 512,
+            "n": 512
+          }
+        }
+      }
+    },
+    "9": {
+      "final": {
+        "raw": {
+          "valid": 2,
+          "legal": 3,
+          "n": 512
+        },
+        "proper_corners": {
+          "valid": 3,
+          "legal": 10,
+          "n": 512
+        },
+        "distinct_corners": {
+          "valid": 4,
+          "legal": 169,
+          "n": 512
+        },
+        "full_legality": {
+          "valid": 9,
+          "legal": 512,
+          "n": 512
+        },
+        "nearest_Hamming": {
+          "valid": 7,
+          "legal": 512,
+          "n": 512
+        },
+        "shuffled_pair_logits": {
+          "valid": 0,
+          "legal": 512,
+          "n": 512
+        }
+      }
+    }
+  }
+}

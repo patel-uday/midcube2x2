@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "motivation": "Reviewer asks whether first-layer FF ablation simply copies A",
+  "new_training": false,
+  "RNG": 20261227,
+  "sample": "128 new held-out-G pairs per D2,3,4 with both endpoints training buckets; shared across both width-1024 checkpoints",
+  "conditions": [
+    "normal",
+    "zero_branch_1"
+  ],
+  "readout": "pass3 and final raw colors, exact validity, copying A and Hamming proximity A",
+  "selection": "After earlier U2/D8 screen; diagnostic not preregistration or independent seed replication"
+}

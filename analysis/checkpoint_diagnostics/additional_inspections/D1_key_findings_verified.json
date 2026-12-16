@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "rows": [
+    {
+      "pass": 3,
+      "MAP_correct_A": 485,
+      "wrong_stickers": 784,
+      "wrong_on_U2_moved_stickers": 782,
+      "UBL_wrong_pairs": 407
+    },
+    {
+      "pass": 8,
+      "MAP_correct_A": 489,
+      "wrong_stickers": 576,
+      "wrong_on_U2_moved_stickers": 574,
+      "UBL_wrong_pairs": 318
+    }
+  ]
+}

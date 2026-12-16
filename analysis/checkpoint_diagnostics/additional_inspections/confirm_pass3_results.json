@@ -1,0 +1,33 @@
+{
+  "run": "frontier8_xwide_anypath_seed1",
+  "n": 256,
+  "precision": "fp32",
+  "disjoint_from_screening": true,
+  "pass2_correct": 253,
+  "conditions": {
+    "normal": {
+      "pass3_correct": 51,
+      "pass8_correct": 90,
+      "rescued_vs_normal_final": 0,
+      "harmed_vs_normal_final": 0
+    },
+    "zero_branch_1": {
+      "pass3_correct": 242,
+      "pass8_correct": 242,
+      "rescued_vs_normal_final": 153,
+      "harmed_vs_normal_final": 1
+    },
+    "noise_branch_1": {
+      "pass3_correct": 40,
+      "pass8_correct": 61,
+      "rescued_vs_normal_final": 14,
+      "harmed_vs_normal_final": 43
+    },
+    "zero_branch_3": {
+      "pass3_correct": 38,
+      "pass8_correct": 0,
+      "rescued_vs_normal_final": 0,
+      "harmed_vs_normal_final": 90
+    }
+  }
+}

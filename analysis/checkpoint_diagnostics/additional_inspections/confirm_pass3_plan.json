@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "exploratory_confirmation": true,
+  "selected_after_screening": true,
+  "selection": "zero first encoder layer FF residual at pass3 selected after 19-condition exploratory screen on 64 D1 pairs",
+  "sample": "256 held-out U2 pairs from confirm_D1_sample excluding all 64 screening indices, RNG20261225",
+  "conditions": [
+    "normal",
+    "zero_branch_1",
+    "noise_branch_1",
+    "zero_branch_3"
+  ],
+  "outcomes": "raw copy-A midpoint correctness at passes3 and8",
+  "limits": "disjoint pairs, same checkpoint and same displacement, not new-seed replication or a stopping policy"
+}

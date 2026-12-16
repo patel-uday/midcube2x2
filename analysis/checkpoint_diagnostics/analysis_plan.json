@@ -1,0 +1,44 @@
+{
+  "recorded_before_main_checkpoint_results": true,
+  "date": "2026-12-16T12:58:40.257832",
+  "purpose": "Exploratory mechanism diagnostics, not confirmation or an updated benchmark result",
+  "sample": "128 pairs per D6-D10, fixed subset of existing shared heldout-G test, selection RNG 20261216",
+  "models": [
+    "frontier8_anypath_seed0",
+    "frontier8_wide_anypath_seed0",
+    "frontier8_wide_anypath_seed1",
+    "frontier8_wide_anypath_sched1024_seed0",
+    "frontier8_xwide_anypath_seed0",
+    "frontier8_xwide_anypath_seed1"
+  ],
+  "analyses": [
+    "illegal-output disjoint corner constraint decomposition",
+    "exact legal-state MAP decoding with no access to pair or target",
+    "sum-product probability of legal output",
+    "forward/reversed input success and paired discordance",
+    "per-pass raw versus legal-MAP validity"
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "Pure output coordination failure",
+      "prediction": "Legality-only MAP recovers a large share of beyond-frontier midpoints",
+      "objection": "External domain-knowledge decoder is additional computation, not evidence of a latent algorithm by itself"
+    },
+    {
+      "hypothesis": "Path information missing or poorly ranked in final output distribution",
+      "prediction": "MAP guarantees legality but restores little validity; selected states have substantial geodesic slack"
+    },
+    {
+      "hypothesis": "Endpoint orientation creates a dominant easy/hard asymmetry",
+      "prediction": "Many hard-pair failures succeed with endpoints reversed",
+      "objection": "Both directions may have different valid targets; agreement alone is not required"
+    },
+    {
+      "hypothesis": "Partial correct answer is readable before raw legal output appears",
+      "prediction": "Constrained decoding yields useful valid answers at early passes before raw decoding",
+      "objection": "Decoding supplies cube constraints; not necessarily internal state trajectory"
+    }
+  ],
+  "confirmation_plan": "Use a separate fixed-seed fresh heldout-G sample for any material decoding or reversal pattern, with both 1024 seeds and ordinary/replay 512 controls; no new training",
+  "scope": "Do not change or publish manuscript, repository, results or checkpoints without separate author decision. Preserve raw logits and exact scoring."
+}

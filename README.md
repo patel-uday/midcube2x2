@@ -10,7 +10,7 @@ The repository is organized around the author's experiment tracker. Each entry l
 
 Given two cube positions A and B, a model predicts a position C halfway along a shortest path. It outputs stickers directly, without explicit search at inference. Labels and predictions are verified with the exact distance table over all 3,674,160 reduced cube states.
 
-**Status:** results and checkpoint update for the completed `frontier8_xwide_anypath_seed1` and `frontier8_wide_anypath_sched1024_seed0` runs. The author is preparing the next manuscript revision; the previously published paper files are unchanged in this release and predate these final results. Use the [completion summary](docs/width_replication_and_schedule_replay.md), current manifests and [40-checkpoint archive](https://doi.org/10.5281/zenodo.25300387) for the current artifacts. This repository update is not an arXiv submission or peer-review decision.
+**Status:** manuscript v4.10.1 and saved-checkpoint diagnostic source release v0.4.0. Original training results and all 40 checkpoint weights are unchanged. This is a working paper, not an arXiv submission or journal acceptance.
 
 ## Main observation
 
@@ -54,7 +54,7 @@ See [REPRODUCE.md](REPRODUCE.md) for tests, checkpoint evaluation, and training.
 | `results/legacy/` | Early notebook and explanation-experiment results |
 | `analysis/` | Scientific analysis scripts and archived JSON/NPZ outputs |
 | `figures/` | Figure assets and the original figure-data summary |
-| `paper/` | Previously published working drafts/source; the next manuscript revision is pending |
+| `paper/` | Current v4.10.1 named manuscript/source; older snapshots preserved |
 | `MANIFEST_runs.csv` | Original per-run settings, provenance, and checkpoint hashes |
 | `checkpoints_manifest.json` | Download links, sizes, and SHA-256 checksums for checkpoint release assets |
 | `docs/` | Notebook cleanup notes, public-release scope, and follow-up protocol |
@@ -78,3 +78,19 @@ Author-owned code/software documentation is [MIT-licensed](LICENSE). Original re
 Citation metadata is in [CITATION.cff](CITATION.cff). There is no arXiv identifier yet. The [checkpoint archive DOI](https://doi.org/10.5281/zenodo.25300387) identifies the model artifacts, not the paper or the complete source repository. See [artifact hosting and archival guidance](docs/ARTIFACT_HOSTING.md) for the GitHub/Zenodo/Hugging Face plan and [release verification](docs/RELEASE_VERIFICATION.md) for the model download checks.
 
 The author's AI-assistance disclosure is in the working draft. Public-release checks are documented in [docs/PUBLIC_RELEASE.md](docs/PUBLIC_RELEASE.md); they are not an independent human peer review.
+
+
+## Current manuscript and diagnostic evidence
+
+- [Working paper v4.10.1](paper/midcube2x2_paper_v4.10.1.pdf)
+- [Editable source](paper/source_v4.10.1.zip) and [arXiv source](paper/arxiv_source_v4.10.1.zip)
+- [Methods and claim-to-file index](analysis/checkpoint_diagnostics/CLAIMS_AND_FILES.md)
+- [Full diagnostic cache/BFS supplement](https://github.com/patel-uday/midcube2x2/releases/download/v0.4.0/diagnostic_supplement_v4.10.1.zip)
+- [Release v0.4.0](https://github.com/patel-uday/midcube2x2/releases/tag/v0.4.0)
+- [Completed analysis tracker](experiments/checkpoint_analysis_tracker.json) and [research-log entry](research_log/checkpoint_diagnostics_2026-12-16.md)
+
+The supplement includes cached scores, fixed samples, per-pair predictions,
+decoder validation, copy-A controls, Hamming/MAP overlap and individual rescue
+geometry. It is a release asset because the full caches/BFS data do not belong
+in Git history. It contains no new trained weights. External constrained decoding
+is separated from direct search-free network accuracy throughout the paper.

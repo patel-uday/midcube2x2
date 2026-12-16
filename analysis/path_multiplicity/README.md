@@ -1,0 +1,1 @@
+The JSON is the original solved-start path-multiplicity diagnostic cited in the label section, not a new evaluation. The script is preserved as historical provenance and expects its original analysis-workspace structural arrays.

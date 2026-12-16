@@ -133,3 +133,8 @@ Open an entry to see its question, original tracker ID/status, code or notebook,
 | [T080](entries/T080.md) | Release folder for GitHub and Zenodo | historical release-planning entry; current artifacts are published | Linked files |
 | [T085](entries/T085.md) | Paper v4.4: 13-point wording checklist | completed | Linked files |
 
+
+
+## Completed saved-checkpoint analyses
+
+See [the separate analysis tracker](checkpoint_analysis_tracker.json). These are completed diagnostics, not additional training runs or changes to historical abandoned-run statuses.
